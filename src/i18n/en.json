@@ -26,6 +26,8 @@
       "reason_opt3": "Second opinion on an ongoing criminal proceeding of economic or corporate content (without replacing your attorney)",
       "reason_opt4": "Legal representation in Venezuela (cross-border matters and clients abroad)",
       "reason_opt5": "Preventive legal advice on corporate and asset-related risks",
+      "reason_petrolero": "Criminal law advisory for the oil sector",
+      "reason_informatico": "Cybercrimes and digital evidence",
       "hint_practice": "The firm focuses its practice on corporate criminal law, economic and asset-related matters, and legal representation in Venezuela for clients abroad. Pro Bono evaluation requests will only be considered when compatible with the firm’s practice, specialization, and operational capacity.",
       "label_penal": "Type of facts (only if your inquiry is criminal)",
       "penal_default": "Not applicable / Non-criminal",

@@ -247,8 +247,8 @@ export default async function Servicios({ params }: { params: Promise<{ locale: 
               <span className="section-tag">07</span>
               <h3 className="serif">
                 {isEs
-                  ? 'Representación Jurídica en Venezuela'
-                  : 'Legal Representation in Venezuela'}
+                  ? 'Práctica Internacional'
+                  : 'International Practice'}
               </h3>
               <p className="card-editorial-text">
                 {isEs

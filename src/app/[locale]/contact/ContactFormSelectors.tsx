@@ -19,6 +19,8 @@ interface ContactFormSelectorsProps {
         reason_opt3?: string;
         reason_opt4?: string;
         reason_opt5?: string;
+        reason_petrolero?: string;
+        reason_informatico?: string;
         reason_probono?: string;
         reason_opt6?: string;
         hint_practice?: string;
@@ -57,12 +59,14 @@ export default function ContactFormSelectors({
   const searchParams = useSearchParams();
   const searchMateria = searchParams?.get("materia");
 
-  // Allowlist estricta: probono | consular | petrolero | internacional
+  // Allowlist estricta: probono | consular | petrolero | internacional | informatico | delitos-informaticos
   const materia =
     searchMateria === "probono" ||
     searchMateria === "consular" ||
     searchMateria === "petrolero" ||
-    searchMateria === "internacional"
+    searchMateria === "internacional" ||
+    searchMateria === "informatico" ||
+    searchMateria === "delitos-informaticos"
       ? searchMateria
       : null;
 
@@ -77,8 +81,12 @@ export default function ContactFormSelectors({
       : "Legal Representation in Venezuela";
   const petroleroValue =
     locale === "es"
-      ? "Consultoría Penal Corporativa"
-      : "Corporate Criminal Consulting";
+      ? "Sector Petrolero"
+      : "Oil Sector";
+  const informaticoValue =
+    locale === "es"
+      ? "Delitos Informáticos"
+      : "Cybercrimes";
 
   const getTargetMotivo = useCallback((m: string | null) => {
     if (m === "probono") return probonoValue;
@@ -86,8 +94,11 @@ export default function ContactFormSelectors({
       return internacionalValue;
     }
     if (m === "petrolero") return petroleroValue;
+    if (m === "informatico" || m === "delitos-informaticos") {
+      return informaticoValue;
+    }
     return "";
-  }, [probonoValue, internacionalValue, petroleroValue]);
+  }, [probonoValue, internacionalValue, petroleroValue, informaticoValue]);
 
   const lastAppliedMateriaRef = useRef<string | null>(materia);
 
@@ -178,6 +189,12 @@ export default function ContactFormSelectors({
             }
           >
             {dict?.contacto?.form?.reason_opt5}
+          </option>
+          <option value={petroleroValue}>
+            {dict?.contacto?.form?.reason_petrolero}
+          </option>
+          <option value={informaticoValue}>
+            {dict?.contacto?.form?.reason_informatico}
           </option>
           <option
             value={

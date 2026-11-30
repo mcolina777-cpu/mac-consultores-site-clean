@@ -75,7 +75,9 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
         ? 'Representación Jurídica en Venezuela'
         : 'Legal Representation in Venezuela';
     } else if (rawMateria === 'petrolero') {
-      initialMotivo = locale === 'es' ? 'Consultoría Penal Corporativa' : 'Corporate Criminal Consulting';
+      initialMotivo = locale === 'es' ? 'Sector Petrolero' : 'Oil Sector';
+    } else if (rawMateria === 'informatico' || rawMateria === 'delitos-informaticos') {
+      initialMotivo = locale === 'es' ? 'Delitos Informáticos' : 'Cybercrimes';
     }
   }
 

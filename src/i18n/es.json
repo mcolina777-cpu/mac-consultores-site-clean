@@ -26,6 +26,8 @@
       "reason_opt3": "Segunda opinión sobre un proceso penal de contenido económico o corporativo en curso (sin sustituir a su abogado)",
       "reason_opt4": "Representación jurídica en Venezuela (asuntos y clientes en el exterior)",
       "reason_opt5": "Consultoría preventiva sobre riesgos corporativos y patrimoniales",
+      "reason_petrolero": "Asesoría jurídico-penal en el sector petrolero",
+      "reason_informatico": "Delitos informáticos y evidencia digital",
       "hint_practice": "La firma centra su práctica en derecho penal corporativo, asuntos de naturaleza económica y patrimonial, y representación jurídica en Venezuela para clientes en el exterior. Las solicitudes de evaluación Pro Bono se considerarán únicamente cuando sean compatibles con la naturaleza, especialización y capacidad operativa de la firma.",
       "label_penal": "Tipo de hechos (solo si su consulta es penal)",
       "penal_default": "No aplica / No es penal",
