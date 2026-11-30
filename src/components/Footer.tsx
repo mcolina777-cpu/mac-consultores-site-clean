@@ -92,7 +92,7 @@ export default function Footer({
   const proBonoLabel =
     f.link_pro_bono || (locale === "en" ? "Pro Bono Program" : "Programa Pro Bono");
 
-  const officeAddress = f.officeAddress || f.location || "Torre Financiera, Caracas";
+  const officeAddress = f.officeAddress || f.location || "Torre Financiera";
   const timezoneCity = f.timezoneCity || "Caracas, Venezuela";
   const ctaLabel =
     f.cta || (locale === "en" ? "ADMISSIONS & INQUIRIES" : "ADMISIÓN Y CONSULTAS");
@@ -132,7 +132,6 @@ export default function Footer({
               />
               <div className="footer-brand-titles">
                 <span className="footer-brand-name">{brandLabel}</span>
-                <span className="footer-brand-rif">{rifLabel}</span>
               </div>
             </Link>
             <p className="footer-brand-desc">{descLabel}</p>

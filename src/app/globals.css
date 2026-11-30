@@ -930,17 +930,6 @@ footer,
   margin: 0;
 }
 
-.footer-brand-rif {
-  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  font-size: 0.85rem;
-  font-weight: 600;
-  line-height: 1.45;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.70);
-  margin: 0;
-}
-
 .footer-brand-desc {
   font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
   font-size: 1.02rem;
@@ -1287,11 +1276,6 @@ footer,
   .footer-brand-name {
     font-size: 1.35rem;
     line-height: 1.22;
-  }
-
-  .footer-brand-rif {
-    font-size: 0.85rem;
-    letter-spacing: 0.08em;
   }
 
   .footer-brand-desc {
