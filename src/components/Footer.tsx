@@ -113,9 +113,9 @@ export default function Footer({
   return (
     <footer className="footer" role="contentinfo">
       <div className="container">
-        {/* Capa 1 & 2: Cuadrícula principal de 4 columnas */}
-        <div className="footer-grid">
-          {/* Columna 1: Identidad Institucional & Marca Boutique */}
+        {/* Bloque principal del footer (Banda superior + Banda Áreas de Práctica) */}
+        <div className="footer-main">
+          {/* 1. Marca Boutique */}
           <div className="footer-col footer-brand-col">
             <Link
               href={getRoute(locale, "home")}
@@ -137,7 +137,63 @@ export default function Footer({
             <p className="footer-brand-desc">{descLabel}</p>
           </div>
 
-          {/* Columna 2: Navegación de la Firma */}
+          {/* 2. Áreas de Práctica (Banda completa en escritorio y tablet; orden 2 en móvil) */}
+          <div
+            className="footer-services-band"
+            role="navigation"
+            aria-label={servicesTitle}
+          >
+            <h4 className="footer-title">{servicesTitle}</h4>
+            <ul className="footer-services-grid">
+              <li>
+                <Link href={getRoute(locale, "services.penal")}>
+                  {penalLabel}
+                </Link>
+              </li>
+              <li>
+                <Link href={getRoute(locale, "services.constitucional")}>
+                  {constitucionalLabel}
+                </Link>
+              </li>
+              <li>
+                <Link href={getRoute(locale, "services.delitos_informaticos")}>
+                  {delitosInformaticosLabel}
+                </Link>
+              </li>
+              <li>
+                <Link href={getRoute(locale, "services.consultoria_preventiva")}>
+                  {consultoriaPreventivaLabel}
+                </Link>
+              </li>
+              <li>
+                <Link href={getRoute(locale, "services.sector_petrolero")}>
+                  {sectorPetroleroLabel}
+                </Link>
+              </li>
+              <li>
+                <Link href={getRoute(locale, "services.consular")}>
+                  {consularLabel}
+                </Link>
+              </li>
+              <li>
+                <Link href={getRoute(locale, "services.international_cooperation")}>
+                  {colaboracionLabel}
+                </Link>
+              </li>
+              <li>
+                <Link href={getRoute(locale, "services.legal_intelligence")}>
+                  {legalIntelligenceLabel}
+                </Link>
+              </li>
+              <li>
+                <Link href={getRoute(locale, "probonoPenal")}>
+                  {proBonoLabel}
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* 3. Navegación Institucional */}
           <div
             className="footer-col footer-nav-col"
             role="navigation"
@@ -163,67 +219,7 @@ export default function Footer({
             </ul>
           </div>
 
-          {/* Columna 3: Áreas de Práctica / Servicios */}
-          <div
-            className="footer-col footer-services-col"
-            role="navigation"
-            aria-label={servicesTitle}
-          >
-            <h4 className="footer-title">{servicesTitle}</h4>
-            <div className="footer-services-subgrid">
-              <ul className="footer-links">
-                <li>
-                  <Link href={getRoute(locale, "services.penal")}>
-                    {penalLabel}
-                  </Link>
-                </li>
-                <li>
-                  <Link href={getRoute(locale, "services.constitucional")}>
-                    {constitucionalLabel}
-                  </Link>
-                </li>
-                <li>
-                  <Link href={getRoute(locale, "services.delitos_informaticos")}>
-                    {delitosInformaticosLabel}
-                  </Link>
-                </li>
-                <li>
-                  <Link href={getRoute(locale, "services.consultoria_preventiva")}>
-                    {consultoriaPreventivaLabel}
-                  </Link>
-                </li>
-                <li>
-                  <Link href={getRoute(locale, "services.sector_petrolero")}>
-                    {sectorPetroleroLabel}
-                  </Link>
-                </li>
-              </ul>
-              <ul className="footer-links">
-                <li>
-                  <Link href={getRoute(locale, "services.consular")}>
-                    {consularLabel}
-                  </Link>
-                </li>
-                <li>
-                  <Link href={getRoute(locale, "services.international_cooperation")}>
-                    {colaboracionLabel}
-                  </Link>
-                </li>
-                <li>
-                  <Link href={getRoute(locale, "services.legal_intelligence")}>
-                    {legalIntelligenceLabel}
-                  </Link>
-                </li>
-                <li>
-                  <Link href={getRoute(locale, "probonoPenal")}>
-                    {proBonoLabel}
-                  </Link>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          {/* Columna 4: Despacho, Sede y Admisión */}
+          {/* 4. Despacho, Sede y Contacto */}
           <div className="footer-col footer-contact-col">
             <h4 className="footer-title">{officesTitle}</h4>
             <ul className="footer-contact-list">
