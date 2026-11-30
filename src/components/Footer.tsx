@@ -15,6 +15,9 @@ type FooterDict = {
     offices_title?: string;
     penal?: string;
     constitucional?: string;
+    delitos_informaticos?: string;
+    consultoria_preventiva?: string;
+    sector_petrolero?: string;
     consular?: string;
     colaboracion?: string;
     legal_intelligence?: string;
@@ -71,6 +74,15 @@ export default function Footer({
   const penalLabel = f.penal || (locale === "en" ? "Criminal Law" : "Derecho Penal");
   const constitucionalLabel =
     f.constitucional || (locale === "en" ? "Constitutional Defense" : "Defensa Constitucional");
+  const delitosInformaticosLabel =
+    f.delitos_informaticos ||
+    (locale === "en" ? "Cybercrimes & Digital Evidence" : "Delitos Informáticos y Evidencia Digital");
+  const consultoriaPreventivaLabel =
+    f.consultoria_preventiva ||
+    (locale === "en" ? "Preventive Legal Consulting" : "Consultoría Jurídica Preventiva");
+  const sectorPetroleroLabel =
+    f.sector_petrolero ||
+    (locale === "en" ? "Oil Sector Advisory" : "Sector Petrolero");
   const consularLabel =
     f.consular || (locale === "en" ? "International Practice" : "Práctica Internacional");
   const colaboracionLabel =
@@ -168,6 +180,21 @@ export default function Footer({
               <li>
                 <Link href={getRoute(locale, "services.constitucional")}>
                   {constitucionalLabel}
+                </Link>
+              </li>
+              <li>
+                <Link href={getRoute(locale, "services.delitos_informaticos")}>
+                  {delitosInformaticosLabel}
+                </Link>
+              </li>
+              <li>
+                <Link href={getRoute(locale, "services.consultoria_preventiva")}>
+                  {consultoriaPreventivaLabel}
+                </Link>
+              </li>
+              <li>
+                <Link href={getRoute(locale, "services.sector_petrolero")}>
+                  {sectorPetroleroLabel}
                 </Link>
               </li>
               <li>

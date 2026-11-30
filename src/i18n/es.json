@@ -137,6 +137,9 @@
     "offices_title": "Sede y Contacto",
     "penal": "Derecho Penal",
     "constitucional": "Defensa Constitucional",
+    "delitos_informaticos": "Delitos Informáticos y Evidencia Digital",
+    "consultoria_preventiva": "Consultoría Jurídica Preventiva",
+    "sector_petrolero": "Sector Petrolero",
     "consular": "Práctica Internacional",
     "colaboracion": "Alianzas y Corresponsalía",
     "officeAddress": "Torre Financiera, Caracas",
@@ -511,7 +514,7 @@
     "btn": "INICIAR PROCESO DE ADMISIÓN"
   },
   "tramites_consulares": {
-    "title": "Asesoría e intervención jurídica especializada en Venezuela | Mac Consultores Jurídicos & Asociados",
+    "title": "Práctica Internacional | Mac Consultores Jurídicos & Asociados",
     "breadcrumb": "INTERNACIONAL",
     "h1": "Asesoría e intervención jurídica especializada en Venezuela",
     "subtitle": "Derecho penal corporativo, defensa penal y tutela constitucional para empresas, instituciones y personas situadas fuera de Venezuela.",
@@ -841,7 +844,7 @@
       "og_description": "Firma jurídica boutique en Caracas especializada en derecho penal, constitucional y asesoría internacional de alta complejidad."
     },
     "tramites_consulares": {
-      "title": "Asesoría e intervención jurídica especializada en Venezuela | Mac Consultores Jurídicos & Asociados",
+      "title": "Práctica Internacional | Mac Consultores Jurídicos & Asociados",
       "description": "Derecho penal corporativo, defensa penal y tutela constitucional para empresas, instituciones y personas situadas fuera de Venezuela.",
       "og_title": "Asesoría e intervención jurídica especializada en Venezuela | Mac Consultores Jurídicos & Asociados",
       "og_description": "Derecho penal corporativo, defensa penal y tutela constitucional para empresas, instituciones y personas situadas fuera de Venezuela."

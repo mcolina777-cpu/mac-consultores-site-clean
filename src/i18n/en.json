@@ -137,6 +137,9 @@
     "offices_title": "Headquarters & Contact",
     "penal": "Criminal Law",
     "constitucional": "Constitutional Defense",
+    "delitos_informaticos": "Cybercrimes & Digital Evidence",
+    "consultoria_preventiva": "Preventive Legal Consulting",
+    "sector_petrolero": "Oil Sector Advisory",
     "consular": "International Practice",
     "colaboracion": "Partnerships and Local Counsel",
     "officeAddress": "Torre Financiera, Caracas",
@@ -511,7 +514,7 @@
     "btn": "START ADMISSION PROCESS"
   },
   "tramites_consulares": {
-    "title": "Specialized Legal Counsel & Intervention in Venezuela | Mac Consultores Jurídicos & Asociados",
+    "title": "International Practice | Mac Consultores Jurídicos & Asociados",
     "breadcrumb": "INTERNATIONAL",
     "h1": "Specialized Legal Counsel & Intervention in Venezuela",
     "subtitle": "Corporate criminal law, criminal defense, and constitutional protection for companies, institutions, and individuals located outside Venezuela.",
@@ -841,7 +844,7 @@
       "og_description": "High-complexity legal solutions focused on strategy, prevention, and the comprehensive protection of our clients' interests."
     },
     "tramites_consulares": {
-      "title": "Specialized Legal Counsel & Intervention in Venezuela | Mac Consultores Jurídicos & Asociados",
+      "title": "International Practice | Mac Consultores Jurídicos & Asociados",
       "description": "Corporate criminal law, criminal defense, and constitutional protection for companies, institutions, and individuals located outside Venezuela.",
       "og_title": "Specialized Legal Counsel & Intervention in Venezuela | Mac Consultores Jurídicos & Asociados",
       "og_description": "Corporate criminal law, criminal defense, and constitutional protection for companies, institutions, and individuals located outside Venezuela."
