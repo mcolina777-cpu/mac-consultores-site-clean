@@ -205,15 +205,27 @@ export default function Footer({
                 <Link href={getRoute(locale, "home")}>{homeLabel}</Link>
               </li>
               <li>
+                <span className="footer-nav-sep" aria-hidden="true">
+                  ·
+                </span>
                 <Link href={getRoute(locale, "about")}>{aboutLabel}</Link>
               </li>
               <li>
+                <span className="footer-nav-sep" aria-hidden="true">
+                  ·
+                </span>
                 <Link href={getRoute(locale, "ourCeo")}>{ceoLabel}</Link>
               </li>
               <li>
+                <span className="footer-nav-sep" aria-hidden="true">
+                  ·
+                </span>
                 <Link href={getRoute(locale, "blog")}>{blogLabel}</Link>
               </li>
               <li>
+                <span className="footer-nav-sep" aria-hidden="true">
+                  ·
+                </span>
                 <Link href={getRoute(locale, "news")}>{newsLabel}</Link>
               </li>
             </ul>
