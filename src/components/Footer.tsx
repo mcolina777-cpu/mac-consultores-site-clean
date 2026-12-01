@@ -252,32 +252,27 @@ export default function Footer({
           </div>
         </div>
 
-        {/* Capa 3: Aviso Deontológico Institucional */}
-        <div className="footer-deontological">
-          <p>{deontologicalNotice}</p>
-        </div>
-
-        {/* Capa 4: Barra Legal Inferior, Huso Horario y Metadatos */}
+        {/* Capa 3: Barra Legal Inferior, Metadatos y Copyright */}
         <div className="footer-bottom">
           <div className="footer-bottom-info">
-            <p className="footer-copyright-text">
-              &copy; {new Date().getFullYear()} {copyrightText}
-            </p>
             <p className="footer-metadata">
-              <span>{rifLabel}</span>
+              <span className="footer-meta-item">{rifLabel}</span>{" "}
               <span className="footer-meta-sep" aria-hidden="true">
                 ·
-              </span>
-              <span>{timezoneCity}</span>
+              </span>{" "}
+              <span className="footer-meta-item">{timezoneCity}</span>{" "}
               <span className="footer-meta-sep" aria-hidden="true">
                 ·
-              </span>
+              </span>{" "}
               <span className="footer-localtime-wrap">
                 <span className="footer-localtime-label">
                   {localTimeLabel}:
                 </span>{" "}
-                <LocalClock locale={locale} />
+                <LocalClock locale={locale} /> (VET)
               </span>
+            </p>
+            <p className="footer-copyright-text">
+              &copy; {new Date().getFullYear()} {copyrightText}
             </p>
           </div>
           <div
@@ -291,6 +286,11 @@ export default function Footer({
             </Link>
             <Link href={getRoute(locale, "privacy")}>{privacyLabel}</Link>
           </div>
+        </div>
+
+        {/* Capa 4: Aviso Deontológico Institucional */}
+        <div className="footer-deontological">
+          <p>{deontologicalNotice}</p>
         </div>
       </div>
     </footer>

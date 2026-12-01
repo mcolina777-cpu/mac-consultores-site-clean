@@ -32,7 +32,6 @@ export default function LocalClock({ locale = "es" }: LocalClockProps) {
     <span 
       id="local-clock" 
       className="footer-localtime-value"
-      style={{ display: "inline-block", minWidth: "85px" }}
     >
       {localTime}
     </span>

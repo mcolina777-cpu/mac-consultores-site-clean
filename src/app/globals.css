@@ -1139,28 +1139,11 @@ padding: 80px 0 88px;
   outline-offset: 3px;
 }
 
-/* Capa 3: Aviso Deontológico */
-.footer-deontological {
+/* Capa 3: Barra Legal Inferior, Metadatos y Copyright */
+.footer-bottom {
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   padding: 24px 0 20px;
   margin-top: 36px;
-}
-
-.footer-deontological p {
-  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  font-size: 0.88rem;
-  line-height: 1.55;
-  font-weight: 400;
-  color: rgba(255, 255, 255, 0.70);
-  margin: 0;
-  text-align: left;
-  max-width: 860px;
-}
-
-/* Capa 4: Barra Legal Inferior */
-.footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.10);
-  padding-top: 22px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1170,7 +1153,7 @@ padding: 80px 0 88px;
 .footer-bottom-info {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 6px;
   text-align: left;
 }
 
@@ -1179,39 +1162,57 @@ padding: 80px 0 88px;
   font-size: 0.88rem;
   font-weight: 500;
   line-height: 1.50;
-  color: rgba(255, 255, 255, 0.80);
+  color: rgba(255, 255, 255, 0.90);
   margin: 0;
   text-align: left;
 }
 
 .footer-metadata {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
+  display: block;
   font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  font-size: 0.88rem;
-  font-weight: 500;
+  font-size: 0.82rem;
+  font-weight: 400;
   line-height: 1.50;
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(255, 255, 255, 0.78);
   margin: 0;
   text-align: left;
 }
 
 .footer-meta-sep {
-  color: rgba(255, 255, 255, 0.40);
+  color: rgba(255, 255, 255, 0.50);
 }
 
 .footer-localtime-wrap {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
+  display: inline;
   font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
 }
 
 .footer-localtime-label,
-.footer-localtime-value {
+.footer-localtime-value,
+#local-clock {
   font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+}
+
+#local-clock {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Capa 4: Aviso Deontológico Institucional */
+.footer-deontological {
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+  padding: 18px 0 0;
+  margin-top: 0;
+}
+
+.footer-deontological p {
+  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.72);
+  margin: 0;
+  text-align: left;
+  max-width: 860px;
 }
 
 .footer-legal-links {
@@ -1487,26 +1488,14 @@ padding: 80px 0 88px;
     justify-content: center;
   }
 
-  /* 5. Bloque Aviso Deontológico */
-  .footer-deontological {
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
-    padding: 24px 0 20px;
-    margin-top: 24px;
-  }
-
-  .footer-deontological p {
-    font-size: 0.88rem;
-    line-height: 1.55;
-    text-align: left;
-  }
-
-  /* 6. Bloque Barra Legal Inferior */
+  /* 5. Bloque Barra Legal Inferior */
   .footer-bottom {
-    border-top: 1px solid rgba(255, 255, 255, 0.10);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
-    padding-top: 20px;
+    padding: 20px 0;
+    margin-top: 24px;
     text-align: left;
   }
 
@@ -1524,9 +1513,8 @@ padding: 80px 0 88px;
 
   .footer-metadata {
     text-align: left;
-    font-size: 0.88rem;
+    font-size: 0.82rem;
     line-height: 1.50;
-    gap: 6px 8px;
   }
 
   .footer-legal-links {
@@ -1545,6 +1533,34 @@ padding: 80px 0 88px;
     display: inline-flex;
     align-items: center;
     padding: 4px 0;
+  }
+
+  /* 6. Bloque Aviso Deontológico */
+  .footer-deontological {
+    border-top: 1px solid rgba(255, 255, 255, 0.10);
+    padding: 16px 0 0;
+    margin-top: 0;
+  }
+
+  .footer-deontological p {
+    font-size: 0.78rem;
+    line-height: 1.55;
+    text-align: left;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-metadata {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 4px;
+    width: 100%;
+  }
+
+  .footer-meta-sep {
+    display: none;
   }
 }
 
@@ -2549,7 +2565,7 @@ padding: 80px 0 88px;
 }
 
 .footer-localtime-value {
-    margin-left: 0.15rem;
+    font-variant-numeric: tabular-nums;
 }
 
 @media (max-width: 640px) {
