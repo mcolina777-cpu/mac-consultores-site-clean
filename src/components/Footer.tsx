@@ -268,7 +268,7 @@ export default function Footer({
                 <span className="footer-localtime-label">
                   {localTimeLabel}:
                 </span>{" "}
-                <LocalClock locale={locale} /> (VET)
+                <LocalClock locale={locale} /> (UTC−4)
               </span>
             </p>
             <p className="footer-copyright-text">
