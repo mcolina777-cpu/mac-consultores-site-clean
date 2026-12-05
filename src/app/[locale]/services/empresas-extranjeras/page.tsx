@@ -66,7 +66,7 @@ export default async function EmpresasExtranjerasService({ params }: Props) {
   const data = dict?.empresas_extranjeras;
 
   return (
-    <main className="page-article">
+    <main id="contenido-principal" className="page-article">
       {/* HEADER INSTITUCIONAL */}
       <header className="page-header header-soft-bg">
         <div className="container">

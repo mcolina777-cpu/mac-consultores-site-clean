@@ -76,7 +76,7 @@ export default async function Home({ params }: Props) {
   const blogRoute = getRoute(locale, 'blog');
 
   return (
-    <main>
+    <main id="contenido-principal">
       <Hero dict={dict.hero} locale={locale} />
 
       {/* SECCIÓN FIRMA (PRESENTACIÓN EJECUTIVA) */}

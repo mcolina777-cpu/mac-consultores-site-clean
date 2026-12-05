@@ -55,7 +55,7 @@ export default async function OurCeo({ params }: { params: Promise<{ locale: str
   const d = dict.ceo;
 
   return (
-    <main className="page-our-ceo">
+    <main id="contenido-principal" className="page-our-ceo">
       {/* 1. HERO PROFESIONAL */}
       <header className="page-header header-soft-bg">
         <div className="container">

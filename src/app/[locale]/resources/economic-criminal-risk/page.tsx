@@ -71,7 +71,7 @@ export default async function EconomicCriminalRisk({ params }: Props) {
   };
 
   return (
-    <main className="page-economic-criminal-risk">
+    <main id="contenido-principal" className="page-economic-criminal-risk">
       <header className="page-header header-soft-bg">
         <div className="container">
           <span className="section-tag">

@@ -60,7 +60,7 @@ export default async function BlogIndex({ params }: Props) {
   const isEs = locale === 'es';
 
   return (
-    <main className="page-blog">
+    <main id="contenido-principal" className="page-blog">
       {/* HEADER PRINCIPAL */}
       <header className="page-header header-soft-bg">
         <div className="container">

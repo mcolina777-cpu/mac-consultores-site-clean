@@ -55,7 +55,7 @@ export default async function EjercicioForensePage({ params }: { params: Promise
   const isEs = locale === 'es';
 
   return (
-    <main className="page-ejercicio-forense">
+    <main id="contenido-principal" className="page-ejercicio-forense">
       {/* HEADER DE LA PÁGINA */}
       <header className="page-header header-soft-bg">
         <div className="container">

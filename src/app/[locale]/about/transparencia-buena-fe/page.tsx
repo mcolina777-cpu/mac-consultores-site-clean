@@ -40,7 +40,7 @@ export default async function TransparenciaBuenaFePage({ params }: { params: Pro
   const isEs = locale === 'es';
 
   return (
-    <main className="page-transparencia-buena-fe">
+    <main id="contenido-principal" className="page-transparencia-buena-fe">
       {/* HEADER DE LA PÁGINA */}
       <header className="page-header header-soft-bg">
         <div className="container">

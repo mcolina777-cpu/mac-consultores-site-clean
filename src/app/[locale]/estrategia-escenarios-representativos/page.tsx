@@ -71,7 +71,7 @@ export default async function EstrategiaEscenariosRepresentativos({ params }: Pr
   };
 
   return (
-    <main className="page-article">
+    <main id="contenido-principal" className="page-article">
       <header className="page-header header-soft-bg">
         <div className="container">
           <span className="section-tag">

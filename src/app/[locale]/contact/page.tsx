@@ -85,7 +85,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
   const isEs = locale === 'es';
 
   return (
-    <main className="page-contacto">
+    <main id="contenido-principal" className="page-contacto">
       <header className="page-header">
         <div className="container">
           <span className="breadcrumb">{dict?.contacto?.breadcrumb}</span>

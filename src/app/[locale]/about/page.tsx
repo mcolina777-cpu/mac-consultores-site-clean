@@ -55,7 +55,7 @@ export default async function QuienesSomos({ params }: { params: Promise<{ local
   const d = dict.quienes_somos;
 
   return (
-    <main className="page-quienes-somos">
+    <main id="contenido-principal" className="page-quienes-somos">
       {/* 1. HERO INSTITUCIONAL */}
       <header className="page-header header-soft-bg">
         <div className="container">

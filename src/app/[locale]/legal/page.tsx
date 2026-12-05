@@ -65,7 +65,7 @@ export default async function AvisoLegal({ params }: { params: Promise<{ locale:
   const closingCard = notice?.closing_card;
 
   return (
-    <main className="page-legal">
+    <main id="contenido-principal" className="page-legal">
       <header className="page-header">
         <div className="container">
           <span className="breadcrumb">

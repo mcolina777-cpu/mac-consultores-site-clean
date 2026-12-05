@@ -66,7 +66,7 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
   const returnUrl = getRoute(locale, 'services.consular');
 
   return (
-    <main className="page-consular-detail">
+    <main id="contenido-principal" className="page-consular-detail">
       {/* Encabezado principal */}
       <header className="page-header header-soft-bg">
         <div className="container">

@@ -70,6 +70,9 @@ export default async function RootLayout({
   return (
     <html lang={locale} className={`${cormorantGaramond.variable} ${inter.variable}`}>
       <body className="page-firma">
+        <a href="#contenido-principal" className="skip-link">
+          {locale === "en" ? "Skip to main content" : "Saltar al contenido principal"}
+        </a>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

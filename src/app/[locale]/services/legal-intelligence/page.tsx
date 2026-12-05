@@ -78,7 +78,7 @@ export default async function LegalIntelligencePage({ params }: Props) {
   const breadcrumbText = `${breadcrumbHome.toUpperCase()} / ${breadcrumbServices.toUpperCase()} / ${breadcrumbCurrent.toUpperCase()}`;
 
   return (
-    <main className="page-article">
+    <main id="contenido-principal" className="page-article">
       {/* HEADER INSTITUCIONAL Y BREADCRUMB */}
       <header className="page-header header-soft-bg">
         <div className="container">

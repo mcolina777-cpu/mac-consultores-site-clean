@@ -62,7 +62,7 @@ export default async function ColaboracionInternacional({ params }: { params: Pr
   const data = dict?.colaboracion_internacional;
 
   return (
-    <main className="page-colaboracion-internacional">
+    <main id="contenido-principal" className="page-colaboracion-internacional">
       <header className="page-header header-soft-bg">
         <div className="container">
           <span className="section-tag">{data?.breadcrumb}</span>

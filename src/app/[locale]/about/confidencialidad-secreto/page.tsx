@@ -40,7 +40,7 @@ export default async function ConfidencialidadSecretoPage({ params }: { params: 
   const isEs = locale === 'es';
 
   return (
-    <main className="page-confidencialidad-secreto">
+    <main id="contenido-principal" className="page-confidencialidad-secreto">
       {/* HEADER DE LA PÁGINA */}
       <header className="page-header header-soft-bg">
         <div className="container">

@@ -25,7 +25,7 @@ export default function LocaleError({
   const locale = isEn ? "en" : "es";
 
   return (
-    <main>
+    <main id="contenido-principal">
       <header className="page-header header-soft-bg">
         <div className="container">
           <span className="section-tag">

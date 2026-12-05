@@ -61,7 +61,7 @@ export default async function Noticias({ params }: Props) {
   const isEs = locale === 'es';
 
   return (
-    <main>
+    <main id="contenido-principal">
       <header className="page-header">
         <div className="container">
           <span className="breadcrumb">{dict?.noticias?.breadcrumb}</span>

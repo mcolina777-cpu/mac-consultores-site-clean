@@ -56,7 +56,7 @@ export default async function ReglamentoProBono({ params }: { params: Promise<{ 
   const data = dict?.reglamento_pro_bono;
 
   return (
-    <main className="page-reglamento-probono">
+    <main id="contenido-principal" className="page-reglamento-probono">
       {/* Header Institucional */}
       <header className="page-header">
         <div className="container">

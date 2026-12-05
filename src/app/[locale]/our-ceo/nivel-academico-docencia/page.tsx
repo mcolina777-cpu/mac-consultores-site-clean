@@ -55,7 +55,7 @@ export default async function NivelAcademicoDocenciaPage({ params }: { params: P
   const isEs = locale === 'es';
 
   return (
-    <main className="page-nivel-academico">
+    <main id="contenido-principal" className="page-nivel-academico">
       {/* HEADER DE LA PÁGINA */}
       <header className="page-header header-soft-bg">
         <div className="container">

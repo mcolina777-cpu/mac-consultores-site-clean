@@ -55,7 +55,7 @@ export default async function CasacionTutelaPage({ params }: { params: Promise<{
   const isEs = locale === 'es';
 
   return (
-    <main className="page-casacion-tutela">
+    <main id="contenido-principal" className="page-casacion-tutela">
       {/* HEADER DE LA PÁGINA */}
       <header className="page-header header-soft-bg">
         <div className="container">

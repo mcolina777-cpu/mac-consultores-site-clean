@@ -40,7 +40,7 @@ export default async function IndependenciaTecnicaPage({ params }: { params: Pro
   const isEs = locale === 'es';
 
   return (
-    <main className="page-independencia-tecnica">
+    <main id="contenido-principal" className="page-independencia-tecnica">
       {/* HEADER DE LA PÁGINA */}
       <header className="page-header header-soft-bg">
         <div className="container">

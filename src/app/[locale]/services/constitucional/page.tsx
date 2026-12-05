@@ -73,7 +73,7 @@ export default async function ServicesConstitucional({ params }: Props) {
   };
 
   return (
-    <main className="page-constitucional">
+    <main id="contenido-principal" className="page-constitucional">
       <header className="page-header header-soft-bg">
         <div className="container">
           <span className="section-tag">

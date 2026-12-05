@@ -56,7 +56,7 @@ export default async function Servicios({ params }: { params: Promise<{ locale: 
   const isEs = locale === 'es';
 
   return (
-    <main className="page-servicios">
+    <main id="contenido-principal" className="page-servicios">
       <header className="page-header header-soft-bg">
         <div className="container">
           <span className="section-tag">

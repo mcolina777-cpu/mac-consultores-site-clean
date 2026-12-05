@@ -71,7 +71,7 @@ export default async function DefenseDocumentation({ params }: Props) {
   };
 
   return (
-    <main className="page-defense-documentation">
+    <main id="contenido-principal" className="page-defense-documentation">
       <header className="page-header header-soft-bg">
         <div className="container">
           <span className="section-tag">

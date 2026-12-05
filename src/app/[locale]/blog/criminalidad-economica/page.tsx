@@ -62,7 +62,7 @@ export default async function BlogCriminalidadEconomica({ params }: Props) {
   const isEs = locale === 'es';
 
   return (
-    <main className="page-article">
+    <main id="contenido-principal" className="page-article">
       {/* HEADER INSTITUCIONAL */}
       <header className="page-header header-soft-bg">
         <div className="container">

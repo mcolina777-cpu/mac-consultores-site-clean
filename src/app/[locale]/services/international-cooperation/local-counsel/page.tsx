@@ -59,7 +59,7 @@ export default async function LocalCounselPage({ params }: { params: Promise<{ l
   const data = dict?.colaboracion_internacional?.landing_t1;
 
   return (
-    <main className="page-consular-detail">
+    <main id="contenido-principal" className="page-consular-detail">
       <header className="page-header header-soft-bg">
         <div className="container">
           <h1 className="mb-1-5rem serif">{data?.h1}</h1>

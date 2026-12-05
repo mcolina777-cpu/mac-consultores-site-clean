@@ -40,7 +40,7 @@ export default async function LegalidadDiligenciaPage({ params }: { params: Prom
   const isEs = locale === 'es';
 
   return (
-    <main className="page-legalidad-diligencia">
+    <main id="contenido-principal" className="page-legalidad-diligencia">
       {/* HEADER DE LA PÁGINA */}
       <header className="page-header header-soft-bg">
         <div className="container">

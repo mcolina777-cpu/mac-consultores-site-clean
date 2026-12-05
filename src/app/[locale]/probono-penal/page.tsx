@@ -53,7 +53,7 @@ export default async function ProBonoPenal({ params }: { params: Promise<{ local
   const isEs = locale === 'es';
 
   return (
-    <main className="page-probono">
+    <main id="contenido-principal" className="page-probono">
       <header className="page-header">
         <div className="container">
           <span className="breadcrumb">{data?.tag}</span>

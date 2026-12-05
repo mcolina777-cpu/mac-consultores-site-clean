@@ -73,7 +73,7 @@ export default async function InternationalLegalServices({
   };
 
   return (
-    <main className="page-international-legal-services">
+    <main id="contenido-principal" className="page-international-legal-services">
       <header className="page-header header-soft-bg">
         <div className="container">
           <span className="section-tag">

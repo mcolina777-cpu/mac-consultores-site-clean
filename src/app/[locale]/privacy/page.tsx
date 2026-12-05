@@ -65,7 +65,7 @@ export default async function Privacidad({ params }: { params: Promise<{ locale:
   const closingCard = privacy?.closing_card;
 
   return (
-    <main className="page-legal">
+    <main id="contenido-principal" className="page-legal">
       <header className="page-header">
         <div className="container">
           <span className="breadcrumb">

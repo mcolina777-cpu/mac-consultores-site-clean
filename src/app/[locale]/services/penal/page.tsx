@@ -71,7 +71,7 @@ export default async function ServicesPenal({ params }: Props) {
   };
 
   return (
-    <main className="page-penal">
+    <main id="contenido-principal" className="page-penal">
       <header className="page-header header-soft-bg">
         <div className="container">
           <span className="section-tag">

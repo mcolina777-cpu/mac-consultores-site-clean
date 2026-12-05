@@ -67,7 +67,7 @@ export default async function ServicesDelitosInformaticos({ params }: { params: 
   };
 
   return (
-    <main className="page-article">
+    <main id="contenido-principal" className="page-article">
       <header className="page-header header-soft-bg">
         <div className="container">
           <span className="section-tag">

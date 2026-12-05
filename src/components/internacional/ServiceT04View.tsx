@@ -51,7 +51,7 @@ export default function ServiceT04View({ locale, data }: { locale: string; data:
   const isEs = locale === 'es';
 
   return (
-    <main className="page-consular-detail">
+    <main id="contenido-principal" className="page-consular-detail">
       <header className="page-header header-soft-bg">
         <div className="container">
           <span className="section-tag">{data?.tag}</span>

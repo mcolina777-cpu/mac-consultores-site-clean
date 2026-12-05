@@ -4318,3 +4318,32 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
 }
 
 
+/* SKIP LINK - INICIO */
+.skip-link {
+  position: absolute;
+  top: -120px;
+  left: 1rem;
+  z-index: 11000;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--primary-dark);
+  color: var(--text-white);
+  font-family: var(--font-inter), "Inter", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-decoration: none;
+  border: 2px solid var(--accent);
+  border-radius: 6px;
+  box-shadow: 0 10px 25px rgba(0, 31, 56, 0.35);
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  color: var(--text-white);
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+/* SKIP LINK - FIN */

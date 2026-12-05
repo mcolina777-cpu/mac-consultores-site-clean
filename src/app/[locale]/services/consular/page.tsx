@@ -61,7 +61,7 @@ export default async function InternacionalPage({ params }: { params: Promise<{ 
   const isEs = locale === 'es';
 
   return (
-    <main className="page-tramites-consulares">
+    <main id="contenido-principal" className="page-tramites-consulares">
       <header className="page-header header-soft-bg">
         <div className="container">
           <span className="section-tag">{dict?.tramites_consulares?.breadcrumb}</span>
