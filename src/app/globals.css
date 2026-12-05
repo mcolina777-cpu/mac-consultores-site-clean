@@ -2370,6 +2370,22 @@ padding: 80px 0 88px;
         margin: 0 4px;
         font-size: 0.85rem;
     }
+
+    nav .nav-links li.lang-selector {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+
+    nav .nav-links a.lang-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: auto;
+        min-width: 44px;
+        min-height: 44px;
+    }
 }
 
 /* =========================================================================
