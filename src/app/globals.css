@@ -2104,6 +2104,22 @@ padding: 80px 0 88px;
     opacity: 0.3;
 }
 
+@media (min-width: 1025px) {
+    nav .nav-links li.lang-selector {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        width: auto;
+    }
+
+    nav .nav-links a.lang-btn {
+        display: inline-flex;
+        align-items: center;
+        width: auto;
+        padding: 0;
+    }
+}
+
 /* Lang selector mobile moved to unified block */
 /* Contact mobile moved to unified block */
 
