@@ -5,6 +5,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { getDictionary } from "@/i18n/getDictionary";
 import WhatsAppFloatButton from "@/components/WhatsAppFloatButton";
+import { BASE_URL } from "@/lib/site";
+import { CONTACT_EMAIL } from "@/lib/constants";
 
 const cormorantGaramond = Cormorant_Garamond({
   subsets: ["latin"],
@@ -25,9 +27,20 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://mac-consultores-site-clean.vercel.app'),
+  metadataBase: new URL(BASE_URL),
   title: "Mac Consultores Jurídicos & Asociados | Excelencia Legal",
   description: "Firma boutique en Caracas especializada en litigio penal de alta complejidad, derecho constitucional y compliance corporativo preventivo.",
+  manifest: "/site.webmanifest",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", type: "image/x-icon" },
+      { url: "/assets/mac/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/assets/mac/mac-icon-192.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: [
+      { url: "/assets/mac/apple-touch-icon.png" },
+    ],
+  },
 };
 
 export function generateStaticParams() {
@@ -45,15 +58,22 @@ export default async function RootLayout({
   const { locale } = await params;
   const dict = await getDictionary(locale);
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    name: "Mac Consultores Jurídicos & Asociados",
+    url: BASE_URL,
+    email: CONTACT_EMAIL,
+    inLanguage: ["es", "en"],
+  };
+
   return (
     <html lang={locale} className={`${cormorantGaramond.variable} ${inter.variable}`}>
-      <head>
-        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-        <link rel="icon" type="image/png" sizes="32x32" href="/assets/mac/favicon-32x32.png" />
-        <link rel="icon" type="image/png" sizes="192x192" href="/assets/mac/mac-icon-192.png" />
-        <link rel="apple-touch-icon" href="/assets/mac/apple-touch-icon.png" />
-      </head>
       <body className="page-firma">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <Navbar dict={dict.nav} locale={locale} />
         {children}
         <Footer dict={dict} locale={locale} />

@@ -26,6 +26,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         en: `https://mac-consultores-site-clean.vercel.app/en/about/legalidad-diligencia`,
       },
     },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/assets/img/logo-mac-og.jpg'],
+    },
   };
 }
 

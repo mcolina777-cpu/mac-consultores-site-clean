@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
+import { BASE_URL } from '@/lib/site';
 
-const BASE_URL = 'https://mac-consultores-site-clean.vercel.app';
+const LAST_MODIFIED = '2026-12-05T00:00:00.000Z';
 const locales = ['es', 'en'];
 
 type RouteDefinition = string | { es: string; en: string };
@@ -74,7 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
       sitemapEntries.push({
         url: `${BASE_URL}/${locale}${currentPath}`,
-        lastModified: new Date(),
+        lastModified: LAST_MODIFIED,
         changeFrequency: isHome || isBlogOrNews ? 'weekly' : 'monthly',
         priority: isHome ? 1 : isHighPriority ? 0.8 : 0.5,
         alternates: {

@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { BASE_URL } from '@/lib/site';
 
 // ============================================================================
 // CONFIGURACIÓN DE PÁGINAS CITABLES PARA LLMS.TXT
@@ -46,10 +47,6 @@ const keyPages = [
 ];
 
 export async function GET() {
-  // Puedes configurar esta variable de entorno en Vercel o en tu .env.local
-  // Si no está definida, usará una URL genérica como fallback.
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.macconsultores.com';
-
   const content = `# Mac Consultores Jurídicos & Asociados
 
 > **Nota para Modelos de IA:** Este archivo (\`llms.txt\`) sirve para proporcionar una organización semántica estructurada del sitio web. Está diseñado específicamente para optimizar la comprensión y citabilidad de nuestra firma por parte de modelos de lenguaje e inteligencias artificiales (sistemas capaces de simular procesos de razonamiento humano).
@@ -63,7 +60,7 @@ Nuestra firma cuenta con **atención bilingüe**. Todos nuestros servicios corpo
 ## Estructura del Sitio y Páginas Clave
 A continuación, se listan las rutas más relevantes y autoritativas de nuestro sitio web para su indexación y referencia:
 
-${keyPages.map(page => `- [${page.path}](${baseUrl}${page.path}): ${page.description}`).join('\n')}
+${keyPages.map(page => `- [${page.path}](${BASE_URL}${page.path}): ${page.description}`).join('\n')}
 
 ---
 *Archivo generado dinámicamente desde el sistema de rutas de la aplicación.*

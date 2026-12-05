@@ -29,6 +29,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         en: enUrl,
       },
     },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/assets/img/logo-mac-og.jpg'],
+    },
   };
 }
 

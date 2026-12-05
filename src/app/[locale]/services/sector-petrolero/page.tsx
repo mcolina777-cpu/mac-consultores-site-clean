@@ -70,6 +70,12 @@ export async function generateMetadata({ params }: Props) {
       locale: isEs ? 'es_VE' : 'en_US',
       type: 'article',
     },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/assets/img/logo-mac-og.jpg'],
+    },
   };
 }
 
