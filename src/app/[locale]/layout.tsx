@@ -77,9 +77,7 @@ export default async function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <header>
-          <Navbar dict={dict.nav} locale={locale} />
-        </header>
+        <Navbar dict={dict.nav} locale={locale} />
         {children}
         <Footer dict={dict} locale={locale} />
         <WhatsAppFloatButton />
