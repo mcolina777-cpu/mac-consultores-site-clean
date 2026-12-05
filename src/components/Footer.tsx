@@ -111,7 +111,7 @@ export default function Footer({
       : "Mac Consultores Jurídicos & Asociados. Todos los derechos reservados.");
 
   return (
-    <footer className="footer" role="contentinfo">
+    <footer className="footer">
       <div className="container">
         {/* Bloque principal del footer (Banda superior + Banda Áreas de Práctica) */}
         <div className="footer-main">
@@ -138,12 +138,11 @@ export default function Footer({
           </div>
 
           {/* 2. Áreas de Práctica (Banda completa en escritorio y tablet; orden 2 en móvil) */}
-          <div
+          <nav
             className="footer-services-band"
-            role="navigation"
             aria-label={servicesTitle}
           >
-            <h4 className="footer-title">{servicesTitle}</h4>
+            <h2 className="footer-title">{servicesTitle}</h2>
             <ul className="footer-services-grid">
               <li>
                 <Link href={getRoute(locale, "services.penal")}>
@@ -191,15 +190,14 @@ export default function Footer({
                 </Link>
               </li>
             </ul>
-          </div>
+          </nav>
 
           {/* 3. Navegación Institucional */}
-          <div
+          <nav
             className="footer-col footer-nav-col"
-            role="navigation"
             aria-label={navTitle}
           >
-            <h4 className="footer-title">{navTitle}</h4>
+            <h2 className="footer-title">{navTitle}</h2>
             <ul className="footer-links">
               <li>
                 <Link href={getRoute(locale, "home")}>{homeLabel}</Link>
@@ -229,11 +227,11 @@ export default function Footer({
                 <Link href={getRoute(locale, "news")}>{newsLabel}</Link>
               </li>
             </ul>
-          </div>
+          </nav>
 
           {/* 4. Despacho, Sede y Contacto */}
           <div className="footer-col footer-contact-col">
-            <h4 className="footer-title">{officesTitle}</h4>
+            <h2 className="footer-title">{officesTitle}</h2>
             <ul className="footer-contact-list">
               <li className="footer-contact-item">
                 <span className="footer-contact-val">{officeAddress}</span>
@@ -255,7 +253,6 @@ export default function Footer({
               <Link
                 href={getRoute(locale, "contact")}
                 className="footer-cta-btn"
-                role="button"
                 aria-label={ctaLabel}
               >
                 <span>{ctaLabel}</span>
@@ -287,7 +284,7 @@ export default function Footer({
               &copy; {new Date().getFullYear()} {copyrightText}
             </p>
           </div>
-          <div
+          <nav
             className="footer-legal-links"
             aria-label={
               locale === "en" ? "Legal Information" : "Información Legal"
@@ -297,7 +294,7 @@ export default function Footer({
               {legalNoticeLabel}
             </Link>
             <Link href={getRoute(locale, "privacy")}>{privacyLabel}</Link>
-          </div>
+          </nav>
         </div>
 
         {/* Capa 4: Aviso Deontológico Institucional */}

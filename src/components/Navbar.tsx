@@ -247,7 +247,10 @@ export default function Navbar({ dict, locale }: { dict: Record<string, string>,
   };
 
   return (
-    <nav ref={navRef}>
+    <nav
+      ref={navRef}
+      aria-label={locale === 'en' ? 'Main navigation' : 'Navegación principal'}
+    >
       <div className="container">
         <Link href={getRoute(locale, "home")} className="logo no-underline" onClick={closeMenu}>
           <LogoSVG />
