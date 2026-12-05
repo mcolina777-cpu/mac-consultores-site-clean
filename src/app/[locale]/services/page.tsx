@@ -123,8 +123,8 @@ export default async function Servicios({ params }: { params: Promise<{ locale: 
                 <img
                   src="/assets/img/SERVICIOS.jpeg"
                   alt="Sala de Reuniones y Despacho en Mac Consultores"
-                  width={1792}
-                  height={2398}
+                  width={1200}
+                  height={1606}
                   fetchPriority="high"
                   style={{ maxHeight: 'none' }}
                 />

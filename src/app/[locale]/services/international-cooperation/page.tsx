@@ -89,7 +89,6 @@ export default async function ColaboracionInternacional({ params }: { params: Pr
                   alt="Colaboración Internacional"
                   width="1082"
                   height="1453"
-                  loading="lazy"
                   style={{ maxHeight: 'none', height: 'auto' }}
                 />
               </picture>

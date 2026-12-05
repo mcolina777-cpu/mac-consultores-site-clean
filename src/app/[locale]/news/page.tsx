@@ -117,8 +117,8 @@ export default async function Noticias({ params }: Props) {
                     src="/assets/img/OFICINA_1.jpg"
                     alt={dict?.noticias?.news_1?.title || (isEs ? 'RIF sin fecha de vencimiento' : 'RIF validity without an expiry date')}
                     className="news-img"
-                    width="2752"
-                    height="1536"
+                    width="1000"
+                    height="558"
                     loading="lazy"
                   />
                 </picture>
@@ -151,8 +151,8 @@ export default async function Noticias({ params }: Props) {
                     src="/assets/img/OFICINA_2.jpg"
                     alt={dict?.noticias?.news_2?.title || (isEs ? 'Publicidad digital e identificación fiscal' : 'Digital advertising and tax identification')}
                     className="news-img"
-                    width="2752"
-                    height="1536"
+                    width="1000"
+                    height="558"
                     loading="lazy"
                   />
                 </picture>
@@ -185,8 +185,8 @@ export default async function Noticias({ params }: Props) {
                     src="/assets/img/OFICINA_3.jpg"
                     alt={dict?.noticias?.news_3?.title || (isEs ? 'Derogatoria del régimen de homologación de sistemas de facturación' : 'Repeal of the approval regime for invoicing systems')}
                     className="news-img"
-                    width="2752"
-                    height="1536"
+                    width="1000"
+                    height="558"
                     loading="lazy"
                   />
                 </picture>

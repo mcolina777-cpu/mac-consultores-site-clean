@@ -114,9 +114,8 @@ export default async function InternacionalPage({ params }: { params: Promise<{ 
                 <img
                   src="/assets/img/INTERNACIONAL.jpeg"
                   alt={isEs ? "Sala de Reuniones Internacionales en Mac Consultores" : "International Meeting Room at Mac Consultores"}
-                  width={1792}
-                  height={2400}
-                  loading="lazy"
+                  width={1200}
+                  height={1607}
                   style={{ maxHeight: 'none' }}
                 />
               </picture>

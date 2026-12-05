@@ -90,8 +90,8 @@ export default async function OurCeo({ params }: { params: Promise<{ locale: str
                 <img
                   src="/assets/img/OFICINA_2_1.jpeg"
                   alt="Dr. Marco A. Colina G. - Director General de Mac Consultores"
-                  width={1536}
-                  height={2048}
+                  width={1003}
+                  height={1568}
                   fetchPriority="high"
                 />
               </picture>
