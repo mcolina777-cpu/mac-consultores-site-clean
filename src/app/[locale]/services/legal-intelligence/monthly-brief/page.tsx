@@ -315,9 +315,9 @@ export default async function MonthlyBriefPage({ params }: Props) {
                     {data.preliminary_assessment.tag}
                   </span>
                 )}
-                <h3 className="serif mb-1rem" style={{ fontSize: '1.35rem', color: 'var(--primary, #002845)' }}>
+                <h2 className="serif mb-1rem" style={{ fontSize: '1.35rem', color: 'var(--primary, #002845)' }}>
                   {data.preliminary_assessment.title}
-                </h3>
+                </h2>
                 <p className="mb-1rem" style={{ lineHeight: 1.75, fontSize: '1rem', color: 'var(--text-main, #1f2937)' }}>
                   {data.preliminary_assessment.paragraph_1}
                 </p>
@@ -377,9 +377,9 @@ export default async function MonthlyBriefPage({ params }: Props) {
                 lineHeight: '1.6',
               }}
             >
-              <h4 className="serif font-bold text-primary mb-0-5rem" style={{ fontSize: '1rem' }}>
+              <h2 className="serif font-bold text-primary mb-0-5rem" style={{ fontSize: '1rem' }}>
                 {data?.disclaimer?.title}
-              </h4>
+              </h2>
               <p className="mb-0 text-muted" style={{ margin: 0, fontSize: '0.9rem' }}>
                 {data?.disclaimer?.text}
               </p>
