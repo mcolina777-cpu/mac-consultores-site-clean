@@ -1672,7 +1672,7 @@ export default function PreliminaryAssessmentModal({ dict, locale }: AssessmentM
                       </p>
 
                       {/* RESUMEN ORDENADO CON ACCIÓN EDITAR */}
-                      <h4
+                      <h3
                         className="serif"
                         style={{
                           fontSize: '1.15rem',
@@ -1681,7 +1681,7 @@ export default function PreliminaryAssessmentModal({ dict, locale }: AssessmentM
                         }}
                       >
                         {t.step_4?.summary_title || 'Resumen de su solicitud'}
-                      </h4>
+                      </h3>
 
                       {/* RESUMEN PASO 1 */}
                       <div className="mli-review-section">
@@ -1806,7 +1806,7 @@ export default function PreliminaryAssessmentModal({ dict, locale }: AssessmentM
                       </div>
 
                       {/* DECLARACIONES OBLIGATORIAS */}
-                      <h4
+                      <h3
                         className="serif"
                         style={{
                           fontSize: '1.15rem',
@@ -1816,7 +1816,7 @@ export default function PreliminaryAssessmentModal({ dict, locale }: AssessmentM
                         }}
                       >
                         {t.step_4?.declarations_title || 'Declaraciones obligatorias'} *
-                      </h4>
+                      </h3>
 
                       <div style={{ marginBottom: '1.5rem' }}>
                         <label className="mli-checkbox-card">
