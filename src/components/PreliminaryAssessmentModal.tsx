@@ -572,7 +572,7 @@ export default function PreliminaryAssessmentModal({ dict, locale }: AssessmentM
             >
               {t.trigger_tag || 'MAC LEGAL INTELLIGENCE'}
             </span>
-            <h3
+            <h2
               className="serif"
               style={{
                 fontSize: '1.25rem',
@@ -584,7 +584,7 @@ export default function PreliminaryAssessmentModal({ dict, locale }: AssessmentM
                 (isEs
                   ? 'Solicitud de Evaluación Preliminar de Alcance Corporativo'
                   : 'Preliminary Corporate Scope Assessment Request')}
-            </h3>
+            </h2>
             <p
               style={{
                 margin: 0,
