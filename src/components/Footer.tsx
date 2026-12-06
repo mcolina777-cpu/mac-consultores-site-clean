@@ -143,7 +143,7 @@ export default function Footer({
             role="navigation"
             aria-label={servicesTitle}
           >
-            <h4 className="footer-title">{servicesTitle}</h4>
+            <h2 className="footer-title">{servicesTitle}</h2>
             <ul className="footer-services-grid">
               <li>
                 <Link href={getRoute(locale, "services.penal")}>
@@ -199,7 +199,7 @@ export default function Footer({
             role="navigation"
             aria-label={navTitle}
           >
-            <h4 className="footer-title">{navTitle}</h4>
+            <h2 className="footer-title">{navTitle}</h2>
             <ul className="footer-links">
               <li>
                 <Link href={getRoute(locale, "home")}>{homeLabel}</Link>
@@ -233,7 +233,7 @@ export default function Footer({
 
           {/* 4. Despacho, Sede y Contacto */}
           <div className="footer-col footer-contact-col">
-            <h4 className="footer-title">{officesTitle}</h4>
+            <h2 className="footer-title">{officesTitle}</h2>
             <ul className="footer-contact-list">
               <li className="footer-contact-item">
                 <span className="footer-contact-val">{officeAddress}</span>
