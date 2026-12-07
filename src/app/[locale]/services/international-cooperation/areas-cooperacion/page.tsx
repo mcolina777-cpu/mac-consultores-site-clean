@@ -148,11 +148,11 @@ export default async function AreasCooperacionPage({ params }: { params: Promise
               borderRadius: '8px',
             }}
           >
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs 
                 ? 'Áreas de cooperación jurídica para asuntos y operaciones con conexión con Venezuela.' 
                 : 'Areas of legal cooperation for matters and transactions connected to Venezuela.'}
-            </h3>
+            </h2>
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"
               style={{

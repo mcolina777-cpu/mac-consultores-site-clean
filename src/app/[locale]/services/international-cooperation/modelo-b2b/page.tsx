@@ -172,11 +172,11 @@ export default async function ModeloB2BPage({ params }: { params: Promise<{ loca
               borderRadius: '8px',
             }}
           >
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs 
                 ? 'Un modelo de alianza basado en confianza, delimitación y no interferencia.' 
                 : 'A partnership model based on trust, clear scope, and non-interference.'}
-            </h3>
+            </h2>
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"
               style={{

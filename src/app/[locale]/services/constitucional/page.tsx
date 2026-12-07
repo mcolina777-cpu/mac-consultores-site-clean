@@ -202,11 +202,11 @@ export default async function ServicesConstitucional({ params }: Props) {
               {isEs ? 'DERECHO CONSTITUCIONAL' : 'CONSTITUTIONAL LAW'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? 'La protección de los derechos exige identificar los hechos y la vía jurídica aplicable.'
                 : 'The protection of rights requires identifying the facts and the applicable legal avenue.'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

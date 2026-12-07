@@ -234,11 +234,11 @@ export default async function ServicesConsultoriaPreventiva({ params }: { params
               {isEs ? 'CONSULTORÍA JURÍDICA PREVENTIVA' : 'PREVENTIVE LEGAL CONSULTING'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? 'La prevención jurídica comienza con la revisión de los hechos, los riesgos y las decisiones disponibles.'
                 : 'Legal prevention begins with reviewing the facts, risks, and available decisions.'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

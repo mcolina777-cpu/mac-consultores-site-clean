@@ -184,9 +184,9 @@ export default async function LocalCounselPage({ params }: { params: Promise<{ l
               borderRadius: '8px',
             }}
           >
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs ? 'Coordinemos una colaboración jurídica en Venezuela con alcance y responsabilidades definidos.' : 'Let us coordinate legal collaboration in Venezuela with a defined scope and clear responsibilities.'}
-            </h3>
+            </h2>
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"
               style={{

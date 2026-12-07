@@ -213,11 +213,11 @@ export default async function ServicesPenal({ params }: Props) {
               {isEs ? 'DERECHO PENAL CORPORATIVO' : 'CORPORATE CRIMINAL LAW'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? 'Cada asunto penal requiere una revisión temprana de los hechos y del marco procesal aplicable.'
                 : 'Each criminal matter requires an early review of the facts and the applicable procedural framework.'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

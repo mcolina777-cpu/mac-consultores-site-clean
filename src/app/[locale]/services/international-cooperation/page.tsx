@@ -203,11 +203,11 @@ export default async function ColaboracionInternacional({ params }: { params: Pr
               MAC CONSULTORES JURÍDICOS &amp; ASOCIADOS
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? 'Coordinación jurídica local para encargos internacionales.'
                 : 'Local legal coordination for international engagements.'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

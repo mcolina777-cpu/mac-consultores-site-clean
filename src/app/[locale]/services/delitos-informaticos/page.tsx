@@ -189,11 +189,11 @@ export default async function ServicesDelitosInformaticos({ params }: { params: 
               {isEs ? 'DELITOS INFORMÁTICOS Y EVIDENCIA DIGITAL' : 'CYBERCRIME AND DIGITAL EVIDENCE'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? 'Los asuntos tecnológicos requieren comprender los hechos, la información disponible y el marco jurídico aplicable.'
                 : 'Technology-related matters require an understanding of the facts, available information, and the applicable legal framework.'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"
