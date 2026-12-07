@@ -341,9 +341,9 @@ export default async function Home({ params }: Props) {
               {dict.home.closing.tag}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {dict.home.closing.quote}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

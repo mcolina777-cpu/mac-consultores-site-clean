@@ -179,11 +179,11 @@ export default async function DefenseDocumentation({ params }: Props) {
               {isEs ? 'DOCUMENTACIÓN Y DEFENSA CORPORATIVA' : 'DOCUMENTATION & CORPORATE DEFENSE'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“La defensa técnica comienza por preservar la información que permitirá demostrar los hechos con rigor y trazabilidad.”'
                 : '“Technical defense begins by preserving the information that will demonstrate the facts with rigor and traceability.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

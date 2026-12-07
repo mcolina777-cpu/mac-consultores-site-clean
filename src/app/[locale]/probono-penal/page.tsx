@@ -130,14 +130,14 @@ export default async function ProBonoPenal({ params }: { params: Promise<{ local
                 : 'COMMITMENT TO ACCESS TO JUSTICE'}
             </span>
 
-            <h3
+            <h2
               className="serif mt-1rem mb-1rem"
-              style={{ fontSize: '1.4rem' }}
+              style={{ fontSize: '1.4rem', marginTop: 0 }}
             >
               {isEs
                 ? 'La responsabilidad jurídica también exige ofrecer una primera orientación técnica cuando un caso lo requiere.'
                 : 'Professional responsibility also requires providing initial technical guidance when a matter calls for it.'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

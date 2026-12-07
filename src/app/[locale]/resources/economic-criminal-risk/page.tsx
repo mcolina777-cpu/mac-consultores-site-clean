@@ -227,11 +227,11 @@ export default async function EconomicCriminalRisk({ params }: Props) {
               {isEs ? 'PREVENCIÓN Y RIESGO CORPORATIVO' : 'PREVENTION & CORPORATE RISK'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“La prevención eficaz comienza antes de la contingencia: identificar el riesgo permite preservar la capacidad de decisión de la empresa.”'
                 : '“Effective prevention begins before the contingency: identifying risk preserves the company’s capacity to make informed decisions.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

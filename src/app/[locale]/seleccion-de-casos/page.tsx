@@ -116,11 +116,11 @@ export default async function SeleccionDeCasos({ params }: Props) {
           {/* CAJA DE CIERRE EDITORIAL ESTANDARIZADA */}
           <div className="card bg-soft p-3rem text-center" style={{ border: '1px solid var(--border-color, #e5e7eb)', borderRadius: '8px' }}>
             <span className="section-tag">{isEs ? 'DIRECCIÓN ESTRATÉGICA Y LITIGIO' : 'STRATEGIC DIRECTION & LITIGATION'}</span>
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs 
                 ? '“La viabilidad procesal real es la premisa indispensable para una defensa técnica de alto nivel.”' 
                 : '“Real procedural feasibility is the indispensable foundation for high-level technical defense.”'}
-            </h3>
+            </h2>
             <p className="max-w-800 mx-auto mb-2rem text-muted" style={{ lineHeight: 1.6, fontSize: '0.95rem' }}>
               {isEs
                 ? 'Evaluamos rigurosamente cada caso antes de asumir el mandato procesal, garantizando solvencia jurídica, dedicación exclusiva y dirección forense personalizada.'

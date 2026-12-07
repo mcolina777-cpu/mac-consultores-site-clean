@@ -188,11 +188,11 @@ export default async function InternationalLegalServices({
               {isEs ? 'COOPERACIÓN JURÍDICA INTERNACIONAL' : 'INTERNATIONAL LEGAL COOPERATION'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“Un encargo internacional bien estructurado define responsabilidades, preserva la confidencialidad y permite coordinar jurisdicciones con certeza.”'
                 : '“A well-structured international engagement defines responsibilities, preserves confidentiality, and coordinates jurisdictions with certainty.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

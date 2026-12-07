@@ -509,11 +509,11 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
               {isEs ? 'CONFIDENCIALIDAD Y ADMISIÓN TÉCNICA' : 'CONFIDENTIALITY AND TECHNICAL ADMISSION'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? 'Toda comunicación inicial merece reserva, criterio y evaluación profesional.'
                 : 'Every initial communication deserves discretion, judgment, and professional assessment.'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"
