@@ -128,9 +128,12 @@ export default async function ReglamentoProBono({ params }: { params: Promise<{ 
                 <div className="articles-flow">
                   {data?.articles?.map((art: { num: string; title: string; content: string }, idx: number) => (
                     <div key={idx} className="article-item mb-2-5rem">
-                      <h4 className="serif heading-sm text-primary mb-0-5rem font-bold">
+                      <h3
+                        className="serif heading-sm text-primary mb-0-5rem font-bold"
+                        style={{ fontSize: '1.1rem' }}
+                      >
                         {art.num}. {art.title}
-                      </h4>
+                      </h3>
                       <p className="text-justify">{art.content}</p>
                     </div>
                   ))}
@@ -159,12 +162,12 @@ export default async function ReglamentoProBono({ params }: { params: Promise<{ 
                     }}
                   >
                     <span className="section-tag" style={{ marginBottom: '1rem' }}>{step.step}</span>
-                    <h5
+                    <h4
                       className="font-bold text-primary"
-                      style={{ marginTop: 0, marginBottom: '1rem', fontSize: '1.2rem', lineHeight: 1.4 }}
+                      style={{ marginTop: 0, marginBottom: '1rem', fontSize: '1.2rem', lineHeight: 1.4, fontWeight: 700, letterSpacing: 'normal' }}
                     >
                       {step.title}
-                    </h5>
+                    </h4>
                     <p
                       className="text-muted"
                       style={{ margin: 0, fontSize: '0.95rem', lineHeight: 1.6 }}
