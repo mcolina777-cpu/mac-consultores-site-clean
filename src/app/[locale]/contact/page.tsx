@@ -108,11 +108,11 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
               
               <div className="contact-list contact-info-list mt-2rem">
                 <div className="contact-item mb-0">
-                  <h4 className="contact-subtitle">{dict?.contacto?.info?.hq}</h4>
+                  <h3 className="contact-subtitle" style={{ fontSize: '1em' }}>{dict?.contacto?.info?.hq}</h3>
                   <p className="mb-0">{dict?.footer?.location}</p>
                 </div>
                 <div className="contact-item mb-0">
-                  <h4 className="contact-subtitle">{dict?.contacto?.info?.email}</h4>
+                  <h3 className="contact-subtitle" style={{ fontSize: '1em' }}>{dict?.contacto?.info?.email}</h3>
                   <p className="mb-0">
                     <a className="text-accent-bold" href="mailto:infomacconsul@gmail.com">
                       infomacconsul@gmail.com
@@ -120,15 +120,15 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                   </p>
                 </div>
                 <div className="contact-item mb-0">
-                  <h4 className="contact-subtitle">{dict?.contacto?.info?.hours}</h4>
+                  <h3 className="contact-subtitle" style={{ fontSize: '1em' }}>{dict?.contacto?.info?.hours}</h3>
                   <p className="mb-0">{dict?.contacto?.info?.hours_val}</p>
                 </div>
               </div>
 
               <div className="alt-channels mt-3rem">
-                <h4 className="contact-subtitle contact-subtitle-border mb-1-5rem">
+                <h3 className="contact-subtitle contact-subtitle-border mb-1-5rem" style={{ fontSize: '1em' }}>
                   {dict?.contacto?.channels?.title}
-                </h4>
+                </h3>
                 
                 <div className="channels-grid grid-1-col gap-1rem">
                   <a href="tel:+584241950908" className="channel-card">
@@ -161,9 +161,9 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
               </div>
 
               <div className="social-channels mt-3rem">
-                <h4 className="contact-subtitle contact-subtitle-border mb-1-5rem">
+                <h3 className="contact-subtitle contact-subtitle-border mb-1-5rem" style={{ fontSize: '1em' }}>
                   {dict?.contacto?.channels?.follow}
-                </h4>
+                </h3>
                 
                 {/* AJUSTE 2: asegurar alineación y flex-wrap ordenado */}
                 <div className="social-cards flex-wrap gap-1-5rem">
