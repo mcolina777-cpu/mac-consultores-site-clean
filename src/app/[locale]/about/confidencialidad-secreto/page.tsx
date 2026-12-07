@@ -456,11 +456,11 @@ export default async function ConfidencialidadSecretoPage({ params }: { params: 
               {isEs ? 'PRINCIPIO FUNDACIONAL 04' : 'FOUNDATIONAL PRINCIPLE 04'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“La confidencialidad protege la confianza necesaria para comprender, analizar y defender cada asunto con responsabilidad.”'
                 : '“Confidentiality protects the trust required to understand, assess, and address every matter responsibly.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

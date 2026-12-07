@@ -457,11 +457,11 @@ export default async function TransparenciaBuenaFePage({ params }: { params: Pro
               {isEs ? 'PRINCIPIO FUNDACIONAL 03' : 'FOUNDATIONAL PRINCIPLE 03'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“La confianza profesional se construye mediante información clara, honestidad en la evaluación y coherencia en cada actuación.”'
                 : '“Professional trust is built through clear information, honest assessment, and consistency in every action.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

@@ -316,11 +316,11 @@ export default async function IndependenciaTecnicaPage({ params }: { params: Pro
               {isEs ? 'PRINCIPIO FUNDACIONAL 02' : 'FOUNDATIONAL PRINCIPLE 02'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“La independencia técnica exige formular el criterio jurídico que corresponde, incluso cuando no coincida con la expectativa inicial.”'
                 : '“Technical independence requires delivering the legal judgment that is warranted, even when it differs from an initial expectation.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

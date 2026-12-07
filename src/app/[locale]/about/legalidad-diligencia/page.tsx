@@ -351,11 +351,11 @@ export default async function LegalidadDiligenciaPage({ params }: { params: Prom
               {isEs ? 'PRINCIPIO FUNDACIONAL 01' : 'FOUNDATIONAL PRINCIPLE 01'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“La legalidad orienta la estrategia; la diligencia permite ejecutarla con responsabilidad, oportunidad y fundamento.”'
                 : '“Legality guides strategy; due diligence enables its responsible, timely, and well-grounded execution.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"
