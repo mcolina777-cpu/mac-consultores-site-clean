@@ -201,9 +201,9 @@ export default function ServiceT02View({ locale, data }: { locale: string; data:
               MAC CONSULTORES JURÍDICOS & ASOCIADOS
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {data?.evaluacion?.title}
-            </h3>
+            </h2>
 
             <p className="max-w-800 mx-auto mb-1rem text-muted" style={{ lineHeight: 1.6, fontSize: '0.95rem' }}>
               {data?.evaluacion?.p1}
