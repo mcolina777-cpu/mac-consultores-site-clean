@@ -80,9 +80,9 @@ export default async function ProBonoPenal({ params }: { params: Promise<{ local
 
               {/* Bloque de Acceso al Reglamento Dinámico */}
               <div className="alt-channels mt-2rem">
-                <h4 className="contact-subtitle contact-subtitle-border mb-1-5rem">
+                <h2 className="contact-subtitle contact-subtitle-border mb-1-5rem" style={{ fontSize: '1.15rem' }}>
                   {data?.reglamento_section_title}
-                </h4>
+                </h2>
                 
                 <div className="channels-grid grid-1-col gap-1rem">
                   <Link
@@ -160,12 +160,12 @@ export default async function ProBonoPenal({ params }: { params: Promise<{ local
                 borderLeft: '4px solid var(--color-primary, #1e3a8a)',
               }}
             >
-              <h4
+              <h3
                 className="serif font-bold text-primary mb-0-5rem"
-                style={{ fontSize: '1.1rem' }}
+                style={{ fontSize: '1.1rem', marginBottom: '1.5rem' }}
               >
                 {isEs ? 'Antes de iniciar una solicitud' : 'Before starting an application'}
-              </h4>
+              </h3>
               <p className="text-sm text-muted mb-0-75rem" style={{ lineHeight: 1.6 }}>
                 {isEs
                   ? 'El Programa Pro Bono ofrece orientación jurídica inicial de carácter técnico y documental. No incluye litigación, audiencias, comparecencias ante tribunales o el Ministerio Público, representación judicial, patrocinio ni seguimiento procesal.'
