@@ -236,15 +236,15 @@ export default async function Noticias({ params }: Props) {
               MAC CONSULTORES JURÍDICOS & ASOCIADOS
             </span>
 
-            <h3
+            <h2
               className="serif mt-1rem mb-1rem"
-              style={{ fontSize: '1.4rem' }}
+              style={{ fontSize: '1.4rem', marginTop: 0 }}
             >
               {dict?.noticias?.closing_quote ||
                 (isEs
                   ? 'Los cambios normativos deben revisarse según la operación y el caso concreto.'
                   : 'Regulatory developments should be assessed in light of each operation and specific matter.')}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"
