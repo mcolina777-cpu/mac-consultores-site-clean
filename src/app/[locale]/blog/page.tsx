@@ -213,14 +213,14 @@ export default async function BlogIndex({ params }: Props) {
               MAC CONSULTORES JURÍDICOS & ASOCIADOS
             </span>
 
-            <h3
+            <h2
               className="serif mt-1rem mb-1rem"
-              style={{ fontSize: '1.4rem' }}
+              style={{ fontSize: '1.4rem', marginTop: 0 }}
             >
               {isEs
                 ? '“El análisis jurídico comienza por comprender los hechos y la norma aplicable.”'
                 : '“Legal analysis begins with an understanding of the facts and the applicable law.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"
