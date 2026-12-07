@@ -102,11 +102,11 @@ export default async function DocumentManagementPage({ params }: { params: Promi
                 : 'MAC CONSULTORES JURÍDICOS & ASOCIADOS'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“Revisión jurídica de documentos otorgados en el exterior con efectos en Venezuela.”'
                 : '“Legal review of documents executed abroad intended for use in Venezuela.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

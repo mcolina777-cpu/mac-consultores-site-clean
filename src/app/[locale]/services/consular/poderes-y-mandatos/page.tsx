@@ -103,11 +103,11 @@ export default async function PoderesYMandatosPage({ params }: { params: Promise
                 : 'MAC CONSULTORES JURÍDICOS & ASOCIADOS'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“Revisión y delimitación de poderes y mandatos para actuar en Venezuela.”'
                 : '“Review and scope delimitation of powers of attorney to act in Venezuela.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

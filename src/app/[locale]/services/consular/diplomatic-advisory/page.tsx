@@ -267,9 +267,9 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
               MAC CONSULTORES JURÍDICOS &amp; ASOCIADOS
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {sec?.enquiries?.title}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

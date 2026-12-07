@@ -101,11 +101,11 @@ export default async function PracticaConsularPage({ params }: { params: Promise
                 : 'MAC CONSULTORES JURÍDICOS & ASOCIADOS'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“Criterio jurídico y adecuación formal de instrumentos consulares vinculados con Venezuela.”'
                 : '“Legal counsel and formal review for consular instruments connected to Venezuela.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"
