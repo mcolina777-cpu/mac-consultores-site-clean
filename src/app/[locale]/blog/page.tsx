@@ -85,7 +85,7 @@ export default async function BlogIndex({ params }: Props) {
               style={{ textDecoration: 'none', color: 'inherit', display: 'flex', flexDirection: 'column' }}
             >
               <span className="section-tag">{isEs ? 'DERECHO PENAL ECONÓMICO' : 'ECONOMIC CRIMINAL LAW'}</span>
-              <h3 className="serif">{isEs ? 'Criminalidad económica y compliance penal' : 'Economic crime and corporate compliance'}</h3>
+              <h2 className="serif card-title">{isEs ? 'Criminalidad económica y compliance penal' : 'Economic crime and corporate compliance'}</h2>
               <p 
                 className="card-editorial-text"
                 style={{ lineHeight: 1.6, fontSize: '0.95rem', color: 'var(--text-muted, #4b5563)', marginBottom: '1.5rem', width: '100%' }}
@@ -106,7 +106,7 @@ export default async function BlogIndex({ params }: Props) {
               style={{ textDecoration: 'none', color: 'inherit', display: 'flex', flexDirection: 'column' }}
             >
               <span className="section-tag">{isEs ? 'DERECHO CONSTITUCIONAL' : 'CONSTITUTIONAL LAW'}</span>
-              <h3 className="serif">{isEs ? 'El amparo constitucional y la protección de derechos' : 'Constitutional amparo and the protection of rights'}</h3>
+              <h2 className="serif card-title">{isEs ? 'El amparo constitucional y la protección de derechos' : 'Constitutional amparo and the protection of rights'}</h2>
               <p 
                 className="card-editorial-text"
                 style={{ lineHeight: 1.6, fontSize: '0.95rem', color: 'var(--text-muted, #4b5563)', marginBottom: '1.5rem', width: '100%' }}
@@ -127,7 +127,7 @@ export default async function BlogIndex({ params }: Props) {
               style={{ textDecoration: 'none', color: 'inherit', display: 'flex', flexDirection: 'column' }}
             >
               <span className="section-tag">{isEs ? 'TÉCNICA PROCESAL' : 'PROCEDURAL PRACTICE'}</span>
-              <h3 className="serif">{isEs ? 'Poderes y representación en los procesos civil y penal' : 'Powers of attorney and representation in civil and criminal proceedings'}</h3>
+              <h2 className="serif card-title">{isEs ? 'Poderes y representación en los procesos civil y penal' : 'Powers of attorney and representation in civil and criminal proceedings'}</h2>
               <p 
                 className="card-editorial-text"
                 style={{ lineHeight: 1.6, fontSize: '0.95rem', color: 'var(--text-muted, #4b5563)', marginBottom: '1.5rem', width: '100%' }}
@@ -148,7 +148,7 @@ export default async function BlogIndex({ params }: Props) {
               style={{ textDecoration: 'none', color: 'inherit', display: 'flex', flexDirection: 'column' }}
             >
               <span className="section-tag">{isEs ? 'DERECHO PROCESAL PENAL' : 'CRIMINAL PROCEDURAL LAW'}</span>
-              <h3 className="serif">{isEs ? 'Detención en flagrancia y derecho a la defensa' : 'Arrest in flagrante delicto and the right to defense'}</h3>
+              <h2 className="serif card-title">{isEs ? 'Detención en flagrancia y derecho a la defensa' : 'Arrest in flagrante delicto and the right to defense'}</h2>
               <p 
                 className="card-editorial-text"
                 style={{ lineHeight: 1.6, fontSize: '0.95rem', color: 'var(--text-muted, #4b5563)', marginBottom: '1.5rem', width: '100%' }}
