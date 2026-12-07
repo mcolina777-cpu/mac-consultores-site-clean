@@ -258,9 +258,9 @@ export default async function LegalIntelligencePage({ params }: Props) {
                     {data.executive_debrief.tag}
                   </span>
                 )}
-                <h3 className="serif mb-0-75rem" style={{ fontSize: '1.2rem', color: 'var(--primary, #002845)' }}>
+                <h2 className="serif mb-0-75rem" style={{ fontSize: '1.2rem', color: 'var(--primary, #002845)', marginBottom: '1rem' }}>
                   {data.executive_debrief.title}
-                </h3>
+                </h2>
                 <p className="card-editorial-text" style={{ margin: '0 0 1.25rem 0', lineHeight: 1.6, fontSize: '0.95rem', color: 'var(--text-muted, #4b5563)' }}>
                   {data.executive_debrief.text}
                 </p>

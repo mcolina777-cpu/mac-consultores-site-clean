@@ -281,9 +281,9 @@ export default async function FlashAlertsPage({ params }: Props) {
                     {data.delimited_scope.tag}
                   </span>
                 )}
-                <h3 className="serif mb-0-75rem" style={{ fontSize: '1.2rem', color: 'var(--primary, #002845)' }}>
+                <h2 className="serif mb-0-75rem" style={{ fontSize: '1.2rem', color: 'var(--primary, #002845)', marginBottom: '1rem' }}>
                   {data.delimited_scope.title}
-                </h3>
+                </h2>
                 <p style={{ lineHeight: 1.75, fontSize: '1rem', color: 'var(--text-main, #1f2937)', margin: 0 }}>
                   {data.delimited_scope.text}
                 </p>
