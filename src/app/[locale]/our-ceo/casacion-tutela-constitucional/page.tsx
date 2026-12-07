@@ -187,11 +187,11 @@ export default async function CasacionTutelaPage({ params }: { params: Promise<{
                 : 'MAC CONSULTORES JURÍDICOS & ASOCIADOS'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“La impugnación extraordinaria exige una fundamentación técnica rigurosa para denunciar vicios de juzgamiento y solicitar el restablecimiento de garantías constitucionales.”'
                 : '“Extraordinary appellate review demands rigorous technical substantiation to identify and properly raise judicial errors and seek the restoration of constitutional guarantees.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

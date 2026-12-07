@@ -161,11 +161,11 @@ export default async function BlogCriminalidadEconomica({ params }: Props) {
           {/* BLOQUE 4: CONCLUSIÓN Y CTA INSTITUCIONAL */}
           <div className="card bg-soft p-3rem text-center" style={{ border: '1px solid var(--border-color, #e5e7eb)', borderRadius: '8px' }}>
             <span className="section-tag">{isEs ? 'CONSULTORÍA EN DERECHO PENAL ECONÓMICO' : 'ECONOMIC CRIMINAL LAW PRACTICE'}</span>
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs 
                 ? '“La prevención y la reacción temprana ayudan a gestionar el riesgo penal corporativo.”'
                 : '“Prevention and early response can help manage corporate criminal-law risk.”'}
-            </h3>
+            </h2>
             <p className="max-w-800 mx-auto mb-2rem text-muted" style={{ lineHeight: 1.6, fontSize: '0.95rem' }}>
               {isEs
                 ? 'MAC Consultores Jurídicos & Asociados asesora a empresas, accionistas y directivos en la identificación de riesgos, el diseño de medidas de prevención y la preparación de respuestas ante investigaciones o actuaciones de autoridades.'

@@ -161,11 +161,11 @@ export default async function BlogAmparo({ params }: Props) {
           {/* BLOQUE 4: CAJA DE CIERRE EDITORIAL Y CONVERSIÓN */}
           <div className="card bg-soft p-3rem text-center" style={{ border: '1px solid var(--border-color, #e5e7eb)', borderRadius: '8px' }}>
             <span className="section-tag">{isEs ? 'LITIGACIÓN EN DERECHO CONSTITUCIONAL' : 'CONSTITUTIONAL LITIGATION PRACTICE'}</span>
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs 
                 ? '“La protección constitucional exige identificar el derecho afectado y la vía procesal aplicable.”'
                 : '“Constitutional protection requires identifying the affected right and the appropriate procedural route.”'}
-            </h3>
+            </h2>
             <p className="max-w-800 mx-auto mb-2rem text-muted" style={{ lineHeight: 1.6, fontSize: '0.95rem' }}>
               {isEs
                 ? 'MAC Consultores Jurídicos & Asociados analiza asuntos de Derecho constitucional, evalúa la procedencia de las acciones disponibles y acompaña la preparación de estrategias procesales de acuerdo con los hechos y el marco jurídico aplicable.'

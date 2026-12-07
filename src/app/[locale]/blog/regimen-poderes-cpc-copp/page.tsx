@@ -161,11 +161,11 @@ export default async function BlogPoderes({ params }: Props) {
           {/* BLOQUE 4: CAJA DE CIERRE EDITORIAL Y CONVERSIÓN */}
           <div className="card bg-soft p-3rem text-center" style={{ border: '1px solid var(--border-color, #e5e7eb)', borderRadius: '8px' }}>
             <span className="section-tag">{isEs ? 'CONSULTORÍA Y TÉCNICA PROCESAL' : 'PROCEDURAL REPRESENTATION ADVISORY'}</span>
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs 
                 ? '“La representación judicial debe revisarse antes de cada actuación relevante.”'
                 : '“Legal representation should be reviewed before each significant procedural action.”'}
-            </h3>
+            </h2>
             <p className="max-w-800 mx-auto mb-2rem text-muted" style={{ lineHeight: 1.6, fontSize: '0.95rem' }}>
               {isEs
                 ? 'MAC Consultores Jurídicos & Asociados asesora a personas y empresas en la revisión de poderes, facultades de representación y documentación necesaria para actuaciones en materia civil, mercantil y penal.'

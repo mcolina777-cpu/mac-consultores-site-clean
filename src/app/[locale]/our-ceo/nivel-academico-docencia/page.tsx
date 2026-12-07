@@ -187,11 +187,11 @@ export default async function NivelAcademicoDocenciaPage({ params }: { params: P
                 : 'MAC CONSULTORES JURÍDICOS & ASOCIADOS'}
             </span>
 
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“El análisis dogmático no constituye una abstracción teórica; es el instrumento técnico indispensable para sustentar una defensa procesal efectiva.”'
                 : '“Doctrinal analysis is not an abstract theory; it is an indispensable technical instrument for effective procedural defense.”'}
-            </h3>
+            </h2>
 
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"

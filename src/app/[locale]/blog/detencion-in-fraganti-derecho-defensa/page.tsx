@@ -161,11 +161,11 @@ export default async function DetencionInFragantiArticle({ params }: Props) {
           {/* BLOQUE 4: CONCLUSIÓN DOCTRINAL Y CTA INSTITUCIONAL */}
           <div className="card bg-soft p-3rem text-center" style={{ border: '1px solid var(--border-color, #e5e7eb)', borderRadius: '8px' }}>
             <span className="section-tag">{isEs ? 'CRITERIO JURÍDICO DE LA FIRMA' : 'THE FIRM’S LEGAL INSIGHT'}</span>
-            <h3 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs 
                 ? '“El análisis temprano de las actuaciones permite identificar las cuestiones procesales relevantes.”'
                 : '“Early review of procedural actions helps identify relevant legal issues.”'}
-            </h3>
+            </h2>
             <p className="max-w-800 mx-auto mb-2rem text-muted" style={{ lineHeight: 1.6, fontSize: '0.95rem' }}>
               {isEs
                 ? 'MAC Consultores Jurídicos & Asociados analiza asuntos de Derecho penal y constitucional, y acompaña la preparación de estrategias de defensa de acuerdo con los hechos, las garantías aplicables y el marco jurídico correspondiente.'
