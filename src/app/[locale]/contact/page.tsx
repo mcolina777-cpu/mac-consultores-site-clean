@@ -178,7 +178,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                     </div>
                     <div className="brand-text">
                       <span className="brand-name">LinkedIn</span>
-                      <span className="brand-handle">Perfil Oficial</span>
+                      <span className="brand-handle">{isEs ? 'Perfil Oficial' : 'Official Profile'}</span>
                     </div>
                   </a>
 
@@ -187,7 +187,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                     target="_blank"
                     rel="noopener noreferrer"
                     className="social-brand-card"
-                    aria-label="Perfil oficial en X (Twitter)"
+                    aria-label={isEs ? 'Perfil oficial en X (Twitter)' : 'Official profile on X (Twitter)'}
                   >
                     <div className="brand-avatar">
                       <img src="/assets/img/logo-mac-nuevo.jpeg" alt="Mac Consultores Jurídicos Logo" width={985} height={797} />
