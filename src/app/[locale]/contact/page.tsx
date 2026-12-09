@@ -132,7 +132,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                 
                 <div className="channels-grid grid-1-col gap-1rem">
                   <a href="tel:+584241950908" className="channel-card">
-                    <span className="channel-icon">📞</span>
+                    <span className="channel-icon" aria-hidden="true">📞</span>
                     <div className="channel-text">
                       <span className="channel-label">{dict?.contacto?.channels?.phone1}</span>
                       <span className="channel-value">+58 424-195-09-08</span>
@@ -140,7 +140,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                   </a>
                   
                   <a href="tel:+582124142324" className="channel-card">
-                    <span className="channel-icon">☎️</span>
+                    <span className="channel-icon" aria-hidden="true">☎️</span>
                     <div className="channel-text">
                       <span className="channel-label">{dict?.contacto?.channels?.landline}</span>
                       <span className="channel-value">+58 212-414-23-24</span>
@@ -151,7 +151,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                     href="#formulario-contacto"
                     className="channel-card"
                   >
-                    <span className="channel-icon">💻</span>
+                    <span className="channel-icon" aria-hidden="true">💻</span>
                     <div className="channel-text">
                       <span className="channel-label">{dict?.contacto?.channels?.virtual || (isEs ? "Reservar consulta virtual" : "Book a virtual consultation")}</span>
                       <span className="channel-value">{dict?.contacto?.channels?.virtual_link || (isEs ? "Google Meet (Previa cita)" : "Google Meet (By appointment)")}</span>
