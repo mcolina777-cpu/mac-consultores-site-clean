@@ -153,8 +153,8 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                   >
                     <span className="channel-icon" aria-hidden="true">💻</span>
                     <div className="channel-text">
-                      <span className="channel-label">{dict?.contacto?.channels?.virtual || (isEs ? "Reservar consulta virtual" : "Book a virtual consultation")}</span>
-                      <span className="channel-value">{dict?.contacto?.channels?.virtual_link || (isEs ? "Google Meet (Previa cita)" : "Google Meet (By appointment)")}</span>
+                      <span className="channel-label">{dict?.contacto?.channels?.virtual || (isEs ? "Solicitar consulta virtual" : "Request a virtual consultation")}</span>
+                      <span className="channel-value">{dict?.contacto?.channels?.virtual_link || (isEs ? "Google Meet (Previa cita vía formulario)" : "Google Meet (By appointment via form)")}</span>
                     </div>
                   </a>
                 </div>

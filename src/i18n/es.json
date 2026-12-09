@@ -69,8 +69,8 @@
       "phone1": "Llamadas Directas (MÓVIL)",
       "phone2": "Llamadas Directas (Móvil 2):",
       "landline": "Línea Fija (Caracas)",
-      "virtual": "Reservar consulta virtual",
-      "virtual_link": "Google Meet (Previa cita)",
+      "virtual": "Solicitar consulta virtual",
+      "virtual_link": "Google Meet (Previa cita vía formulario)",
       "follow": "Redes Sociales",
       "follow_link": ""
     }
