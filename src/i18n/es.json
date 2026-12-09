@@ -66,9 +66,9 @@
     },
     "channels": {
       "title": "Canales Alternativos",
-      "phone1": "Llamadas Directas (Móvil 1):",
+      "phone1": "Llamadas Directas (MÓVIL)",
       "phone2": "Llamadas Directas (Móvil 2):",
-      "landline": "Línea Fija (Caracas):",
+      "landline": "Línea Fija (Caracas)",
       "virtual": "Reservar consulta virtual",
       "virtual_link": "Google Meet (Previa cita)",
       "follow": "Redes Sociales",
