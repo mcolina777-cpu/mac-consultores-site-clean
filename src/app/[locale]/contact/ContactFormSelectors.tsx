@@ -35,6 +35,10 @@ interface ContactFormSelectorsProps {
         urgency_opt1?: string;
         urgency_opt2?: string;
         urgency_opt3?: string;
+        label_modality?: string;
+        modality_default?: string;
+        modality_opt1?: string;
+        modality_opt2?: string;
       };
     };
   };
@@ -109,6 +113,7 @@ export default function ContactFormSelectors({
   });
   const [naturalezaPenal, setNaturalezaPenal] = useState(defaultPenalValue);
   const [selectedUrgency, setSelectedUrgency] = useState("");
+  const [selectedModality, setSelectedModality] = useState("");
 
   // Sincronización reactiva: solo se aplica cuando materia en la URL cambia realmente
   useEffect(() => {
@@ -292,6 +297,37 @@ export default function ContactFormSelectors({
             </option>
             <option value="immediate">
               {dict?.contacto?.form?.urgency_opt3}
+            </option>
+          </select>
+        </div>
+      </div>
+
+      <div className="form-group mb-1-5rem">
+        <label htmlFor="contact_modalidad" className="form-label">
+          {dict?.contacto?.form?.label_modality}
+        </label>
+        <div className="contact-select-wrapper">
+          <select
+            id="contact_modalidad"
+            className="form-input font-inherit contact-select"
+            name={selectedModality ? "modalidad_consulta" : undefined}
+            value={selectedModality}
+            onChange={(e) => setSelectedModality(e.target.value)}
+          >
+            <option value="">
+              {dict?.contacto?.form?.modality_default}
+            </option>
+            <option value={locale === "es" ? "Presencial" : "In person"}>
+              {dict?.contacto?.form?.modality_opt1}
+            </option>
+            <option
+              value={
+                locale === "es"
+                  ? "Virtual por Google Meet"
+                  : "Virtual via Google Meet"
+              }
+            >
+              {dict?.contacto?.form?.modality_opt2}
             </option>
           </select>
         </div>
