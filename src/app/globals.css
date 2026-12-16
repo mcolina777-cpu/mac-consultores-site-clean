@@ -554,8 +554,8 @@ section {
     content: '';
     position: absolute;
     top: 0; left: 0; right: 0;
-    height: 4px;
-    background: linear-gradient(90deg, var(--primary), var(--accent));
+    height: 3px;
+    background: var(--accent);
     opacity: 0.8;
     transition: opacity 0.3s ease;
 }
@@ -879,8 +879,7 @@ button,
 
 footer,
 .footer {
-  background-color: var(--primary-dark);
-  background-image: linear-gradient(
+  background: linear-gradient(
     180deg,
     rgba(0, 31, 56, 0.98) 0%,
     rgba(0, 56, 101, 0.75) 50%,
