@@ -4383,6 +4383,24 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   padding: 1.25rem 1.5rem;
 }
 
+.card.card-li-callout {
+  padding: 2rem;
+}
+
+.card.card-li-faq {
+  padding: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .card.card-li-callout {
+    padding: 24px 20px;
+  }
+
+  .card.card-li-faq {
+    padding: 20px 16px;
+  }
+}
+
 /* 4. Espaciado B2B Contact en Mac Legal Intelligence (Flash Alerts & Monthly Brief) */
 @media (max-width: 1024px) {
   .content-section.responsive-b2b-contact-spacing {

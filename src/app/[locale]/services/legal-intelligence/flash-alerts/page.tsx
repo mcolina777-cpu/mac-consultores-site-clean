@@ -256,13 +256,12 @@ export default async function FlashAlertsPage({ params }: Props) {
           {data?.delimited_scope && (
             <div className="content-section mb-3rem">
               <div
-                className="card"
+                className="card card-li-callout"
                 style={{
                   backgroundColor: '#ffffff',
                   border: '1px solid var(--border-color, #e5e7eb)',
                   borderLeft: '4px solid var(--accent, #990000)',
                   borderRadius: '6px',
-                  padding: '1.75rem',
                 }}
               >
                 {data.delimited_scope.tag && (
@@ -295,13 +294,12 @@ export default async function FlashAlertsPage({ params }: Props) {
           <div id="contacto" className="content-section mb-4rem responsive-b2b-contact-spacing">
             {data?.preliminary_assessment && (
               <div
-                className="card mb-2rem"
+                className="card card-li-callout mb-2rem"
                 style={{
                   backgroundColor: '#ffffff',
                   border: '1px solid var(--border-color, #e5e7eb)',
                   borderLeft: '4px solid var(--primary, #002845)',
                   borderRadius: '6px',
-                  padding: '2rem',
                 }}
               >
                 {data.preliminary_assessment.tag && (
@@ -350,12 +348,11 @@ export default async function FlashAlertsPage({ params }: Props) {
               {data?.faq?.items?.map((item: { question: string; answer: string }, idx: number) => (
                 <div
                   key={idx}
-                  className="card"
+                  className="card card-li-faq"
                   style={{
                     backgroundColor: '#ffffff',
                     border: '1px solid var(--border-color, #e5e7eb)',
                     borderRadius: '6px',
-                    padding: '1.5rem',
                   }}
                 >
                   <h3 className="serif" style={{ fontSize: '1.1rem', color: 'var(--primary, #002845)', marginBottom: '0.5rem' }}>

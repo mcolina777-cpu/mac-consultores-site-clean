@@ -169,14 +169,13 @@ export default async function LegalIntelligencePage({ params }: Props) {
                     <Link
                       key={index}
                       href={getRoute(locale, "services.legal_intelligence.monthly_brief")}
-                      className="card hover-lift"
+                      className="card card-li-callout hover-lift"
                       style={{
                         display: 'flex',
                         flexDirection: 'column',
                         backgroundColor: '#ffffff',
                         border: '1px solid var(--border-color, #e5e7eb)',
                         borderRadius: '6px',
-                        padding: '1.75rem',
                         textDecoration: 'none',
                         color: 'inherit',
                       }}
@@ -199,14 +198,13 @@ export default async function LegalIntelligencePage({ params }: Props) {
                     <Link
                       key={index}
                       href={getRoute(locale, "services.legal_intelligence.flash_alerts")}
-                      className="card hover-lift"
+                      className="card card-li-callout hover-lift"
                       style={{
                         display: 'flex',
                         flexDirection: 'column',
                         backgroundColor: '#ffffff',
                         border: '1px solid var(--border-color, #e5e7eb)',
                         borderRadius: '6px',
-                        padding: '1.75rem',
                         textDecoration: 'none',
                         color: 'inherit',
                       }}
@@ -233,13 +231,12 @@ export default async function LegalIntelligencePage({ params }: Props) {
           {data?.executive_debrief && (
             <div className="content-section mb-3rem">
               <div
-                className="card"
+                className="card card-li-callout"
                 style={{
                   backgroundColor: '#ffffff',
                   border: '1px solid var(--border-color, #e5e7eb)',
                   borderLeft: '4px solid var(--primary, #002845)',
                   borderRadius: '6px',
-                  padding: '1.75rem',
                 }}
               >
                 {data.executive_debrief.tag && (
@@ -366,13 +363,12 @@ export default async function LegalIntelligencePage({ params }: Props) {
           <div id="contacto" className="content-section mb-2rem">
             {data?.preliminary_assessment && (
               <div
-                className="card mb-2rem"
+                className="card card-li-callout mb-2rem"
                 style={{
                   backgroundColor: '#ffffff',
                   border: '1px solid var(--border-color, #e5e7eb)',
                   borderLeft: '4px solid var(--primary, #002845)',
                   borderRadius: '6px',
-                  padding: '2rem',
                 }}
               >
                 {data.preliminary_assessment.tag && (
@@ -425,12 +421,11 @@ export default async function LegalIntelligencePage({ params }: Props) {
               {data?.faq?.items?.map((item: { question: string; answer: string }, idx: number) => (
                 <div
                   key={idx}
-                  className="card"
+                  className="card card-li-faq"
                   style={{
                     backgroundColor: '#ffffff',
                     border: '1px solid var(--border-color, #e5e7eb)',
                     borderRadius: '6px',
-                    padding: '1.5rem',
                   }}
                 >
                   <h3 className="serif" style={{ fontSize: '1.1rem', color: 'var(--primary, #002845)', marginBottom: '0.5rem' }}>

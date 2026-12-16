@@ -539,13 +539,12 @@ export default function PreliminaryAssessmentModal({ dict, locale }: AssessmentM
     <>
       {/* TRIGGER CTA EXCLUSIVO EN BLOQUE 7 */}
       <div
-        className="card mb-2rem"
+        className="card card-li-callout mb-2rem"
         style={{
           backgroundColor: '#ffffff',
           border: '1px solid var(--border-color, #e5e7eb)',
           borderLeft: '4px solid var(--accent, #D4AF37)',
           borderRadius: '6px',
-          padding: '1.75rem',
         }}
       >
         <div
