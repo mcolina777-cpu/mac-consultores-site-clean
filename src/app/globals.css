@@ -15,6 +15,8 @@
   --color-bg-card: #FFFFFF;
   --color-border: rgba(0, 56, 101, 0.08);
   --color-primary: #003865;
+  --border-color: var(--color-border);
+  --text-color: var(--text-main);
 
   /* Backgrounds */
   --bg-white: #FFFFFF;
@@ -41,10 +43,13 @@
   box-sizing: border-box;
 }
 
-html,
-body {
+html {
   scroll-behavior: smooth;
   scrollbar-gutter: stable;
+}
+
+body {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -120,6 +125,7 @@ nav {
     background: rgba(255, 255, 255, 0.95);
     position: relative;
     z-index: 1000;
+    -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(0, 56, 101, 0.08);
 }
@@ -133,7 +139,7 @@ nav .container {
 }
 
 nav .logo {
-    flex: 0 0 340px;
+    flex: 0 0 260px;
     max-width: 260px;
     text-decoration: none;
 }
@@ -192,33 +198,41 @@ nav .nav-links a {
 .lang-selector {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.25rem;
+    padding: 10px 15px;
     margin-left: 1rem;
 }
 
 .lang-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    font-family: var(--font-cormorant), 'Cormorant Garamond', serif;
     font-size: 0.85rem;
     font-weight: 600;
-    color: var(--primary);
-    text-decoration: none;
     text-transform: uppercase;
-    transition: all 0.3s ease;
-    padding-bottom: 2px;
-    border-bottom: 2px solid transparent;
+    letter-spacing: 1.5px;
+    color: var(--primary);
+    cursor: pointer;
+    text-decoration: none;
+    transition: color 0.3s ease, border-bottom-color 0.3s ease;
+    border-bottom: 1.5px solid transparent;
 }
 
 .lang-btn:hover {
-    color: var(--accent);
+    color: var(--primary);
 }
 
 .lang-btn.active {
-    color: var(--accent);
-    border-bottom: 2px solid var(--accent); /* Resalta el idioma activo */
+    color: var(--primary);
+    font-weight: 700;
+    border-bottom: 1.5px solid var(--accent); /* Resalta el idioma activo */
 }
 
 .lang-separator {
     color: var(--primary);
     font-size: 0.85rem;
+    opacity: 0.3;
     user-select: none;
 }
 
@@ -424,7 +438,7 @@ nav .nav-links a {
 }
 
 .breadcrumb {
-    color: var(--accent);
+    color: var(--primary);
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -443,7 +457,7 @@ section {
 }
 
 .section-tag {
-    color: var(--accent);
+    color: var(--primary);
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 3px;
@@ -545,11 +559,13 @@ section {
     opacity: 0.8;
     transition: opacity 0.3s ease;
 }
-.card:hover {
+a.card:hover,
+.card.hover-lift:hover {
     transform: translateY(-8px);
     box-shadow: 0 20px 40px rgba(0, 38, 68, 0.08);
 }
-.card:hover::before { opacity: 1; }
+a.card:hover::before,
+.card.hover-lift:hover::before { opacity: 1; }
 
 .card .service-list {
   flex-grow: 1;
@@ -580,7 +596,7 @@ section {
 
 /* Métricas e insignias de autoridad en tarjetas */
 .card-metric {
-  font-family: var(--font-serif, inherit);
+  font-family: var(--font-cormorant), "Cormorant Garamond", serif;
   font-size: 2.5rem;
   font-weight: 600;
   color: var(--color-primary, var(--primary));
@@ -608,7 +624,7 @@ section {
 
 .news-link {
     margin-top: auto; 
-    color: var(--accent); 
+    color: var(--primary); 
     font-weight: 600; 
     font-size: 0.8rem; 
     letter-spacing: 1px;
@@ -617,7 +633,7 @@ section {
 .card-link {
     margin-top: auto;
     display: inline-block;
-    color: var(--accent);
+    color: var(--primary);
     font-weight: 600;
     font-size: 0.85rem;
     letter-spacing: 1px;
@@ -629,7 +645,7 @@ section {
 .card-link:focus-visible,
 .news-link:hover,
 .news-link:focus-visible {
-    color: var(--accent-light);
+    color: var(--primary-dark);
     text-decoration: underline;
     text-underline-offset: 0.22em;
     text-decoration-thickness: 1px;
@@ -785,7 +801,7 @@ button,
   .btn-group,
   .hero-btns > div,
   .card.bg-soft.text-center .closing-card-actions,
-  .card.bg-soft.text-center div[style*="display: flex"],
+  .card.bg-soft.text-center div[style*="display:flex"],
   .card.bg-soft.text-center > div:has(> .btn) {
     flex-direction: column;
     align-items: center;
@@ -863,7 +879,8 @@ button,
 
 footer,
 .footer {
-  background: linear-gradient(
+  background-color: var(--primary-dark);
+  background-image: linear-gradient(
     180deg,
     rgba(0, 31, 56, 0.98) 0%,
     rgba(0, 56, 101, 0.75) 50%,
@@ -1065,7 +1082,8 @@ padding: 80px 0 88px;
   line-height: 1.35;
   transition: color 200ms cubic-bezier(0.16, 1, 0.3, 1), transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
   display: inline-block;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: break-word;
 }
 
 @media (hover: hover) {
@@ -1211,7 +1229,7 @@ padding: 80px 0 88px;
   font-size: 0.82rem;
   font-weight: 400;
   line-height: 1.50;
-  color: rgba(255, 255, 255, 0.78);
+  color: rgba(255, 255, 255, 0.90);
   margin: 0;
   text-align: left;
 }
@@ -1225,13 +1243,14 @@ padding: 80px 0 88px;
   font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
 }
 
-.footer-localtime-label,
+.footer-localtime-label {
+  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+}
+
 .footer-localtime-value,
 #local-clock {
   font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-}
-
-#local-clock {
   font-variant-numeric: tabular-nums;
 }
 
@@ -1247,7 +1266,7 @@ padding: 80px 0 88px;
   font-size: 0.78rem;
   line-height: 1.55;
   font-weight: 400;
-  color: rgba(255, 255, 255, 0.72);
+  color: rgba(255, 255, 255, 0.90);
   margin: 0;
   text-align: left;
   max-width: 860px;
@@ -1263,7 +1282,7 @@ padding: 80px 0 88px;
 
 .footer-legal-links a {
   font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(255, 255, 255, 0.90);
   font-size: 0.88rem;
   font-weight: 500;
   line-height: 1.50;
@@ -1694,17 +1713,6 @@ padding: 80px 0 88px;
     object-fit: cover;
 }
 
-/* Tratamiento genérico para imágenes verticales en contenedores img-reveal */
-.img-reveal.img-vertical {
-  position: relative;
-  overflow: hidden;
-  width: 100%;
-  aspect-ratio: 9 / 16;
-  max-height: 100%;
-}
-
-.img-reveal.img-vertical picture,
-.img-reveal.img-vertical img,
 .our-firm-img-vertical {
   width: 100%;
   height: 100%;
@@ -1967,13 +1975,11 @@ padding: 80px 0 88px;
 }
 
 /* Ajustes de interlineado visual para páginas legales */
-.page-aviso-legal .page-header h1,
-.page-privacidad .page-header h1 {
+.page-legal .page-header h1 {
     margin-bottom: 0.25rem;
 }
 
-.page-aviso-legal .section-intro .section-title,
-.page-privacidad .section-intro .section-title {
+.page-legal .section-intro .section-title {
     margin-top: 0.5rem;
 }
 
@@ -2058,56 +2064,17 @@ padding: 80px 0 88px;
 
 
 .contact-list a {
-    color: var(--accent);
+    color: var(--primary);
     font-weight: 600;
     text-decoration: none;
 }
 
 .contact-list a:hover,
 .contact-list a:focus-visible {
-    color: var(--accent-light);
+    color: var(--primary-dark);
     text-decoration: underline;
     text-underline-offset: 0.22em;
     text-decoration-thickness: 1px;
-}
-
-/* Language Selector Styles */
-.lang-selector {
-    display: flex;
-    align-items: center;
-    gap: 0.25rem;
-    padding: 10px 15px;
-}
-
-.lang-btn {
-    background: none;
-    border: none;
-    padding: 0;
-    font-family: var(--font-cormorant), 'Cormorant Garamond', serif;
-    font-size: 0.85rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    color: var(--primary);
-    cursor: pointer;
-    transition: color 0.3s ease, border-bottom-color 0.3s ease;
-    border-bottom: 1.5px solid transparent;
-}
-
-.lang-btn:hover {
-    color: var(--accent);
-}
-
-.lang-btn.active {
-    color: var(--accent);
-    font-weight: 700;
-    border-bottom: 1.5px solid var(--accent);
-}
-
-.lang-separator {
-    font-size: 0.85rem;
-    color: var(--primary);
-    opacity: 0.3;
 }
 
 @media (min-width: 1025px) {
@@ -2709,14 +2676,6 @@ padding: 80px 0 88px;
     opacity: 0.7;
 }
 
-.footer-localtime-label {
-    font-weight: 500;
-}
-
-.footer-localtime-value {
-    font-variant-numeric: tabular-nums;
-}
-
 @media (max-width: 640px) {
     .footer-location {
         flex-direction: column;
@@ -2831,7 +2790,7 @@ padding: 80px 0 88px;
 
 .brand-handle {
     font-size: 0.8rem;
-    color: var(--accent);
+    color: var(--primary);
     font-weight: 500;
     font-family: var(--font-inter), 'Inter', sans-serif;
 }
@@ -2845,18 +2804,33 @@ padding: 80px 0 88px;
    ========================================================= */
 
 /* Spacing utilities */
+.mt-0-5rem { margin-top: 0.5rem; }
 .mt-1rem { margin-top: 1rem; }
+.mt-1-5rem { margin-top: 1.5rem; }
 .mt-2rem { margin-top: 2rem; }
 .mt-3rem { margin-top: 3rem; }
 .mt-4rem { margin-top: 4rem; }
+.mt-auto { margin-top: auto; }
 
 .mb-0 { margin-bottom: 0; }
+.mb-0-25rem { margin-bottom: 0.25rem; }
+.mb-0-5rem { margin-bottom: 0.5rem; }
+.mb-0-75rem { margin-bottom: 0.75rem; }
 .mb-1rem { margin-bottom: 1rem; }
 .mb-1-5rem { margin-bottom: 1.5rem; }
 .mb-2rem { margin-bottom: 2rem; }
 .mb-2-5rem { margin-bottom: 2.5rem; }
 .mb-3rem { margin-bottom: 3rem; }
+.mb-3-5rem { margin-bottom: 3.5rem; }
 .mb-4rem { margin-bottom: 4rem; }
+
+.my-3rem { margin-top: 3rem; margin-bottom: 3rem; }
+.mx-auto { margin-left: auto; margin-right: auto; }
+
+.p-1-5rem { padding: 1.5rem; }
+.p-2rem { padding: 2rem; }
+.p-2-5rem { padding: 2.5rem; }
+.p-3rem { padding: 3rem; }
 
 .py-6rem { padding: 6rem 0; }
 .py-60px { padding: 60px 0; }
@@ -2871,13 +2845,37 @@ section.section-padding-asym,
 /* Width & alignment utilities */
 .w-100 { width: 100%; }
 .max-w-100 { max-width: 100%; }
+.max-w-800 { max-width: 800px; width: 100%; }
 .text-center { text-align: center; }
 .text-left { text-align: left; }
+.text-justify { text-align: justify; }
 .flex-wrap { flex-wrap: wrap; }
 .flex-center-y { display: flex; align-items: center; }
 .grid-1-col { display: grid; grid-template-columns: 1fr; }
 .no-underline { text-decoration: none; }
 .line-height-1-1 { line-height: 1.1; }
+.block-link { text-decoration: none; color: inherit; }
+
+/* Surface, border & editorial utilities */
+.bg-white { background-color: var(--bg-white); }
+.rounded-6 { border-radius: 6px; }
+.rounded-8 { border-radius: 8px; }
+.border-subtle { border: 1px solid var(--color-border); }
+.callout-box { border: 1px solid var(--color-border); }
+.border-left-accent { border-left: 4px solid var(--primary); }
+.divider-subtle { border: 0; border-top: 1px solid var(--color-border); width: 100%; height: 0; }
+.editorial-block { display: block; }
+.editorial-list { list-style: disc; padding-left: 1.5rem; color: var(--text-muted); }
+.editorial-list li { line-height: 1.6; }
+.articles-flow { display: flex; flex-direction: column; }
+.article-item { padding-bottom: 1.5rem; border-bottom: 1px solid var(--color-border); }
+.article-item:last-child { padding-bottom: 0; border-bottom: none; }
+
+@media (max-width: 768px) {
+  .p-2rem,
+  .p-2-5rem { padding: 1.5rem; }
+  .p-3rem { padding: 24px 20px; }
+}
 
 /* =========================================================
    LAYOUT / READING UTILITIES
@@ -2914,9 +2912,20 @@ section.section-padding-asym,
   background-color: var(--bg-soft);
 }
 
+@media (max-width: 768px) {
+  .page-header.header-soft-bg {
+    padding: 48px 0 24px;
+  }
+}
+
 /* =========================================================
    TYPOGRAPHY UTILITIES
    ========================================================= */
+
+.text-sm { font-size: 0.875rem; }
+.text-lg { font-size: 1.25rem; line-height: 1.5; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
 
 .text-primary { color: var(--primary); }
 .text-accent { color: var(--accent); }
@@ -3333,10 +3342,37 @@ body.nav-open {
 .img-reveal.img-vertical img,
 .page-quienes-somos .img-reveal.img-vertical picture,
 .page-quienes-somos .img-reveal.img-vertical img {
+  display: block;
   width: 100%;
   height: 100% !important;
   max-height: none !important;
   object-fit: cover;
+}
+
+/* =========================================================
+   TABLA DE MATRIZ DE RIESGO (ECONOMIC CRIMINAL RISK)
+   ========================================================= */
+.page-economic-criminal-risk table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-white);
+  border: 1px solid var(--color-border);
+}
+
+.page-economic-criminal-risk table th,
+.page-economic-criminal-risk table td {
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.page-economic-criminal-risk table thead th {
+  background-color: var(--bg-soft);
+  color: var(--primary);
+  font-weight: 600;
 }
 
 /* Sello del león: integración exclusiva dentro del footer */
