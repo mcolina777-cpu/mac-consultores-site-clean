@@ -46,14 +46,7 @@ export default function LocaleError({
 
       <section className="section-padding-asym">
         <div className="container" style={{ maxWidth: "840px", margin: "0 auto" }}>
-          <div
-            className="card bg-soft text-center"
-            style={{
-              padding: "2.5rem 2rem",
-              border: "1px solid var(--color-border)",
-              borderRadius: "8px",
-            }}
-          >
+          <div className="card card-closing">
             <p className="text-muted mb-2rem" style={{ textAlign: "center" }}>
               {isEn
                 ? "If the inconvenience persists, please try reloading the view or navigating from the main portal."
