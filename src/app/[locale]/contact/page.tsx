@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
 import ContactFormSelectors from './ContactFormSelectors';
@@ -174,7 +175,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                     className="social-brand-card"
                   >
                     <div className="brand-avatar">
-                      <img src="/assets/img/logo-mac-nuevo.jpeg" alt="Mac Consultores Jurídicos Logo" width={985} height={797} />
+                      <Image src="/assets/img/logo-mac-nuevo.jpeg" alt="Mac Consultores Jurídicos Logo" width={985} height={797} unoptimized />
                     </div>
                     <div className="brand-text">
                       <span className="brand-name">LinkedIn</span>
@@ -190,7 +191,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                     aria-label={isEs ? 'Perfil oficial en X (Twitter)' : 'Official profile on X (Twitter)'}
                   >
                     <div className="brand-avatar">
-                      <img src="/assets/img/logo-mac-nuevo.jpeg" alt="Mac Consultores Jurídicos Logo" width={985} height={797} />
+                      <Image src="/assets/img/logo-mac-nuevo.jpeg" alt="Mac Consultores Jurídicos Logo" width={985} height={797} unoptimized />
                     </div>
                     <div className="brand-text">
                       <span className="brand-name">X (Twitter)</span>
