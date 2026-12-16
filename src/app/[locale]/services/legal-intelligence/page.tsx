@@ -85,7 +85,7 @@ export default async function LegalIntelligencePage({ params }: Props) {
           <span className="section-tag">
             {breadcrumbText}
           </span>
-          <span className="section-tag mt-0-5rem" style={{ display: 'block', color: 'var(--accent, #990000)' }}>
+          <span className="section-tag mt-0-5rem" style={{ display: 'block', color: 'var(--primary, #003865)' }}>
             {data?.hero?.tag}
           </span>
           <h1 className="mb-1-5rem serif">
@@ -246,7 +246,7 @@ export default async function LegalIntelligencePage({ params }: Props) {
                   <span
                     className="section-tag"
                     style={{
-                      color: 'var(--accent, #990000)',
+                      color: 'var(--primary, #003865)',
                       fontWeight: 600,
                       fontSize: '0.8rem',
                       letterSpacing: '0.05em',
@@ -379,7 +379,7 @@ export default async function LegalIntelligencePage({ params }: Props) {
                   <span
                     className="section-tag"
                     style={{
-                      color: 'var(--accent, #990000)',
+                      color: 'var(--primary, #003865)',
                       fontWeight: 600,
                       fontSize: '0.8rem',
                       letterSpacing: '0.05em',

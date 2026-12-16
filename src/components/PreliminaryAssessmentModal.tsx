@@ -561,7 +561,7 @@ export default function PreliminaryAssessmentModal({ dict, locale }: AssessmentM
             <span
               className="section-tag"
               style={{
-                color: 'var(--accent, #990000)',
+                color: 'var(--primary, #003865)',
                 fontWeight: 600,
                 fontSize: '0.8rem',
                 letterSpacing: '0.05em',
@@ -638,7 +638,7 @@ export default function PreliminaryAssessmentModal({ dict, locale }: AssessmentM
                 <span
                   className="section-tag"
                   style={{
-                    color: 'var(--accent, #990000)',
+                    color: 'var(--primary, #003865)',
                     fontSize: '0.75rem',
                     marginBottom: '0.25rem',
                     display: 'block',
