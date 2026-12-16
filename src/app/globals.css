@@ -893,6 +893,30 @@ padding: 80px 0 88px;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
+footer::before,
+.footer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 31, 56, 0) 0%,
+    rgba(0, 31, 56, 0) 50%,
+    rgba(0, 31, 56, 0.24) 58%,
+    rgba(0, 31, 56, 0.35) 72%,
+    rgba(0, 31, 56, 0.40) 88%,
+    rgba(0, 31, 56, 0.42) 100%
+  );
+}
+
+footer > .container,
+.footer > .container {
+  position: relative;
+  z-index: 1;
+}
+
 /* =========================================================================
    FOOTER – Estructura en Dos Bandas (Banda Superior + Áreas de Práctica)
    ========================================================================= */
@@ -983,7 +1007,7 @@ padding: 80px 0 88px;
 /* Títulos institucionales normalizados */
 .footer-title {
   font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  color: rgba(255, 255, 255, 0.70);
+  color: rgba(255, 255, 255, 0.90);
   font-size: 0.82rem;
   font-weight: 700;
   text-transform: uppercase;
