@@ -190,8 +190,14 @@ nav .nav-links a {
   font-family: var(--font-cormorant), 'Cormorant Garamond', serif;
 }
 
-.nav-links a:hover {
-    color: var(--accent);
+@media (min-width: 1025px) {
+  .nav-links a:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 0.35em;
+    text-decoration-thickness: 1.5px;
+  }
 }
 
 /* Selector de Idioma */
@@ -2327,12 +2333,11 @@ footer > .container,
         color: var(--primary-dark, #001f38);
     }
 
-    /* Hover decorativo limitado a dispositivos con cursor real (evita sticky hover en Safari iOS) */
-    @media (hover: hover) and (pointer: fine) {
-        nav .nav-links a:hover {
-            background-color: var(--accent);
-            color: var(--primary-dark, #001f38);
-        }
+    /* Contraste accesible WCAG en móvil/tablet incluso sin puntero fino */
+    nav .nav-links a:hover {
+        background-color: var(--accent);
+        color: var(--primary-dark, #001f38);
+        text-decoration: none;
     }
 
     nav .nav-links a:focus-visible {
@@ -2951,7 +2956,13 @@ section.section-padding-asym,
 .font-bold { font-weight: 700; }
 
 .text-primary { color: var(--primary); }
-.text-accent { color: var(--accent); }
+.text-accent {
+  color: var(--primary);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1.5px;
+}
 .text-accent-bold { color: var(--accent); font-weight: bold; }
 .text-muted { color: var(--text-muted); }
 
@@ -2972,11 +2983,12 @@ section.section-padding-asym,
 .contact-info-list { display: flex; flex-direction: column; gap: 1.5rem; }
 .contact-subtitle-border { border-bottom: 1px solid rgba(0, 56, 101, 0.1); padding-bottom: 0.5rem; display: inline-block; }
 .sticky-card { position: sticky; top: 120px; }
-.card-action-link { margin-top: auto; color: var(--accent); font-weight: 600; font-size: 0.8rem; letter-spacing: 1px; }
+.card-action-link { margin-top: auto; color: var(--primary); font-weight: 600; font-size: 0.8rem; letter-spacing: 1px; }
 .card-action-link:hover,
 .card-action-link:focus-visible {
-  color: var(--accent-light);
+  color: var(--primary-dark);
   text-decoration: underline;
+  text-decoration-color: var(--accent);
   text-underline-offset: 0.22em;
   text-decoration-thickness: 1px;
 }
@@ -4010,7 +4022,8 @@ body.nav-open {
 }
 
 .mli-review-edit-btn:hover {
-  color: var(--accent, #D4AF37);
+  color: var(--primary-dark, #001f38);
+  text-decoration-color: var(--accent, #D4AF37);
 }
 
 .mli-review-row {
