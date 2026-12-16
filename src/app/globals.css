@@ -555,8 +555,8 @@ section {
     position: absolute;
     top: 0; left: 0; right: 0;
     height: 3px;
-    background: var(--accent);
-    opacity: 0.8;
+    background: linear-gradient(90deg, #D4AF37 0%, #F0DC8C 50%, #D4AF37 100%);
+    opacity: 1;
     transition: opacity 0.3s ease;
 }
 a.card:hover,
