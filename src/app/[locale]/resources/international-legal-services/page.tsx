@@ -178,17 +178,13 @@ export default async function InternationalLegalServices({
       <section className="section-padding-asym">
         <div className="container" style={{ maxWidth: '840px', margin: '0 auto' }}>
           <div
-            className="card bg-soft p-3rem text-center"
-            style={{
-              border: '1px solid var(--border-color, #e5e7eb)',
-              borderRadius: '8px',
-            }}
+            className="card card-closing"
           >
             <span className="section-tag">
               {isEs ? 'COOPERACIÓN JURÍDICA INTERNACIONAL' : 'INTERNATIONAL LEGAL COOPERATION'}
             </span>
 
-            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“Un encargo internacional bien estructurado define responsabilidades, preserva la confidencialidad y permite coordinar jurisdicciones con certeza.”'
                 : '“A well-structured international engagement defines responsibilities, preserves confidentiality, and coordinates jurisdictions with certainty.”'}

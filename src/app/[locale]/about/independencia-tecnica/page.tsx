@@ -306,17 +306,13 @@ export default async function IndependenciaTecnicaPage({ params }: { params: Pro
 
           {/* CIERRE INSTITUCIONAL */}
           <div
-            className="card bg-soft p-3rem text-center"
-            style={{
-              border: '1px solid var(--border-color, #e5e7eb)',
-              borderRadius: '8px',
-            }}
+            className="card card-closing"
           >
             <span className="section-tag">
               {isEs ? 'PRINCIPIO FUNDACIONAL 02' : 'FOUNDATIONAL PRINCIPLE 02'}
             </span>
 
-            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“La independencia técnica exige formular el criterio jurídico que corresponde, incluso cuando no coincida con la expectativa inicial.”'
                 : '“Technical independence requires delivering the legal judgment that is warranted, even when it differs from an initial expectation.”'}

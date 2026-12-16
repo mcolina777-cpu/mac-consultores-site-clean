@@ -159,9 +159,9 @@ export default async function DetencionInFragantiArticle({ params }: Props) {
           </div>
 
           {/* BLOQUE 4: CONCLUSIÓN DOCTRINAL Y CTA INSTITUCIONAL */}
-          <div className="card bg-soft p-3rem text-center" style={{ border: '1px solid var(--border-color, #e5e7eb)', borderRadius: '8px' }}>
+          <div className="card card-closing">
             <span className="section-tag">{isEs ? 'CRITERIO JURÍDICO DE LA FIRMA' : 'THE FIRM’S LEGAL INSIGHT'}</span>
-            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs 
                 ? '“El análisis temprano de las actuaciones permite identificar las cuestiones procesales relevantes.”'
                 : '“Early review of procedural actions helps identify relevant legal issues.”'}

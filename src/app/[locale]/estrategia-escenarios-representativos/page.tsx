@@ -165,17 +165,13 @@ export default async function EstrategiaEscenariosRepresentativos({ params }: Pr
           </div>
 
           <div
-            className="card bg-soft p-3rem text-center"
-            style={{
-              border: '1px solid var(--border-color, #e5e7eb)',
-              borderRadius: '8px',
-            }}
+            className="card card-closing"
           >
             <span className="section-tag">
               {isEs ? 'ESTRATEGIA FORENSE Y PREVENCIÓN' : 'FORENSIC STRATEGY & PREVENTION'}
             </span>
 
-            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“Cada escenario exige una lectura jurídica propia, una estrategia verificable y una respuesta procesal proporcionada.”'
                 : '“Each scenario requires its own legal reading, a verifiable strategy, and a proportionate procedural response.”'}

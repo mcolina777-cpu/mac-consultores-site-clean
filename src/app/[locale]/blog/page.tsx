@@ -203,18 +203,14 @@ export default async function BlogIndex({ params }: Props) {
           style={{ maxWidth: '840px', margin: '0 auto' }}
         >
           <div
-            className="card bg-soft text-center responsive-closing-card"
-            style={{
-              border: '1px solid var(--border-color, #e5e7eb)',
-              borderRadius: '8px',
-            }}
+            className="card card-closing"
           >
             <span className="section-tag">
               MAC CONSULTORES JURÍDICOS & ASOCIADOS
             </span>
 
             <h2
-              className="serif mt-1rem mb-1rem"
+              className="serif mb-1rem"
               style={{ fontSize: '1.4rem', marginTop: 0 }}
             >
               {isEs

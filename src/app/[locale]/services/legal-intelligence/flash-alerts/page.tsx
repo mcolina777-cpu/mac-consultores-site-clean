@@ -374,7 +374,6 @@ export default async function FlashAlertsPage({ params }: Props) {
             <div
               className="scope-disclaimer-box text-sm"
               style={{
-                padding: '1.25rem 1.5rem',
                 backgroundColor: 'rgba(0,0,0,0.02)',
                 borderRadius: '6px',
                 border: '1px solid var(--border-color, #e5e7eb)',
@@ -406,17 +405,13 @@ export default async function FlashAlertsPage({ params }: Props) {
             </p>
           )}
           <div
-            className="card bg-soft p-3rem text-center"
-            style={{
-              border: '1px solid var(--border-color, #e5e7eb)',
-              borderRadius: '8px',
-            }}
+            className="card card-closing"
           >
             <span className="section-tag">
               {data?.closing_card?.tag}
             </span>
 
-            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {data?.closing_card?.title}
             </h2>
 

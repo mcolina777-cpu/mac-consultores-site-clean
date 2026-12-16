@@ -304,11 +304,7 @@ export default async function Servicios({ params }: { params: Promise<{ locale: 
           style={{ maxWidth: '840px', margin: '0 auto' }}
         >
           <div
-            className="card bg-soft text-center responsive-closing-card"
-            style={{
-              border: '1px solid var(--border-color, #e5e7eb)',
-              borderRadius: '8px',
-            }}
+            className="card card-closing"
           >
             <span className="section-tag">
               MAC CONSULTORES JURÍDICOS & ASOCIADOS

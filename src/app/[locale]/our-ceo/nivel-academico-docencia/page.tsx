@@ -175,11 +175,7 @@ export default async function NivelAcademicoDocenciaPage({ params }: { params: P
       <section className="bg-soft section-padding-asym">
         <div className="container" style={{ maxWidth: '840px', margin: '0 auto' }}>
           <div
-            className="card bg-soft p-3rem text-center"
-            style={{
-              border: '1px solid var(--border-color, #e5e7eb)',
-              borderRadius: '8px',
-            }}
+            className="card card-closing"
           >
             <span className="section-tag">
               {isEs
@@ -187,7 +183,7 @@ export default async function NivelAcademicoDocenciaPage({ params }: { params: P
                 : 'MAC CONSULTORES JURÍDICOS & ASOCIADOS'}
             </span>
 
-            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“El análisis dogmático no constituye una abstracción teórica; es el instrumento técnico indispensable para sustentar una defensa procesal efectiva.”'
                 : '“Doctrinal analysis is not an abstract theory; it is an indispensable technical instrument for effective procedural defense.”'}

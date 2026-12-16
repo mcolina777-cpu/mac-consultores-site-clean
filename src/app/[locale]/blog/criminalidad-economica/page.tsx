@@ -159,9 +159,9 @@ export default async function BlogCriminalidadEconomica({ params }: Props) {
           </div>
 
           {/* BLOQUE 4: CONCLUSIÓN Y CTA INSTITUCIONAL */}
-          <div className="card bg-soft p-3rem text-center" style={{ border: '1px solid var(--border-color, #e5e7eb)', borderRadius: '8px' }}>
+          <div className="card card-closing">
             <span className="section-tag">{isEs ? 'CONSULTORÍA EN DERECHO PENAL ECONÓMICO' : 'ECONOMIC CRIMINAL LAW PRACTICE'}</span>
-            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs 
                 ? '“La prevención y la reacción temprana ayudan a gestionar el riesgo penal corporativo.”'
                 : '“Prevention and early response can help manage corporate criminal-law risk.”'}

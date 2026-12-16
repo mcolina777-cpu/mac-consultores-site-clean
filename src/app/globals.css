@@ -906,7 +906,8 @@ button,
 
 /* Variante compacta para botones de retorno / navegación en escritorio */
 .btn-compact,
-.card.bg-soft.text-center .btn-secondary {
+.card.bg-soft.text-center .btn-secondary,
+.card.card-closing .btn-secondary {
   padding: 11px 24px;
   font-size: 0.82rem;
   letter-spacing: 1px;
@@ -919,7 +920,10 @@ button,
   .hero-btns > div,
   .card.bg-soft.text-center .closing-card-actions,
   .card.bg-soft.text-center div[style*="display:flex"],
-  .card.bg-soft.text-center > div:has(> .btn) {
+  .card.bg-soft.text-center > div:has(> .btn),
+  .card.card-closing .closing-card-actions,
+  .card.card-closing div[style*="display:flex"],
+  .card.card-closing > div:has(> .btn) {
     flex-direction: column;
     align-items: center;
     gap: 12px;
@@ -942,7 +946,8 @@ button,
 
   .btn-group .btn,
   .hero-btns .btn,
-  .card.bg-soft.text-center .btn {
+  .card.bg-soft.text-center .btn,
+  .card.card-closing .btn {
     width: 100%;
     max-width: 320px;
     margin-left: auto;
@@ -952,7 +957,8 @@ button,
   /* Unificación de botones secundarios en móvil para evitar asimetrías de escala */
   .btn-compact,
   .btn-group .btn-compact,
-  .card.bg-soft.text-center .btn-secondary {
+  .card.bg-soft.text-center .btn-secondary,
+  .card.card-closing .btn-secondary {
     width: 100%;
     max-width: 320px;
     min-height: 46px;
@@ -980,7 +986,8 @@ button,
   .btn,
   .btn-group .btn,
   .hero-btns .btn,
-  .card.bg-soft.text-center .btn {
+  .card.bg-soft.text-center .btn,
+  .card.card-closing .btn {
     font-size: 0.82rem;
     letter-spacing: 0.8px;
     padding: 11px 16px;
@@ -2292,7 +2299,9 @@ footer > .container,
 
 /* Botón secundario localizado en tarjetas de cierre institucional */
 .card.bg-soft.text-center .btn-secondary,
-.card.bg-soft.text-center .btn-secondary:visited {
+.card.bg-soft.text-center .btn-secondary:visited,
+.card.card-closing .btn-secondary,
+.card.card-closing .btn-secondary:visited {
   display: inline-block;
   color: var(--primary);
   background-color: transparent;
@@ -2303,25 +2312,29 @@ footer > .container,
   transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
 }
 
-.card.bg-soft.text-center .btn-secondary:hover {
+.card.bg-soft.text-center .btn-secondary:hover,
+.card.card-closing .btn-secondary:hover {
   background-color: rgba(0, 38, 68, 0.06);
   color: var(--primary-dark);
   border-color: var(--primary-dark);
   transform: translateY(-1px);
 }
 
-.card.bg-soft.text-center .btn-secondary:active {
+.card.bg-soft.text-center .btn-secondary:active,
+.card.card-closing .btn-secondary:active {
   background-color: rgba(0, 38, 68, 0.06);
   color: var(--primary);
   border-color: var(--primary-dark);
   transform: translateY(0);
 }
 
-.card.bg-soft.text-center .btn-secondary:focus {
+.card.bg-soft.text-center .btn-secondary:focus,
+.card.card-closing .btn-secondary:focus {
   outline: none;
 }
 
-.card.bg-soft.text-center .btn-secondary:focus-visible {
+.card.bg-soft.text-center .btn-secondary:focus-visible,
+.card.card-closing .btn-secondary:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
@@ -2752,7 +2765,8 @@ footer > .container,
         max-height: none;
     }
 
-    .card.bg-soft.text-center .btn {
+    .card.bg-soft.text-center .btn,
+    .card.card-closing .btn {
         width: 100%;
         box-sizing: border-box;
         text-align: center;
@@ -2767,20 +2781,24 @@ footer > .container,
     }
 
     .page-quienes-somos .card.bg-soft.text-center > div:has(.btn),
-    .page-quienes-somos .card.bg-soft.text-center > div:last-child {
+    .page-quienes-somos .card.bg-soft.text-center > div:last-child,
+    .page-quienes-somos .card.card-closing > div:has(.btn),
+    .page-quienes-somos .card.card-closing > div:last-child {
         flex-direction: column;
         align-items: center;
         gap: 12px !important;
     }
 
-    .page-quienes-somos .card.bg-soft.text-center .btn.btn-primary {
+    .page-quienes-somos .card.bg-soft.text-center .btn.btn-primary,
+    .page-quienes-somos .card.card-closing .btn.btn-primary {
         width: 100%;
         max-width: 320px;
         box-sizing: border-box;
         text-align: center;
     }
 
-    .page-quienes-somos .card.bg-soft.text-center .btn.btn-secondary {
+    .page-quienes-somos .card.bg-soft.text-center .btn.btn-secondary,
+    .page-quienes-somos .card.card-closing .btn.btn-secondary {
         width: auto;
         max-width: 320px;
         margin-left: auto;
@@ -3774,7 +3792,8 @@ body.nav-open {
   margin-bottom: 1.5rem;
 }
 
-.card.text-center p {
+.card.text-center p,
+.card.card-closing p {
   text-align: center;
 }
 
@@ -4349,6 +4368,23 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   .card.responsive-closing-card {
     padding: 24px 20px;
   }
+}
+
+.card.card-closing {
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 8px;
+  padding: 3rem;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .card.card-closing {
+    padding: 24px 20px;
+  }
+}
+
+.scope-disclaimer-box {
+  padding: 1.25rem 1.5rem;
 }
 
 /* 4. Espaciado B2B Contact en Mac Legal Intelligence (Flash Alerts & Monthly Brief) */

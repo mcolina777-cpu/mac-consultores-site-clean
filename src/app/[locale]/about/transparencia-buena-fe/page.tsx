@@ -447,17 +447,13 @@ export default async function TransparenciaBuenaFePage({ params }: { params: Pro
 
           {/* CIERRE INSTITUCIONAL */}
           <div
-            className="card bg-soft p-3rem text-center"
-            style={{
-              border: '1px solid var(--border-color, #e5e7eb)',
-              borderRadius: '8px',
-            }}
+            className="card card-closing"
           >
             <span className="section-tag">
               {isEs ? 'PRINCIPIO FUNDACIONAL 03' : 'FOUNDATIONAL PRINCIPLE 03'}
             </span>
 
-            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“La confianza profesional se construye mediante información clara, honestidad en la evaluación y coherencia en cada actuación.”'
                 : '“Professional trust is built through clear information, honest assessment, and consistency in every action.”'}

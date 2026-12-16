@@ -159,9 +159,9 @@ export default async function BlogAmparo({ params }: Props) {
           </div>
 
           {/* BLOQUE 4: CAJA DE CIERRE EDITORIAL Y CONVERSIÓN */}
-          <div className="card bg-soft p-3rem text-center" style={{ border: '1px solid var(--border-color, #e5e7eb)', borderRadius: '8px' }}>
+          <div className="card card-closing">
             <span className="section-tag">{isEs ? 'LITIGACIÓN EN DERECHO CONSTITUCIONAL' : 'CONSTITUTIONAL LITIGATION PRACTICE'}</span>
-            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs 
                 ? '“La protección constitucional exige identificar el derecho afectado y la vía procesal aplicable.”'
                 : '“Constitutional protection requires identifying the affected right and the appropriate procedural route.”'}

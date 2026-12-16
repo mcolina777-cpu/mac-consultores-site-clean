@@ -124,17 +124,13 @@ export default async function EstrategiaTeoriaDelCaso({ params }: Props) {
           </div>
 
           <div
-            className="card bg-soft p-3rem text-center"
-            style={{
-              border: '1px solid var(--border-color, #e5e7eb)',
-              borderRadius: '8px',
-            }}
+            className="card card-closing"
           >
             <span className="section-tag">
               {isEs ? 'DIRECCIÓN FORENSE Y LITIGACIÓN' : 'FORENSIC DIRECTION & LITIGATION'}
             </span>
 
-            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“Una teoría del caso sólida convierte los hechos, la prueba y el Derecho en una estrategia procesal coherente.”'
                 : '“A sound case theory turns facts, evidence, and law into one coherent litigation strategy.”'}

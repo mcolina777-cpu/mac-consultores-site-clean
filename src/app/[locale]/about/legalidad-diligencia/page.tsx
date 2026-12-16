@@ -341,17 +341,13 @@ export default async function LegalidadDiligenciaPage({ params }: { params: Prom
 
           {/* CIERRE INSTITUCIONAL */}
           <div
-            className="card bg-soft p-3rem text-center"
-            style={{
-              border: '1px solid var(--border-color, #e5e7eb)',
-              borderRadius: '8px',
-            }}
+            className="card card-closing"
           >
             <span className="section-tag">
               {isEs ? 'PRINCIPIO FUNDACIONAL 01' : 'FOUNDATIONAL PRINCIPLE 01'}
             </span>
 
-            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs
                 ? '“La legalidad orienta la estrategia; la diligencia permite ejecutarla con responsabilidad, oportunidad y fundamento.”'
                 : '“Legality guides strategy; due diligence enables its responsible, timely, and well-grounded execution.”'}
