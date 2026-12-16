@@ -2,14 +2,7 @@
 
 import React, { useRef, useState } from 'react';
 import Link from 'next/link';
-import { Source_Serif_4 } from 'next/font/google';
 import { getRoute } from '@/lib/routes';
-
-const sourceSerif = Source_Serif_4({
-  subsets: ['latin'],
-  weight: ['400', '600', '700'],
-  display: 'swap',
-});
 
 const AUDIO_LABELS = {
   es: {
@@ -81,19 +74,19 @@ export default function Hero({ dict, locale = 'es' }: HeroProps) {
       <div className="container">
         <div className="hero-content">
           {dict?.tag && (
-            <span className={`section-tag ${sourceSerif.className}`}>
+            <span className="section-tag">
               {dict.tag}
             </span>
           )}
 
           {dict?.h1 && (
-            <h1 className={`serif ${sourceSerif.className}`}>
+            <h1 className="serif">
               {dict.h1}
             </h1>
           )}
 
           {dict?.desc && (
-            <p className={`hero-subtitle ${sourceSerif.className}`}>
+            <p className="hero-subtitle">
               {dict.desc}
             </p>
           )}
