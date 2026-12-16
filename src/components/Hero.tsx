@@ -57,27 +57,9 @@ export default function Hero({ dict, locale = 'es' }: HeroProps) {
   };
 
   return (
-    <header
-      className="hero"
-      style={{
-        position: 'relative',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        overflow: 'hidden',
-        backgroundColor: '#001424',
-      }}
-    >
+    <header className="hero">
       {/* Capa 1: Video Cinematográfico Limpio */}
-      <div
-        className="hero-background"
-        style={{
-          position: 'absolute',
-          inset: 0,
-          zIndex: 1,
-          overflow: 'hidden',
-        }}
-      >
+      <div className="hero-background">
         <video
           ref={videoRef}
           autoPlay
@@ -86,76 +68,37 @@ export default function Hero({ dict, locale = 'es' }: HeroProps) {
           playsInline
           preload="metadata"
           poster="/assets/img/hero-poster.webp"
-          style={{
-            position: 'absolute',
-            inset: 0,
-            width: '100%',
-            height: '100%',
-            objectFit: 'cover',
-            objectPosition: 'center',
-          }}
+          className="hero-video"
         >
           <source src="/assets/video/hero-background-audio.mp4" type="video/mp4" />
         </video>
       </div>
 
       {/* Capa 2: Overlay Luminoso Cristalino */}
-      <div
-        className="hero-overlay"
-        style={{
-          position: 'absolute',
-          inset: 0,
-          background: 'linear-gradient(180deg, rgba(0, 20, 36, 0.25) 0%, rgba(0, 20, 36, 0.45) 100%)',
-          zIndex: 2,
-        }}
-      />
+      <div className="hero-overlay" />
 
       {/* Capa 3: Contenido Institucional y Botones */}
-      <div className="container" style={{ position: 'relative', zIndex: 3, width: '100%' }}>
+      <div className="container">
         <div className="hero-content">
           {dict?.tag && (
-            <span
-              className={`section-tag ${sourceSerif.className}`}
-              style={{
-                color: '#d4af37',
-                display: 'inline-block',
-                marginBottom: '1rem',
-                letterSpacing: '0.15em',
-                textTransform: 'uppercase',
-                fontSize: '0.85rem',
-                fontWeight: 600,
-                textShadow: '0 2px 4px rgba(0,0,0,0.5)',
-              }}
-            >
+            <span className={`section-tag ${sourceSerif.className}`}>
               {dict.tag}
             </span>
           )}
 
           {dict?.h1 && (
-            <h1
-              className={`mb-1-5rem serif ${sourceSerif.className}`}
-              style={{ textShadow: '0 2px 8px rgba(0,0,0,0.6)' }}
-            >
+            <h1 className={`serif ${sourceSerif.className}`}>
               {dict.h1}
             </h1>
           )}
 
           {dict?.desc && (
-            <p
-              className={`hero-subtitle ${sourceSerif.className}`}
-              style={{
-                maxWidth: '750px',
-                opacity: 0.95,
-                lineHeight: 1.7,
-                marginBottom: '2rem',
-                textShadow: '0 1px 4px rgba(0,0,0,0.5)',
-              }}
-            >
+            <p className={`hero-subtitle ${sourceSerif.className}`}>
               {dict.desc}
             </p>
           )}
 
-          <div className="hero-btns" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', alignItems: 'center' }}>
+          <div className="hero-btns">
             {dict?.btn && (
               <Link href={contactHref} className="btn btn-primary">
                 {dict.btn}
@@ -163,26 +106,14 @@ export default function Hero({ dict, locale = 'es' }: HeroProps) {
             )}
 
             {dict?.btn_sec && (
-              <Link
-                href={servicesHref}
-                className="btn btn-outline"
-                style={{ color: '#ffffff', borderColor: 'rgba(255, 255, 255, 0.6)' }}
-              >
+              <Link href={servicesHref} className="btn btn-outline">
                 {dict.btn_sec}
               </Link>
             )}
           </div>
 
           {dict?.btn_hint && (
-            <p
-              className="hero-btn-hint text-sm"
-              style={{
-                marginTop: '1rem',
-                opacity: 0.85,
-                fontSize: '0.85rem',
-                textShadow: '0 1px 3px rgba(0,0,0,0.5)',
-              }}
-            >
+            <p className="hero-btn-hint">
               {dict.btn_hint}
             </p>
           )}
@@ -195,25 +126,6 @@ export default function Hero({ dict, locale = 'es' }: HeroProps) {
         type="button"
         aria-label={isMuted ? audioText.ariaEnable : audioText.ariaMute}
         className="hero-audio-btn"
-        style={{
-          position: 'absolute',
-          bottom: '24px',
-          right: '24px',
-          zIndex: 10,
-          display: 'flex',
-          alignItems: 'center',
-          gap: '8px',
-          padding: '8px 14px',
-          borderRadius: '30px',
-          backgroundColor: 'rgba(0, 20, 36, 0.65)',
-          backdropFilter: 'blur(12px)',
-          WebkitBackdropFilter: 'blur(12px)',
-          border: '1px solid rgba(212, 175, 55, 0.3)',
-          color: '#f5f5f7',
-          fontSize: '0.8rem',
-          cursor: 'pointer',
-          transition: 'all 0.3s ease',
-        }}
       >
         {isMuted ? (
           <>
@@ -222,7 +134,7 @@ export default function Hero({ dict, locale = 'es' }: HeroProps) {
               <line x1="23" y1="9" x2="17" y2="15"></line>
               <line x1="17" y1="9" x2="23" y2="15"></line>
             </svg>
-            <span style={{ opacity: 0.85, fontWeight: 500 }}>{audioText.enable}</span>
+            <span className="hero-audio-label-enable">{audioText.enable}</span>
           </>
         ) : (
           <>
@@ -230,7 +142,7 @@ export default function Hero({ dict, locale = 'es' }: HeroProps) {
               <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
               <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             </svg>
-            <span style={{ color: '#d4af37', fontWeight: 600 }}>{audioText.active}</span>
+            <span className="hero-audio-label-active">{audioText.active}</span>
           </>
         )}
       </button>
