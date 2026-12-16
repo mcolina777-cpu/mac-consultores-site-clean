@@ -3872,10 +3872,6 @@ body.nav-open {
 }
 
 @media (max-width: 768px) {
-  .institutional-closing-card--legal {
-    padding: 2rem 1.25rem !important;
-  }
-
   .institutional-closing-card--legal .closing-card-actions {
     flex-direction: column;
     width: 100%;

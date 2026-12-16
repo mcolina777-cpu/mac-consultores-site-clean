@@ -35,11 +35,7 @@ export default function InstitutionalClosingCard({
     >
       <div className="container" style={{ maxWidth: "840px", margin: "0 auto" }}>
         <div
-          className={`card bg-soft p-3rem text-center institutional-closing-card--${variant}`}
-          style={{
-            border: "1px solid var(--border-color, #e5e7eb)",
-            borderRadius: "8px",
-          }}
+          className={`card card-closing institutional-closing-card--${variant}`}
         >
           <span className="section-tag">{tag}</span>
 
