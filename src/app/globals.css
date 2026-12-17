@@ -482,7 +482,7 @@ nav .nav-links a {
 }
 
 .hero-audio-label-active {
-  color: #d4af37;
+  color: var(--accent);
   font-weight: 600;
 }
 
