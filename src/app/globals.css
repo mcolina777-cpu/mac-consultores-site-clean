@@ -421,9 +421,9 @@ nav .nav-links a {
 }
 
 .hero-content p.hero-subtitle {
-  max-width: 750px;
+  max-width: 620px;
   opacity: 0.95;
-  line-height: 1.7;
+  line-height: 1.55;
   margin-bottom: 2rem;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
 }
@@ -532,7 +532,7 @@ nav .nav-links a {
   }
 
   .hero-content p.hero-subtitle {
-    line-height: 1.7;
+    line-height: 1.5;
   }
 
   .hero-content p.hero-btn-hint {
@@ -542,6 +542,13 @@ nav .nav-links a {
 
   .hero .btn-primary {
     margin-top: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content p.hero-subtitle {
+    font-size: 0.95rem;
+    line-height: 1.5;
   }
 }
 
