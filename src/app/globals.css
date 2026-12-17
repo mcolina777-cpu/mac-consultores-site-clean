@@ -458,8 +458,8 @@ nav .nav-links a {
 
 .hero-audio-btn {
   position: absolute;
-  bottom: 24px;
-  right: 24px;
+  bottom: 20px;
+  right: 88px;
   z-index: 10;
   display: flex;
   align-items: center;
