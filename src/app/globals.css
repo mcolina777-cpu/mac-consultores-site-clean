@@ -443,19 +443,22 @@ nav .nav-links a {
 
 .hero-btns {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
+  justify-content: flex-start;
   flex-wrap: wrap;
   gap: 1rem;
 }
 
 .hero-btns .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-size: 0.9rem;
 }
 
 .hero .btn-primary {
   margin-top: 0;
-  font-size: 1rem;
 }
 
 .hero .btn-outline,
@@ -915,13 +918,26 @@ button,
   }
 
   .btn-group .btn,
-  .hero-btns .btn,
   .card.bg-soft.text-center .btn,
   .card.card-closing .btn {
     width: 100%;
     max-width: 320px;
     margin-left: auto;
     margin-right: auto;
+  }
+
+  .hero-btns {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .hero-btns .btn {
+    width: 100%;
+    max-width: 320px;
+    font-size: 0.84rem;
+    margin-left: 0;
+    margin-right: 0;
   }
 
   /* Unificación de botones secundarios en móvil para evitar asimetrías de escala */
