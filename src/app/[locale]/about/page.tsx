@@ -85,15 +85,11 @@ export default async function QuienesSomos({ params }: { params: Promise<{ local
             
             <div className="img-reveal firm-institutional-image">
               <picture>
-                <source
-                  srcSet="/assets/img-webp/firma-actual-opt.webp"
-                  type="image/webp"
-                />
                 <img
                   src="/assets/img/FIRMA.jpeg"
                   alt={d.history?.alt_firm || "Despacho principal y biblioteca jurídica de Mac Consultores Jurídicos & Asociados."}
-                  width={1200}
-                  height={1607}
+                  width={1760}
+                  height={2357}
                   fetchPriority="high"
                 />
               </picture>
