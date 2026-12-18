@@ -4659,3 +4659,174 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     margin-bottom: 1.4rem;
   }
 }
+
+/* =========================================================================
+   RESPUESTA TÁCTIL UNIFICADA EN MÓVIL Y TABLET (≤1024px)
+   Aislado por debajo de 1025px: escritorio (>1024px) permanece intacto.
+   Sin alteraciones de tamaño, espaciado ni uso de !important.
+   ========================================================================= */
+
+/* 1. Neutralización de :hover pegados en pantallas táctiles */
+@media (max-width: 1024px) and (hover: none) {
+  .btn-primary:hover,
+  .page-servicios .bg-soft .btn-primary:hover,
+  .form-card .btn:hover {
+    background-color: var(--primary);
+    border-color: var(--accent);
+    color: var(--text-white);
+    box-shadow: 0 6px 18px rgba(0, 31, 56, 0.35);
+    transform: none;
+    filter: none;
+  }
+
+  .btn-outline:hover,
+  .page-servicios .bg-soft .btn-outline:hover {
+    background-color: transparent;
+    border-color: var(--primary);
+    color: var(--primary);
+    box-shadow: none;
+    transform: none;
+  }
+
+  .hero .btn-outline:hover {
+    color: var(--text-white);
+    background-color: rgba(0, 20, 36, 0.45);
+    border-color: rgba(255, 255, 255, 0.72);
+    box-shadow: none;
+    transform: none;
+  }
+
+  .page-quienes-somos .btn-secondary:hover,
+  .card.bg-soft.text-center .btn-secondary:hover,
+  .card.card-closing .btn-secondary:hover {
+    background-color: transparent;
+    color: var(--primary);
+    border-color: var(--primary);
+    transform: none;
+  }
+
+  .card-link:hover,
+  .news-link:hover {
+    color: var(--primary);
+    text-decoration: none;
+  }
+
+  a.card:hover,
+  .card.hover-lift:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .channel-card:hover {
+    transform: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+    border-color: rgba(0, 56, 101, 0.08);
+  }
+
+  .social-brand-card:hover {
+    background: var(--bg-soft);
+    box-shadow: none;
+    border-color: rgba(0, 56, 101, 0.05);
+  }
+}
+
+/* 2. Resaltado táctil transparente, transiciones, neutralización de :focus tras tap y respuesta :active */
+@media (max-width: 1024px) {
+  .btn-primary:focus:not(:focus-visible):not(:active),
+  .page-servicios .bg-soft .btn-primary:focus:not(:focus-visible):not(:active),
+  .form-card .btn:focus:not(:focus-visible):not(:active) {
+    background-color: var(--primary);
+    border-color: var(--accent);
+    color: var(--text-white);
+    box-shadow: 0 6px 18px rgba(0, 31, 56, 0.35);
+    transform: none;
+    filter: none;
+  }
+
+  .page-servicios .bg-soft .btn-outline:focus:not(:focus-visible):not(:active) {
+    background-color: transparent;
+    border-color: var(--primary);
+    color: var(--primary);
+    box-shadow: none;
+    transform: none;
+  }
+  a.card,
+  .card-link,
+  .news-link,
+  .channel-card,
+  .social-brand-card {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .card-link,
+  .news-link {
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+  }
+
+  .form-card .btn {
+    transition:
+      background-color 0.25s ease,
+      border-color 0.25s ease,
+      box-shadow 0.25s ease,
+      transform 0.25s ease;
+  }
+
+  .btn-primary:active,
+  .page-servicios .bg-soft .btn-primary:active,
+  .form-card .btn:active {
+    background-color: var(--primary-dark);
+    border-color: var(--accent-light);
+    color: var(--text-white);
+    box-shadow: 0 10px 26px rgba(0, 31, 56, 0.50);
+    transform: translateY(0);
+    filter: brightness(1.05);
+  }
+
+  .btn-outline:active,
+  .hero .btn-outline:active,
+  .page-servicios .bg-soft .btn-outline:active {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: var(--text-white);
+    box-shadow: 0 2px 6px rgba(0, 31, 56, 0.20);
+    transform: translateY(0);
+  }
+
+  .page-quienes-somos .btn-secondary:active,
+  .card.bg-soft.text-center .btn-secondary:active,
+  .card.card-closing .btn-secondary:active {
+    background-color: rgba(0, 38, 68, 0.06);
+    color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    transform: translateY(0);
+  }
+
+  a.card:active,
+  .card.hover-lift:active {
+    transform: translateY(-3px) scale(0.985);
+    box-shadow: 0 12px 28px rgba(0, 38, 68, 0.1);
+  }
+
+  a.card:active .card-link,
+  .card.hover-lift:active .card-link,
+  .card-link:active,
+  a.card:active .news-link,
+  .news-link:active {
+    color: var(--primary-dark);
+    text-decoration: underline;
+    text-underline-offset: 0.22em;
+    text-decoration-thickness: 1px;
+  }
+
+  .channel-card:active {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 56, 101, 0.06);
+    border-color: var(--accent);
+  }
+
+  .social-brand-card:active {
+    background: var(--bg-white);
+    box-shadow: 0 6px 15px rgba(0, 56, 101, 0.08);
+    border-color: var(--accent);
+  }
+}
