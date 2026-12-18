@@ -4973,3 +4973,23 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     transition-duration: 0s;
   }
 }
+
+/* Alineación en una sola línea para enlaces inferiores de Capacidades Institucionales (Firma) */
+.page-quienes-somos .firm-dispatch-grid .card-link {
+  white-space: nowrap;
+  letter-spacing: 0.4px;
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .page-quienes-somos .firm-dispatch-grid .card-link {
+    font-size: 0.72rem;
+    letter-spacing: 0.3px;
+  }
+}
+
+@media (max-width: 390px) {
+  .page-quienes-somos .firm-dispatch-grid .card-link {
+    font-size: 0.74rem;
+    letter-spacing: 0.3px;
+  }
+}

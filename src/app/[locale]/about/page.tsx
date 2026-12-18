@@ -316,7 +316,7 @@ export default async function QuienesSomos({ params }: { params: Promise<{ local
             <h2 className="serif section-title mt-1rem">{d.dispatch.title}</h2>
           </div>
 
-          <div className="grid-3 mb-1rem">
+          <div className="grid-3 mb-1rem firm-dispatch-grid">
             <Link
               href={getRoute(locale, "services")}
               className="card hover-lift"
