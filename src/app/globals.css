@@ -4861,27 +4861,30 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   .card.bg-soft.text-center .btn-secondary.is-touch-active,
   .card.card-closing .btn-secondary:active,
   .card.card-closing .btn-secondary.is-touch-active {
-    background-color: rgba(0, 56, 101, 0.28);
-    color: var(--primary-dark);
+    background-color: var(--primary-dark);
     border-color: var(--primary-dark);
+    color: var(--text-white);
+    box-shadow: 0 2px 6px rgba(0, 31, 56, 0.20);
     transform: scale(0.98);
     transition-duration: 0s;
   }
 
   .footer-cta-btn:active,
   .footer-cta-btn.is-touch-active {
-    background: rgba(255, 255, 255, 0.22);
-    border-color: var(--accent-light);
-    color: #ffffff;
+    background: #001224;
+    border-color: #F5D76E;
+    color: var(--text-white);
+    box-shadow: 0 10px 26px rgba(0, 31, 56, 0.50);
     transform: scale(0.98);
     transition-duration: 0s;
   }
 
   .hero-audio-btn:active,
   .hero-audio-btn.is-touch-active {
-    background-color: rgba(0, 20, 36, 0.88);
+    background-color: #001224;
     border-color: #F5D76E;
-    color: #ffffff;
+    color: var(--text-white);
+    box-shadow: 0 10px 26px rgba(0, 31, 56, 0.50);
     transform: scale(0.98);
     transition-duration: 0s;
   }
@@ -4891,6 +4894,7 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     background-color: var(--primary-dark);
     color: var(--text-white);
     border-color: var(--primary-dark);
+    box-shadow: 0 2px 6px rgba(0, 31, 56, 0.20);
     transform: scale(0.98);
     transition-duration: 0s;
   }
