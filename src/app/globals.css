@@ -4709,6 +4709,7 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   .news-link:hover {
     color: var(--primary);
     text-decoration: none;
+    opacity: 1;
   }
 
   a.card:hover,
@@ -4719,11 +4720,13 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
 
   .channel-card:hover {
     transform: none;
+    background-color: var(--bg-white);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
     border-color: rgba(0, 56, 101, 0.08);
   }
 
   .social-brand-card:hover {
+    transform: none;
     background: var(--bg-soft);
     box-shadow: none;
     border-color: rgba(0, 56, 101, 0.05);
@@ -4750,6 +4753,7 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     box-shadow: none;
     transform: none;
   }
+
   a.card,
   .card-link,
   .news-link,
@@ -4760,7 +4764,7 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
 
   .card-link,
   .news-link {
-    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+    transition: color 0.2s ease, text-decoration-color 0.2s ease, opacity 0.2s ease;
   }
 
   .form-card .btn {
@@ -4774,12 +4778,13 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   .btn-primary:active,
   .page-servicios .bg-soft .btn-primary:active,
   .form-card .btn:active {
-    background-color: var(--primary-dark);
-    border-color: var(--accent-light);
+    background-color: #001224;
+    border-color: #F5D76E;
     color: var(--text-white);
     box-shadow: 0 10px 26px rgba(0, 31, 56, 0.50);
-    transform: translateY(0);
-    filter: brightness(1.05);
+    transform: scale(0.98);
+    filter: none;
+    transition-duration: 0s;
   }
 
   .btn-outline:active,
@@ -4789,22 +4794,25 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     border-color: var(--primary-dark);
     color: var(--text-white);
     box-shadow: 0 2px 6px rgba(0, 31, 56, 0.20);
-    transform: translateY(0);
+    transform: scale(0.98);
+    transition-duration: 0s;
   }
 
   .page-quienes-somos .btn-secondary:active,
   .card.bg-soft.text-center .btn-secondary:active,
   .card.card-closing .btn-secondary:active {
-    background-color: rgba(0, 38, 68, 0.06);
+    background-color: rgba(0, 56, 101, 0.14);
     color: var(--primary-dark);
     border-color: var(--primary-dark);
-    transform: translateY(0);
+    transform: scale(0.98);
+    transition-duration: 0s;
   }
 
   a.card:active,
   .card.hover-lift:active {
     transform: translateY(-3px) scale(0.985);
     box-shadow: 0 12px 28px rgba(0, 38, 68, 0.1);
+    transition-duration: 0s;
   }
 
   a.card:active .card-link,
@@ -4816,17 +4824,23 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     text-decoration: underline;
     text-underline-offset: 0.22em;
     text-decoration-thickness: 1px;
+    opacity: 0.75;
+    transition-duration: 0s;
   }
 
   .channel-card:active {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 16px rgba(0, 56, 101, 0.06);
+    background-color: rgba(0, 56, 101, 0.06);
     border-color: var(--accent);
+    box-shadow: 0 8px 16px rgba(0, 56, 101, 0.06);
+    transform: scale(0.99);
+    transition-duration: 0s;
   }
 
   .social-brand-card:active {
-    background: var(--bg-white);
-    box-shadow: 0 6px 15px rgba(0, 56, 101, 0.08);
+    background: rgba(0, 56, 101, 0.06);
     border-color: var(--accent);
+    box-shadow: 0 6px 15px rgba(0, 56, 101, 0.08);
+    transform: scale(0.99);
+    transition-duration: 0s;
   }
 }

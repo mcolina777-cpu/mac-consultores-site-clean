@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { getDictionary } from "@/i18n/getDictionary";
 import WhatsAppFloatButton from "@/components/WhatsAppFloatButton";
+import TouchActiveEnabler from "@/components/TouchActiveEnabler";
 import { BASE_URL } from "@/lib/site";
 import { CONTACT_EMAIL } from "@/lib/constants";
 
@@ -81,6 +82,7 @@ export default async function RootLayout({
         {children}
         <Footer dict={dict} locale={locale} />
         <WhatsAppFloatButton />
+        <TouchActiveEnabler />
       </body>
     </html>
   );
