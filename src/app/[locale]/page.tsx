@@ -76,7 +76,7 @@ export default async function Home({ params }: Props) {
   const blogRoute = getRoute(locale, 'blog');
 
   return (
-    <main id="contenido-principal">
+    <main id="contenido-principal" className="page-home">
       <Hero dict={dict.hero} locale={locale} />
 
       {/* SECCIÓN FIRMA (PRESENTACIÓN EJECUTIVA) */}
@@ -152,11 +152,11 @@ export default async function Home({ params }: Props) {
       {/* CUATRO PILARES EDITORIALES (DISTRIBUIDOR CENTRAL) */}
       <section className="section-padding-asym">
         <div className="container">
-          <div className="axial-header axial-centered text-center mb-3-5rem">
+          <div className="axial-header axial-centered text-center">
             <span className="section-tag">{dict.home.pillars.tag}</span>
             <h2 className="serif section-title mt-1rem">{dict.home.pillars.title}</h2>
           </div>
-          <div className="grid-2 mb-3rem">
+          <div className="grid-2">
             {/* PILAR 01: SERVICIOS */}
             <Link 
               href={getRoute(locale, "services")}
