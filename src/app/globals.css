@@ -4590,6 +4590,11 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     gap: 1.5rem;
   }
 
+  .page-home .grid-3 {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
   .page-home .grid-3.mb-3rem {
     margin-bottom: 24px;
   }
