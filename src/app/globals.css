@@ -4696,12 +4696,55 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     transform: none;
   }
 
+  .btn-secondary:hover,
   .page-quienes-somos .btn-secondary:hover,
   .card.bg-soft.text-center .btn-secondary:hover,
   .card.card-closing .btn-secondary:hover {
     background-color: transparent;
     color: var(--primary);
     border-color: var(--primary);
+    transform: none;
+  }
+
+  .footer-cta-btn:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(212, 175, 55, 0.40);
+    color: #ffffff;
+    transform: none;
+  }
+
+  .hero-audio-btn:hover {
+    background-color: rgba(0, 20, 36, 0.65);
+    border-color: rgba(212, 175, 55, 0.45);
+    color: #f5f5f7;
+    transform: none;
+  }
+
+  .mobile-menu-text-btn:hover {
+    background-color: transparent;
+    color: var(--primary);
+    border-color: var(--primary);
+    transform: none;
+  }
+
+  nav .nav-links a.lang-btn:hover,
+  .lang-btn:hover {
+    background: none;
+    color: var(--primary);
+    text-decoration: none;
+    transform: none;
+  }
+
+  .mli-modal-close-btn:hover {
+    color: var(--text-muted, #4b5563);
+    background-color: transparent;
+    transform: none;
+  }
+
+  .mli-review-edit-btn:hover {
+    color: var(--primary, #003865);
+    text-decoration-color: currentColor;
+    background-color: transparent;
     transform: none;
   }
 
@@ -4735,9 +4778,9 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
 
 /* 2. Resaltado táctil transparente, transiciones, neutralización de :focus tras tap y respuesta :active */
 @media (max-width: 1024px) {
-  .btn-primary:focus:not(:focus-visible):not(:active),
-  .page-servicios .bg-soft .btn-primary:focus:not(:focus-visible):not(:active),
-  .form-card .btn:focus:not(:focus-visible):not(:active) {
+  .btn-primary:focus:not(:focus-visible):not(:active):not(.is-touch-active),
+  .page-servicios .bg-soft .btn-primary:focus:not(:focus-visible):not(:active):not(.is-touch-active),
+  .form-card .btn:focus:not(:focus-visible):not(:active):not(.is-touch-active) {
     background-color: var(--primary);
     border-color: var(--accent);
     color: var(--text-white);
@@ -4746,7 +4789,7 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     filter: none;
   }
 
-  .page-servicios .bg-soft .btn-outline:focus:not(:focus-visible):not(:active) {
+  .page-servicios .bg-soft .btn-outline:focus:not(:focus-visible):not(:active):not(.is-touch-active) {
     background-color: transparent;
     border-color: var(--primary);
     color: var(--primary);
@@ -4758,7 +4801,13 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   .card-link,
   .news-link,
   .channel-card,
-  .social-brand-card {
+  .social-brand-card,
+  .footer-cta-btn,
+  .hero-audio-btn,
+  .mobile-menu-text-btn,
+  .lang-btn,
+  .mli-modal-close-btn,
+  .mli-review-edit-btn {
     -webkit-tap-highlight-color: transparent;
   }
 
@@ -4776,8 +4825,11 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   }
 
   .btn-primary:active,
+  .btn-primary.is-touch-active,
   .page-servicios .bg-soft .btn-primary:active,
-  .form-card .btn:active {
+  .page-servicios .bg-soft .btn-primary.is-touch-active,
+  .form-card .btn:active,
+  .form-card .btn.is-touch-active {
     background-color: #001224;
     border-color: #F5D76E;
     color: var(--text-white);
@@ -4788,8 +4840,11 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   }
 
   .btn-outline:active,
+  .btn-outline.is-touch-active,
   .hero .btn-outline:active,
-  .page-servicios .bg-soft .btn-outline:active {
+  .hero .btn-outline.is-touch-active,
+  .page-servicios .bg-soft .btn-outline:active,
+  .page-servicios .bg-soft .btn-outline.is-touch-active {
     background-color: var(--primary-dark);
     border-color: var(--primary-dark);
     color: var(--text-white);
@@ -4798,28 +4853,96 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     transition-duration: 0s;
   }
 
+  .btn-secondary:active,
+  .btn-secondary.is-touch-active,
   .page-quienes-somos .btn-secondary:active,
+  .page-quienes-somos .btn-secondary.is-touch-active,
   .card.bg-soft.text-center .btn-secondary:active,
-  .card.card-closing .btn-secondary:active {
-    background-color: rgba(0, 56, 101, 0.14);
+  .card.bg-soft.text-center .btn-secondary.is-touch-active,
+  .card.card-closing .btn-secondary:active,
+  .card.card-closing .btn-secondary.is-touch-active {
+    background-color: rgba(0, 56, 101, 0.28);
     color: var(--primary-dark);
     border-color: var(--primary-dark);
     transform: scale(0.98);
     transition-duration: 0s;
   }
 
+  .footer-cta-btn:active,
+  .footer-cta-btn.is-touch-active {
+    background: rgba(255, 255, 255, 0.22);
+    border-color: var(--accent-light);
+    color: #ffffff;
+    transform: scale(0.98);
+    transition-duration: 0s;
+  }
+
+  .hero-audio-btn:active,
+  .hero-audio-btn.is-touch-active {
+    background-color: rgba(0, 20, 36, 0.88);
+    border-color: #F5D76E;
+    color: #ffffff;
+    transform: scale(0.98);
+    transition-duration: 0s;
+  }
+
+  .mobile-menu-text-btn:active,
+  .mobile-menu-text-btn.is-touch-active {
+    background-color: var(--primary-dark);
+    color: var(--text-white);
+    border-color: var(--primary-dark);
+    transform: scale(0.98);
+    transition-duration: 0s;
+  }
+
+  nav .nav-links a.lang-btn:active,
+  nav .nav-links a.lang-btn.is-touch-active,
+  .lang-btn:active,
+  .lang-btn.is-touch-active {
+    background-color: rgba(212, 175, 55, 0.22);
+    color: var(--primary-dark);
+    transform: scale(0.96);
+    transition-duration: 0s;
+  }
+
+  .mli-modal-close-btn:active,
+  .mli-modal-close-btn.is-touch-active {
+    background-color: rgba(0, 56, 101, 0.16);
+    border-color: rgba(0, 56, 101, 0.25);
+    color: var(--primary-dark);
+    transform: scale(0.96);
+    transition-duration: 0s;
+  }
+
+  .mli-review-edit-btn:active,
+  .mli-review-edit-btn.is-touch-active {
+    background-color: rgba(0, 56, 101, 0.12);
+    color: var(--primary-dark, #001f38);
+    text-decoration-color: var(--accent, #D4AF37);
+    border-radius: 4px;
+    transform: scale(0.97);
+    transition-duration: 0s;
+  }
+
   a.card:active,
-  .card.hover-lift:active {
-    transform: translateY(-3px) scale(0.985);
-    box-shadow: 0 12px 28px rgba(0, 38, 68, 0.1);
+  a.card.is-touch-active,
+  .card.hover-lift:active,
+  .card.hover-lift.is-touch-active {
+    transform: scale(0.99);
+    box-shadow: 0 8px 20px rgba(0, 38, 68, 0.08);
     transition-duration: 0s;
   }
 
   a.card:active .card-link,
+  a.card.is-touch-active .card-link,
   .card.hover-lift:active .card-link,
+  .card.hover-lift.is-touch-active .card-link,
   .card-link:active,
+  .card-link.is-touch-active,
   a.card:active .news-link,
-  .news-link:active {
+  a.card.is-touch-active .news-link,
+  .news-link:active,
+  .news-link.is-touch-active {
     color: var(--primary-dark);
     text-decoration: underline;
     text-underline-offset: 0.22em;
@@ -4828,7 +4951,8 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     transition-duration: 0s;
   }
 
-  .channel-card:active {
+  .channel-card:active,
+  .channel-card.is-touch-active {
     background-color: rgba(0, 56, 101, 0.06);
     border-color: var(--accent);
     box-shadow: 0 8px 16px rgba(0, 56, 101, 0.06);
@@ -4836,7 +4960,8 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     transition-duration: 0s;
   }
 
-  .social-brand-card:active {
+  .social-brand-card:active,
+  .social-brand-card.is-touch-active {
     background: rgba(0, 56, 101, 0.06);
     border-color: var(--accent);
     box-shadow: 0 6px 15px rgba(0, 56, 101, 0.08);
