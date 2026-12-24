@@ -1902,8 +1902,7 @@ footer > .container,
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .footer-brand-header,
-  nav .logo {
+  .footer-brand-header {
     transition: none;
   }
 
@@ -1912,9 +1911,7 @@ footer > .container,
   }
 
   .footer-brand-header:active,
-  .footer-brand-header.is-touch-active,
-  nav .logo:active,
-  nav .logo.is-touch-active {
+  .footer-brand-header.is-touch-active {
     transform: none;
   }
 }
@@ -2384,6 +2381,17 @@ footer > .container,
 
     nav .logo:focus:not(:focus-visible) {
         outline: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        nav .logo {
+            transition: none;
+        }
+
+        nav .logo:active,
+        nav .logo.is-touch-active {
+            transform: none;
+        }
     }
 
     nav .logo img {
