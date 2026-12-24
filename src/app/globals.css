@@ -1625,6 +1625,7 @@ footer > .container,
     align-items: center;
     gap: 14px;
     margin-bottom: 0.75rem;
+    -webkit-tap-highlight-color: transparent;
   }
 
   .footer-brand-crest {
