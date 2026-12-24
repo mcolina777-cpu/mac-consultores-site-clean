@@ -1888,9 +1888,26 @@ footer > .container,
   }
 }
 
+@media (min-width: 768px) and (hover: hover) and (pointer: fine) {
+  .footer-brand-header {
+    transform-origin: left center;
+    transition: transform 0.25s ease-out, opacity 0.25s ease-out, color 0.2s ease;
+  }
+
+  .footer-brand-header:hover,
+  .footer-brand-header:active {
+    transform: scale(0.98);
+    opacity: 0.85;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .footer-brand-header {
     transition: none;
+  }
+
+  .footer-brand-header:hover {
+    transform: none;
   }
 
   .footer-brand-header:active,
