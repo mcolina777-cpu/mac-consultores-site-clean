@@ -2368,6 +2368,11 @@ footer > .container,
         margin-bottom: 0;
         position: relative;
         z-index: 3;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    nav .logo:focus:not(:focus-visible) {
+        outline: none;
     }
 
     nav .logo img {
@@ -4945,6 +4950,15 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     border-color: var(--accent);
     transform: scale(0.98);
     transition-duration: 0s;
+  }
+
+  .mobile-menu-text-btn:focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  .mobile-menu-text-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
   }
 
   nav .nav-links a.lang-btn:active,
