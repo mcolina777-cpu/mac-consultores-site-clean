@@ -1868,6 +1868,30 @@ footer > .container,
   }
 }
 
+@media (max-width: 767px) and (hover: none) and (pointer: coarse) {
+  .footer-brand-header {
+    transform-origin: left center;
+    transition: transform 0.18s ease-out, opacity 0.18s ease-out;
+  }
+
+  .footer-brand-header:active,
+  .footer-brand-header.is-touch-active {
+    transform: scale(0.98);
+    opacity: 0.85;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-brand-header {
+    transition: none;
+  }
+
+  .footer-brand-header:active,
+  .footer-brand-header.is-touch-active {
+    transform: none;
+  }
+}
+
 /* Utility Classes */
 .img-reveal {
     border-radius: 8px;
