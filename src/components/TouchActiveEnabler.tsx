@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 const INTERACTIVE_SELECTOR =
-  ".btn, .btn-primary, .btn-outline, .btn-secondary, a.card, .card.hover-lift, .card-link, .news-link, .channel-card, .social-brand-card, .footer-brand-header, .footer-cta-btn, .mac-whatsapp-float, .hero-audio-btn, .mobile-menu-text-btn, .lang-btn, .mli-modal-close-btn, .mli-review-edit-btn";
+  ".btn, .btn-primary, .btn-outline, .btn-secondary, a.card, .card.hover-lift, .card-link, .news-link, .channel-card, .social-brand-card, .footer-brand-header, .footer-cta-btn, .mac-whatsapp-float, .hero-audio-btn, .mobile-menu-text-btn, .lang-btn, .mli-modal-close-btn, .mli-review-edit-btn, nav .logo";
 
 const TOUCH_ACTIVE_CLASS = "is-touch-active";
 const RELEASE_DELAY_MS = 150;

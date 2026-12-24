@@ -1902,7 +1902,8 @@ footer > .container,
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .footer-brand-header {
+  .footer-brand-header,
+  nav .logo {
     transition: none;
   }
 
@@ -1911,7 +1912,9 @@ footer > .container,
   }
 
   .footer-brand-header:active,
-  .footer-brand-header.is-touch-active {
+  .footer-brand-header.is-touch-active,
+  nav .logo:active,
+  nav .logo.is-touch-active {
     transform: none;
   }
 }
@@ -2369,6 +2372,14 @@ footer > .container,
         position: relative;
         z-index: 3;
         -webkit-tap-highlight-color: transparent;
+        transform-origin: center center;
+        transition: transform 0.18s ease-out, opacity 0.18s ease-out;
+    }
+
+    nav .logo:active,
+    nav .logo.is-touch-active {
+        transform: scale(0.98);
+        opacity: 0.85;
     }
 
     nav .logo:focus:not(:focus-visible) {
