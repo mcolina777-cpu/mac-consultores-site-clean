@@ -1628,6 +1628,13 @@ footer > .container,
     -webkit-tap-highlight-color: transparent;
   }
 
+  .footer-links a,
+  .footer-services-grid a,
+  .footer-contact-link,
+  .footer-legal-links a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
   .footer-brand-crest {
     width: 42px;
     height: auto;
