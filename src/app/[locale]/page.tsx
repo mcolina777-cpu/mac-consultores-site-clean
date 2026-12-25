@@ -1,5 +1,6 @@
 import React from 'react';
 export const revalidate = 3600;
+import { preload } from 'react-dom';
 import Image from 'next/image';
 import Hero from '@/components/Hero';
 import Link from 'next/link';
@@ -71,6 +72,7 @@ type Props = {
 };
 
 export default async function Home({ params }: Props) {
+  preload('/assets/img/hero-poster.webp', { as: 'image', fetchPriority: 'high' });
   const { locale } = await params;
   const dict = await getDictionary(locale);
   const blogRoute = getRoute(locale, 'blog');

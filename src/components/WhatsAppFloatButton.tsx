@@ -1,7 +1,4 @@
-"use client";
-
 import React from "react";
-import { useParams, usePathname } from "next/navigation";
 
 // CORRECCIÓN BILINGÜE:
 // El mensaje y el aria-label de WhatsApp se adaptan al locale actual.
@@ -28,20 +25,8 @@ interface WhatsAppFloatButtonProps {
   locale?: string;
 }
 
-export default function WhatsAppFloatButton({ locale: propLocale }: WhatsAppFloatButtonProps = {}) {
-  const params = useParams();
-  const pathname = usePathname();
-
-  const activeLocale =
-    propLocale ||
-    (typeof params?.locale === "string"
-      ? params.locale
-      : Array.isArray(params?.locale)
-      ? params.locale[0]
-      : "") ||
-    (pathname?.startsWith("/en") ? "en" : "es");
-
-  const isEnglish = activeLocale.toLowerCase().startsWith("en");
+export default function WhatsAppFloatButton({ locale = "es" }: WhatsAppFloatButtonProps) {
+  const isEnglish = locale.toLowerCase().startsWith("en");
 
   const message = isEnglish ? WHATSAPP_MESSAGES.en : WHATSAPP_MESSAGES.es;
   const ariaLabel = isEnglish ? ARIA_LABELS.en : ARIA_LABELS.es;

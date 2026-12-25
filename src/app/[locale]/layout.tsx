@@ -17,7 +17,7 @@ const cormorantGaramond = Cormorant_Garamond({
 
 const inter = Inter({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+  weight: ["400", "500", "600"],
   variable: "--font-inter",
 });
 
@@ -81,7 +81,7 @@ export default async function RootLayout({
         <Navbar dict={dict.nav} locale={locale} />
         {children}
         <Footer dict={dict} locale={locale} />
-        <WhatsAppFloatButton />
+        <WhatsAppFloatButton locale={locale} />
         <TouchActiveEnabler />
       </body>
     </html>
