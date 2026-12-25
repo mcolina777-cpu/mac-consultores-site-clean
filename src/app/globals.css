@@ -5074,3 +5074,23 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     letter-spacing: 0.3px;
   }
 }
+
+/* Reducción de efectos de GPU en móvil (≤768px) sin alterar escritorio */
+@media (max-width: 768px) {
+  nav {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: rgba(255, 255, 255, 0.98);
+  }
+
+  .mac-whatsapp-float {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: rgba(20, 20, 22, 0.92);
+  }
+
+  .img-reveal {
+    transform: none;
+    -webkit-mask-image: none;
+  }
+}

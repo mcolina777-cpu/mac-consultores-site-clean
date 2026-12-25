@@ -91,10 +91,10 @@ export default async function Home({ params }: Props) {
                 style={{ aspectRatio: "9/16", width: "100%", overflow: "hidden", position: "relative" }}
               >
                 <Image 
-                  src="/assets/img/INICIO.png"
+                  src="/assets/img-webp/inicio-actual-opt.webp"
                   alt={dict?.home?.alt_lobby || "Lobby principal de Mac Consultores Jurídicos & Asociados"}
-                  width={941} 
-                  height={1672} 
+                  width={1200} 
+                  height={1607} 
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="our-firm-img-vertical"
                   style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "left center", display: "block" }}

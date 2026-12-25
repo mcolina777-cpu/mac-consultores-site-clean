@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
 
@@ -109,16 +110,14 @@ export default async function InternacionalPage({ params }: { params: Promise<{ 
             </div>
 
             <div className="img-reveal">
-              <picture>
-                <source srcSet="/assets/img-webp/internacional-actual-opt.webp" type="image/webp" />
-                <img
-                  src="/assets/img/INTERNACIONAL.jpeg"
-                  alt={isEs ? "Sala de Reuniones Internacionales en Mac Consultores" : "International Meeting Room at Mac Consultores"}
-                  width={1200}
-                  height={1607}
-                  style={{ maxHeight: 'none' }}
-                />
-              </picture>
+              <Image
+                src="/assets/img-webp/internacional-actual-opt.webp"
+                alt={isEs ? "Sala de Reuniones Internacionales en Mac Consultores" : "International Meeting Room at Mac Consultores"}
+                width={1200}
+                height={1607}
+                sizes="(max-width: 768px) 92vw, 50vw"
+                style={{ maxHeight: 'none' }}
+              />
             </div>
           </div>
 

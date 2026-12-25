@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
 
@@ -82,16 +83,14 @@ export default async function ColaboracionInternacional({ params }: { params: Pr
               <p className="text-left max-w-100 mb-0">{data?.intro?.p2}</p>
             </div>
             <div className="img-reveal">
-              <picture>
-                <source srcSet="/assets/img-webp/ALIANZAS.webp" type="image/webp" />
-                <img
-                  src="/assets/img/ALIANZAS.png"
-                  alt="Colaboración Internacional"
-                  width="1082"
-                  height="1453"
-                  style={{ maxHeight: 'none', height: 'auto' }}
-                />
-              </picture>
+              <Image
+                src="/assets/img-webp/ALIANZAS.webp"
+                alt="Colaboración Internacional"
+                width={1082}
+                height={1453}
+                sizes="(max-width: 768px) 92vw, 50vw"
+                style={{ maxHeight: 'none', height: 'auto' }}
+              />
             </div>
           </div>
 

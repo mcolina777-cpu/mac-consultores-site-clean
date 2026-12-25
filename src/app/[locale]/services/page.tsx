@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
 
@@ -118,17 +119,15 @@ export default async function Servicios({ params }: { params: Promise<{ locale: 
             </div>
 
             <div className="img-reveal">
-              <picture>
-                <source srcSet="/assets/img-webp/servicios-actual-opt.webp" type="image/webp" />
-                <img
-                  src="/assets/img/SERVICIOS.jpeg"
-                  alt="Sala de Reuniones y Despacho en Mac Consultores"
-                  width={1200}
-                  height={1606}
-                  fetchPriority="high"
-                  style={{ maxHeight: 'none' }}
-                />
-              </picture>
+              <Image
+                src="/assets/img-webp/servicios-actual-opt.webp"
+                alt="Sala de Reuniones y Despacho en Mac Consultores"
+                width={1200}
+                height={1606}
+                sizes="(max-width: 768px) 92vw, 50vw"
+                priority
+                style={{ maxHeight: 'none' }}
+              />
             </div>
           </div>
 

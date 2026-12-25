@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
 
@@ -85,16 +86,14 @@ export default async function OurCeo({ params }: { params: Promise<{ locale: str
               </p>
             </div>
             <div className="img-reveal img-vertical">
-              <picture>
-                <source srcSet="/assets/img-webp/OFICINA_2_1.webp" type="image/webp" />
-                <img
-                  src="/assets/img/OFICINA_2_1.jpeg"
-                  alt="Dr. Marco A. Colina G. - Director General de Mac Consultores"
-                  width={1003}
-                  height={1568}
-                  fetchPriority="high"
-                />
-              </picture>
+              <Image
+                src="/assets/img-webp/OFICINA_2_1.webp"
+                alt="Dr. Marco A. Colina G. - Director General de Mac Consultores"
+                width={1003}
+                height={1568}
+                sizes="(max-width: 768px) 280px, 50vw"
+                priority
+              />
             </div>
           </div>
         </div>
