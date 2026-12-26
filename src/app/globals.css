@@ -3230,7 +3230,7 @@ section.section-padding-asym,
 .form-label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
 .form-input { width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 4px; }
 .form-textarea { width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; resize: vertical; }
-.form-hint-text { display: block; margin-top: 0.5rem; color: #777; font-size: 0.85rem; }
+.form-hint-text { display: block; margin-top: 0.5rem; color: var(--text-muted); font-size: 0.875rem; }
 .font-inherit { font-family: inherit; }
 
 /* Selectores desplegables exclusivos de Contacto (Normalización uniforme para Chrome, Comet y Safari) */
@@ -4303,6 +4303,10 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
 
 .scope-disclaimer-box {
   padding: 1.25rem 1.5rem;
+}
+
+.page-contacto .scope-disclaimer-box p {
+  font-size: 0.95rem;
 }
 
 .form-policy-note {
