@@ -26,6 +26,7 @@ type FooterDict = {
     timezoneCity?: string;
     cta?: string;
     deontological_notice?: string;
+    messaging_policy?: string;
     copyright?: string;
     local_time?: string;
     legal_notice?: string;
@@ -101,6 +102,7 @@ export default function Footer({
     (locale === "en"
       ? "The legal information provided on this website is institutional in nature and does not constitute binding legal advice or create an attorney-client relationship."
       : "La información jurídica contenida en este portal es de carácter institucional y no constituye asesoría vinculante ni configura una relación abogado-cliente.");
+  const messagingPolicy = f.messaging_policy || "";
   const legalNoticeLabel = f.legal_notice || (locale === "en" ? "Legal Notice" : "Aviso Legal");
   const privacyLabel = f.privacy || (locale === "en" ? "Privacy Policy" : "Política de Privacidad");
   const localTimeLabel = f.local_time || (locale === "en" ? "Local time" : "Hora local");
@@ -303,6 +305,7 @@ export default function Footer({
         {/* Capa 4: Aviso Deontológico Institucional */}
         <div className="footer-deontological">
           <p>{deontologicalNotice}</p>
+          {messagingPolicy && <p>{messagingPolicy}</p>}
         </div>
       </div>
     </footer>

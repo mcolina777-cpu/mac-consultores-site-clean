@@ -1443,6 +1443,10 @@ footer > .container,
   max-width: 860px;
 }
 
+.footer-deontological p + p {
+  margin-top: 8px;
+}
+
 .footer-legal-links {
   display: flex;
   align-items: center;

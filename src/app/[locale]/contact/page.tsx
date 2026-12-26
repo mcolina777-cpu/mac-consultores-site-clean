@@ -479,6 +479,12 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                     </label>
                   </div>
 
+                  {dict?.contacto?.form?.messaging_policy && (
+                    <p className="form-hint form-hint-text mb-1rem">
+                      {dict.contacto.form.messaging_policy}
+                    </p>
+                  )}
+
                   <button
                     type="submit"
                     className="btn btn-primary w-100"
