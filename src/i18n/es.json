@@ -173,10 +173,10 @@
     },
     "history": {
       "tag": "NUESTRA TRAYECTORIA",
-      "title": "Génesis y vocación institucional",
-      "p1": "MAC Consultores Jurídicos & Asociados fue fundada en Caracas en 2015 por el Dr. Marco A. Colina G. Desde sus inicios, la firma se concentró en la defensa penal, la tutela constitucional y la atención de controversias jurídicas complejas en Venezuela.",
-      "p2": "Con el tiempo, la práctica se ha desarrollado alrededor de asuntos que requieren análisis cuidadoso, preparación rigurosa y actuación directa ante las autoridades competentes. La firma asesora y representa a empresas, directivos y personas cuyos intereses jurídicos, patrimoniales o institucionales están vinculados con Venezuela.",
-      "p3": "Su trabajo combina el estudio del Derecho con la experiencia en litigio. Cada asunto se analiza de acuerdo con sus hechos, sus riesgos y las vías jurídicas disponibles, sin aplicar soluciones estandarizadas a problemas que exigen una estrategia específica.",
+      "title": "Origen y vocación institucional",
+      "p1": "MAC Consultores Jurídicos & Asociados fue fundada en Caracas en 2015 por el Dr. Marco A. Colina G. Desde sus inicios, la firma concentró su ejercicio en la defensa penal, la tutela constitucional y la conducción de controversias jurídicas de especial complejidad en Venezuela.",
+      "p2": "Con el tiempo, su práctica se ha consolidado en asuntos que exigen análisis técnico, preparación rigurosa y actuación directa ante los órganos jurisdiccionales y las autoridades competentes. La firma asesora y representa a empresas, directivos y personas cuyos intereses jurídicos, patrimoniales o institucionales están vinculados con Venezuela.",
+      "p3": "Su trabajo une el rigor del estudio del derecho con la experiencia del litigio. Cada asunto se examina conforme a sus hechos, sus riesgos, sus fundamentos jurídicos y las vías procesales disponibles, para diseñar una estrategia propia y no aplicar fórmulas estandarizadas a problemas que no las admiten.",
       "alt_firm": "Despacho principal y biblioteca jurídica de Mac Consultores Jurídicos & Asociados."
     },
     "boutique": {
@@ -946,8 +946,8 @@
   "about": {
     "tag": "NUESTRA FIRMA",
     "title": "Criterio técnico y solidez institucional para desafíos complejos.",
-    "desc_1": "En Mac Consultores Jurídicos & Asociados concebimos el ejercicio del derecho como una disciplina de alta exigencia técnica. Nuestra práctica se sustenta en la experiencia de nuestro Director General, quien cuenta con más de dos décadas de ejercicio profesional en materia penal y constitucional, y en una visión académica y estratégica orientada a la protección de intereses corporativos, patrimoniales e institucionales en Venezuela.",
-    "desc_2": "Bajo la dirección del Dr. Marco A. Colina G., aplicamos una metodología selectiva y personalizada en cada mandato. Analizamos la viabilidad procesal, anticipamos contingencias y estructuramos soluciones jurídicas con estricto apego a la deontología forense y a la protección de los intereses de nuestros clientes.",
+    "desc_1": "Con sede en la ciudad de Caracas, Venezuela, desde su fundación en 2015, Mac Consultores Jurídicos & Asociados concibe el ejercicio del derecho como una disciplina de alta exigencia técnica. Esa concepción se refleja en la experiencia de su Director General, con más de dos décadas de ejercicio profesional en materia penal y constitucional, así como en un enfoque académico y estratégico dirigido a proteger los intereses corporativos, patrimoniales e institucionales de sus representados en Venezuela.",
+    "desc_2": "Bajo la dirección del Dr. Marco A. Colina G., Mac Consultores es selectiva: asume únicamente los asuntos cuya viabilidad jurídica ofrece perspectivas razonables de éxito. En cada uno aplica una metodología personalizada: analiza el escenario procesal, anticipa contingencias y estructura soluciones jurídicas con estricto apego a la deontología forense, en resguardo de los intereses que se le confían.",
     "btn": "CONOCER LA FIRMA →"
   },
   "specialties": {
@@ -1006,11 +1006,11 @@
       "international": {
         "tag": "03 · ASUNTOS TRANSFRONTERIZOS",
         "title": "Representación Jurídica en Venezuela",
-        "desc": "Representación jurídica para empresas, personas y patrimonios no residentes con asuntos, operaciones o intereses jurídicos en Venezuela.",
+        "desc": "Actuación en nombre de empresas, personas y patrimonios no residentes con asuntos, operaciones o intereses en Venezuela.",
         "link": "Servicios internacionales →"
       },
       "alliances": {
-        "tag": "04 · COOPERACIÓN B2B",
+        "tag": "04 · COOPERACIÓN JURÍDICA",
         "title": "Alianzas y Corresponsalía Jurídica",
         "desc": "Coordinación y soporte jurídico local para firmas extranjeras que requieren actuar en Venezuela sin perder la dirección de la relación con su cliente.",
         "link": "Modelo de corresponsalía →"
@@ -1034,7 +1034,7 @@
     "closing": {
       "tag": "MAC CONSULTORES JURÍDICOS & ASOCIADOS",
       "quote": "“Una firma construida sobre rigor técnico, lealtad profesional y estrategia jurídica para asuntos de alta complejidad.”",
-      "desc": "Conozca nuestro enfoque institucional y someta su asunto a evaluación preliminar bajo estricta confidencialidad.",
+      "desc": "Presente su asunto para una evaluación preliminar. La firma analiza su alcance y viabilidad antes de asumir cualquier representación, bajo estricta confidencialidad.",
       "btn": "SOLICITAR EVALUACIÓN DE ASUNTO"
     },
     "legal_intelligence": {

@@ -173,10 +173,10 @@
     },
     "history": {
       "tag": "OUR BACKGROUND",
-      "title": "Genesis and Institutional Purpose",
-      "p1": "MAC Consultores Jurídicos & Asociados was founded in Caracas in 2015 by Dr. Marco A. Colina G. From its inception, the firm has focused on criminal defense, constitutional protection, and the resolution of complex legal disputes in Venezuela.",
-      "p2": "Over time, the practice has developed around matters that require careful analysis, rigorous preparation, and direct advocacy before competent authorities. The firm advises and represents corporations, executives, and individuals whose legal, commercial, or institutional interests are linked to Venezuela.",
-      "p3": "Its work combines legal study with litigation experience. Each matter is evaluated according to its specific facts, risks, and available legal avenues, avoiding standardized solutions for problems that require a tailored strategy.",
+      "title": "Origin and Institutional Purpose",
+      "p1": "MAC Consultores Jurídicos & Asociados was founded in Caracas in 2015 by Dr. Marco A. Colina G. From its inception, the firm has concentrated its practice on criminal defense, constitutional protection, and the handling of legal disputes of particular complexity in Venezuela.",
+      "p2": "Over time, its practice has consolidated around matters that demand technical analysis, rigorous preparation, and direct advocacy before the courts and competent authorities. The firm advises and represents corporations, executives, and individuals whose legal, asset-related, or institutional interests are linked to Venezuela.",
+      "p3": "Its work joins rigorous legal scholarship with litigation experience. Each matter is examined according to its facts, its risks, its legal grounds, and the procedural avenues available, in order to build a tailored strategy rather than apply standardized formulas to problems that do not admit them.",
       "alt_firm": "Main office and legal library of Mac Consultores Jurídicos & Asociados."
     },
     "boutique": {
@@ -945,9 +945,9 @@
   },
   "about": {
     "tag": "OUR FIRM",
-    "title": "Technical rigor and institutional strength for complex challenges.",
-    "desc_1": "At Mac Consultores Jurídicos & Asociados, we approach the practice of law as a discipline of high technical standards. Our practice draws on our Managing Director’s more than two decades of professional experience in criminal and constitutional law, together with an academic and strategic perspective focused on protecting corporate, asset-related, and institutional interests in Venezuela.",
-    "desc_2": "Led by Dr. Marco A. Colina G., we apply a selective and tailored methodology to every engagement. We evaluate procedural viability, anticipate contingencies, and structure legal solutions in strict compliance with forensic ethics and the protection of our clients' interests.",
+    "title": "Technical judgment and institutional strength for complex challenges.",
+    "desc_1": "Based in the city of Caracas, Venezuela, since its founding in 2015, Mac Consultores Jurídicos & Asociados approaches the practice of law as a discipline of high technical standards. This approach is reflected in the experience of its Managing Director, with more than two decades of professional practice in criminal and constitutional law, as well as in an academic and strategic perspective aimed at protecting the corporate, asset-related, and institutional interests of its clients in Venezuela.",
+    "desc_2": "Under the direction of Dr. Marco A. Colina G., Mac Consultores is selective: it takes on only those matters whose legal viability offers reasonable prospects of success. In each, it applies a tailored methodology: it assesses the procedural landscape, anticipates contingencies, and structures legal solutions in strict compliance with professional legal ethics, safeguarding the interests entrusted to it.",
     "btn": "ABOUT THE FIRM →"
   },
   "specialties": {
@@ -990,11 +990,11 @@
     "alt_lobby": "Main lobby of Mac Consultores Jurídicos & Asociados",
     "pillars": {
       "tag": "PRACTICE ARCHITECTURE",
-      "title": "Legal capabilities, jurisdictional reach, and practice model.",
+      "title": "Legal capabilities, scope, and practice model.",
       "services": {
-        "tag": "01 · FORENSIC CAPACITIES",
+        "tag": "01 · LITIGATION CAPACITIES",
         "title": "Criminal Defense & Strategic Litigation",
-        "desc": "Technical defense in white-collar offenses, corporate risk control, constitutional injunctions, and extraordinary appeals before appellate chambers and the Supreme Tribunal of Justice.",
+        "desc": "Technical defense in white-collar offenses, corporate risk control, constitutional amparo, and extraordinary appeals before higher courts and the Criminal Cassation Chamber.",
         "link": "View practice areas →"
       },
       "oil_sector": {
@@ -1006,14 +1006,14 @@
       "international": {
         "tag": "03 · CROSS-BORDER MATTERS",
         "title": "Legal Representation in Venezuela",
-        "desc": "Legal representation for non-resident companies, individuals, and clients with legal matters, operations, or interests in Venezuela.",
+        "desc": "Acting on behalf of non-resident companies, individuals, and their assets, with matters, operations, or interests in Venezuela.",
         "link": "International services →"
       },
       "alliances": {
-        "tag": "04 · B2B COOPERATION",
-        "title": "Strategic Alliances & Legal Correspondence",
-        "desc": "Local coordination and legal support for foreign law firms operating in Venezuela while retaining direct management of their client relationship.",
-        "link": "Cooperation model →"
+        "tag": "04 · LEGAL COOPERATION",
+        "title": "Alliances & Correspondent Counsel",
+        "desc": "Local coordination and legal support for foreign law firms that need to act in Venezuela while retaining direct management of their client relationship.",
+        "link": "Correspondent counsel model →"
       }
     },
     "publications": {
@@ -1034,7 +1034,7 @@
     "closing": {
       "tag": "MAC CONSULTORES JURÍDICOS & ASOCIADOS",
       "quote": "“A firm built on technical rigor, professional loyalty, and legal strategy for high-complexity matters.”",
-      "desc": "Learn about our institutional approach and submit your matter for preliminary evaluation under strict confidentiality.",
+      "desc": "Submit your matter for a preliminary evaluation. Before accepting any engagement, the firm assesses its scope and viability, in strict confidence.",
       "btn": "REQUEST A MATTER EVALUATION"
     },
     "legal_intelligence": {
