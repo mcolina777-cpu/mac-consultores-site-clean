@@ -479,7 +479,7 @@ nav .nav-links a {
 .hero-audio-btn {
   position: absolute;
   bottom: 20px;
-  right: 88px;
+  right: 20px;
   z-index: 10;
   display: flex;
   align-items: center;
@@ -4361,10 +4361,10 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
    Aislamiento: 667px ≤ ancho ≤ 960px y altura ≤ 500px en orientación horizontal
    ========================================================================= */
 @media (max-width: 960px) and (max-height: 500px) and (orientation: landscape) {
-  /* 1. INICIO: Reubicación del control de audio para evitar superposición con WhatsApp */
+  /* Posición del control de audio en móvil horizontal */
   .hero-audio-btn {
     bottom: 20px !important;
-    right: 88px !important;
+    right: 20px !important;
   }
 
   /* 1. INICIO: Compactación equilibrada de altura en Hero */

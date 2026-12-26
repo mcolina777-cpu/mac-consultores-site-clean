@@ -3,7 +3,7 @@
     "title": "Contacto | Mac Consultores Jurídicos & Asociados",
     "breadcrumb": "Atención al Cliente",
     "h1": "Contacto y Consultas",
-    "messaging_notice": "Las consultas se canalizan exclusivamente por el proceso formal de admisión, que resguarda la reserva de cada asunto. La firma no brinda asesoría jurídica a través de mensajes de texto.",
+    "messaging_notice": "Las consultas se canalizan exclusivamente a través del proceso formal de admisión, que resguarda la reserva de cada asunto. La firma no brinda asesoría jurídica a través de mensajes de texto.",
     "info": {
       "tag": "Canales Directos",
       "title": "Estamos para proteger sus intereses.",
@@ -73,12 +73,10 @@
     "channels": {
       "title": "Canales Alternativos",
       "phone1": "Llamadas Directas (MÓVIL)",
-      "phone2": "Llamadas Directas (Móvil 2):",
       "landline": "Línea Fija (Caracas)",
       "virtual": "Solicitar consulta virtual",
       "virtual_link": "Google Meet (Previa cita vía formulario)",
-      "follow": "Redes Sociales",
-      "follow_link": ""
+      "follow": "Redes Sociales"
     }
   },
   "legal_pages": {
