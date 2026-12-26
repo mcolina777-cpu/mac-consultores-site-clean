@@ -159,6 +159,9 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                     </div>
                   </a>
                 </div>
+                {dict?.contacto?.messaging_notice && (
+                  <p className="form-policy-note">{dict.contacto.messaging_notice}</p>
+                )}
               </div>
 
               <div className="social-channels mt-3rem">
