@@ -409,6 +409,7 @@ export default async function LegalIntelligencePage({ params }: Props) {
               locale={locale}
               redirectUrl={redirectUrl}
               id="solicitud-evaluacion"
+              messagingNotice={data?.messaging_notice}
             />
           </div>
 

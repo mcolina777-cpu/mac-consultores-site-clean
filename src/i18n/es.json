@@ -3,7 +3,7 @@
     "title": "Contacto | Mac Consultores Jurídicos & Asociados",
     "breadcrumb": "Atención al Cliente",
     "h1": "Contacto y Consultas",
-    "messaging_notice": "Las consultas se canalizan exclusivamente por el proceso formal de admisión, que resguarda la reserva de cada asunto. La firma no brinda asesoría jurídica por mensajes de texto.",
+    "messaging_notice": "Las consultas se canalizan exclusivamente por el proceso formal de admisión, que resguarda la reserva de cada asunto. La firma no brinda asesoría jurídica a través de mensajes de texto.",
     "info": {
       "tag": "Canales Directos",
       "title": "Estamos para proteger sus intereses.",
@@ -2524,6 +2524,7 @@
     "back_btn": "INICIAR SOLICITUD PRO BONO"
   },
   "legal_intelligence": {
+    "messaging_notice": "Las solicitudes institucionales se canalizan exclusivamente a través de este formulario o del correo institucional, que resguardan la reserva de cada organización. La firma no brinda asesoría jurídica a través de mensajes de texto.",
     "seo": {
       "title": "Mac Legal Intelligence | Monitoreo Normativo y Riesgo Regulatorio en Venezuela | Mac Consultores Jurídicos & Asociados",
       "description": "Monitoreo jurídico a medida, análisis regulatorio y orientación preventiva para organizaciones con actividades, operaciones e intereses en Venezuela.",

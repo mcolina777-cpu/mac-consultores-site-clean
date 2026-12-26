@@ -33,9 +33,10 @@ interface B2BContactBoxProps {
   locale: string;
   redirectUrl?: string;
   id?: string;
+  messagingNotice?: string;
 }
 
-export default function B2BContactBox({ data, locale, redirectUrl, id }: B2BContactBoxProps) {
+export default function B2BContactBox({ data, locale, redirectUrl, id, messagingNotice }: B2BContactBoxProps) {
   if (!data) return null;
 
   const defaultRedirectUrl = `https://mac-consultores-site-clean.vercel.app/${locale}/services/international-cooperation?sent=success#alianzas-contacto`;
@@ -185,6 +186,10 @@ export default function B2BContactBox({ data, locale, redirectUrl, id }: B2BCont
                 rows={5}
               />
             </div>
+
+            {messagingNotice && (
+              <p className="form-policy-note">{messagingNotice}</p>
+            )}
 
             <button type="submit" className="btn btn-primary b2b-submit-btn">
               {data.form.submit}

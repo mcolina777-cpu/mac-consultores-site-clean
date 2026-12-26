@@ -329,6 +329,7 @@ export default async function MonthlyBriefPage({ params }: Props) {
               locale={locale}
               redirectUrl={redirectUrl}
               id="solicitud-evaluacion-brief"
+              messagingNotice={dict?.legal_intelligence?.messaging_notice}
             />
           </div>
 

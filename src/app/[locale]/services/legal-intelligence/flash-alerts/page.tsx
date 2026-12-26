@@ -336,6 +336,7 @@ export default async function FlashAlertsPage({ params }: Props) {
               locale={locale}
               redirectUrl={redirectUrl}
               id="solicitud-evaluacion-alerts"
+              messagingNotice={dict?.legal_intelligence?.messaging_notice}
             />
           </div>
 
