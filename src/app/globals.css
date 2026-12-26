@@ -1439,8 +1439,11 @@ footer > .container,
   font-weight: 400;
   color: rgba(255, 255, 255, 0.90);
   margin: 0;
-  text-align: left;
-  max-width: 860px;
+  text-align: justify;
+  text-align-last: left;
+  text-wrap: pretty;
+  hyphens: manual;
+  max-width: 100%;
 }
 
 .footer-deontological p + p {
@@ -1863,7 +1866,9 @@ footer > .container,
   .footer-deontological p {
     font-size: 0.78rem;
     line-height: 1.55;
-    text-align: left;
+    text-align: justify;
+    text-align-last: left;
+    text-wrap: pretty;
   }
 }
 
