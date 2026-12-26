@@ -4305,6 +4305,21 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   padding: 1.25rem 1.5rem;
 }
 
+.form-policy-note {
+  font-family: var(--font-cormorant), "Cormorant Garamond", serif;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  font-weight: 500;
+  color: var(--text-main);
+  text-align: justify;
+  text-align-last: left;
+  text-wrap: pretty;
+  margin: 1.25rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--color-primary);
+  background-color: rgba(0, 56, 101, 0.03);
+}
+
 .card.card-li-callout {
   padding: 2rem;
 }

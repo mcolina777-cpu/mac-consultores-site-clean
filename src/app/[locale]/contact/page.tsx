@@ -480,7 +480,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                   </div>
 
                   {dict?.contacto?.form?.messaging_policy && (
-                    <p className="form-hint form-hint-text mb-1rem">
+                    <p className="form-policy-note">
                       {dict.contacto.form.messaging_policy}
                     </p>
                   )}
