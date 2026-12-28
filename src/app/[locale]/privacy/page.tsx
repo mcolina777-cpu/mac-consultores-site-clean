@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
           url: '/assets/img/logo-mac-og.jpg',
           width: 1200,
           height: 630,
-          alt: 'Logo de Mac Consultores Jurídicos & Asociados',
+          alt: isEs ? 'Logo de Mac Consultores Jurídicos & Asociados' : 'Mac Consultores Jurídicos & Asociados logo',
         },
       ],
       locale: isEs ? 'es_VE' : 'en_US',
@@ -105,7 +105,7 @@ export default async function Privacidad({ params }: { params: Promise<{ locale:
           title={closingCard.title}
           description={closingCard.description}
           primaryActionLabel={closingCard.primary_action}
-          primaryActionHref="mailto:infomacconsul@gmail.com?subject=Privacy%20and%20Data%20Protection%20Inquiry"
+          primaryActionHref={`mailto:infomacconsul@gmail.com?subject=${encodeURIComponent(locale === "en" ? "Privacy and Data Protection Inquiry" : "Consulta sobre Privacidad y Protección de Datos")}`}
           secondaryActionLabel={closingCard.secondary_action}
           secondaryActionHref={getRoute(locale, "legalNotice")}
           variant="legal"
