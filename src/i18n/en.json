@@ -657,9 +657,9 @@
       "subtitle": "On-the-ground Venezuelan legal support for international law firms and corporate legal departments.",
       "intro": {
         "p1": "The participation of a local law firm can be decisive when an international transaction, proceeding, or commercial relationship involves legal elements connected to Venezuela.",
-        "p2": "Substantive knowledge of Venezuelan statutes is only one part of the equation. Mastering cross-border matters requires analyzing legislation, case law, administrative criteria, procedural rules, documentation, agency authority, and practical enforcement conditions simultaneously.",
+        "p2": "Substantive knowledge of Venezuelan statutes is only one part of the equation. Understanding a matter may require analyzing legislation, case law, institutional criteria, procedures, documentation, the authority of the relevant bodies, and practical enforcement conditions simultaneously.",
         "p3": "Mac Consultores Jurídicos & Asociados acts as Local Counsel for Venezuela when an international firm needs to integrate Venezuelan legal expertise into a matter directed or coordinated from abroad.",
-        "p4": "Our engagement is structured on a case-by-case basis, covering legal research, statutory interpretation, expert opinions, document review, risk analysis, institutional coordination, and local counsel advisory."
+        "p4": "Our engagement is defined on a case-by-case basis and may include legal research, statutory and case-law analysis, legal reports, document review, risk identification, institutional coordination, or local legal assistance, depending on the nature of the engagement and the applicable professional rules."
       },
       "when_we_intervene": {
         "title": "When is local counsel required?",
@@ -669,15 +669,19 @@
           "When foreign counsel requires technical interpretation of Venezuelan statutory law applied to specific matters.",
           "When comprehensive legal risk assessments are needed prior to making strategic business decisions.",
           "When judicial, administrative, or regulatory proceedings require dedicated local monitoring.",
-          "When multi-jurisdictional matters require seamless coordination among international legal teams.",
-          "When an international firm requires an ongoing, reliable legal point of contact for Venezuelan matters."
+          "When the matter requires coordination among professionals located in different jurisdictions.",
+          "When an international firm needs a stable legal point of contact for recurring matters related to Venezuela."
         ]
       },
       "approach": {
         "title": "Scope determination & strategic value",
         "p1": "We do not offer generic representation or assume undefined responsibilities.",
-        "p2": "Before starting any engagement, we clearly define: the specific matter, ultimate client, participating jurisdictions, actions required in Venezuela, available documentation, delivery timelines, and respective responsibilities. This precise demarcation eliminates redundancies, minimizes communication gaps, and delineates each firm's professional scope.",
+        "p2": "Before starting any engagement, we determine: the matter to be addressed; the ultimate client; the jurisdictions involved; the actions that correspond to Venezuela; the information and documentation available; the timelines; and the responsibilities of each professional. This delimitation helps avoid duplication, reduces communication risks, and establishes precisely each firm's scope of action.",
         "p3": "The true value of engaging Local Counsel extends far beyond mere jurisdictional presence. It lies in partnering with a structured local law firm equipped to translate Venezuelan legal realities into the technical rigor and strategic demands of cross-border operations."
+      },
+      "disclaimer": {
+        "title": "Legal notice",
+        "text": "The information on this page is general and informational in nature. It does not constitute legal advice or an opinion on any specific matter, nor does it by itself create a professional engagement. Any engagement as Local Counsel is defined in writing, with agreed scope, fees and responsibilities, following a conflicts check and in accordance with applicable professional rules."
       }
     },
     "landing_t2": {
