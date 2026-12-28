@@ -686,27 +686,31 @@
     },
     "landing_t2": {
       "h1": "Areas of Legal Cooperation",
-      "subtitle": "Local legal capacity for cross-border matters and transactions connected to Venezuela.",
+      "subtitle": "Local legal capacity for matters and transactions connected with Venezuela.",
       "intro": {
-        "p1": "Cross-border cooperation adopts various modalities. Our intervention does not follow a rigid catalog of services; rather, it adapts to the specific needs of the contracting firm and the particular matter requiring assistance in Venezuela.",
-        "p2": "Our practice focuses primarily on Criminal Law, Criminal Procedural Law, corporate liability, and economic crime risk mitigation, alongside other substantive legal areas subject to prior case evaluation."
+        "p1": "Cross-border cooperation can take different forms. Our involvement does not follow a rigid catalog of services; it begins with identifying the specific needs of the engaging firm and of the matter requiring assistance in Venezuela.",
+        "p2": "Our practice is particularly oriented toward Criminal Law, Criminal Procedure, corporate liability, and economic criminal risk, without prejudice to other areas that may be the subject of professional cooperation following prior evaluation."
       },
       "when_we_intervene": {
         "title": "Practice areas & cooperation modalities",
         "items": [
-          "Venezuelan legal research: In-depth analysis of statutory law, administrative regulations, case law, doctrine, and institutional criteria to provide foreign counsel with a precise legal framework.",
-          "Legal opinions & expert reports: Technical legal evaluations designed for international counsel and corporations to assess the legal consequences of transactions or events under Venezuelan law.",
-          "Corporate criminal risk management: Preventative assessment of contingencies that could trigger criminal liability for corporations, directors, officers, or third parties connected to operations in Venezuela.",
-          "Criminal proceedings & inquiries: Strategic local support regarding prosecutorial inquiries, court proceedings, and procedural incidents within our scope of professional authority.",
-          "Legal due diligence: Comprehensive review of corporate documentation, historical records, entity structures, and business operations under Venezuelan law to identify material liabilities.",
-          "Documentary & institutional coordination: Organization, review, and legalization of documentation required for formal filings in Venezuela, coordinating directly with relevant authorities.",
-          "Cross-border transaction support: Acting as the dedicated local legal link when foreign transactions involve Venezuelan entities, assets, contracts, or regulatory obligations."
+          "Venezuelan legal research: Analysis of legislation, regulations, case law, doctrine, and institutional criteria relevant to give the international firm a precise understanding of the applicable legal framework.",
+          "Legal reports & opinions: Legal analyses for international lawyers, companies, and advisers who need to determine the legal consequences of a transaction or circumstance in Venezuela.",
+          "Corporate criminal risk: Preventive assessment of situations that may give rise to criminal exposure for companies, directors, representatives, employees, or third parties connected with operations in the country.",
+          "Criminal investigations & proceedings: Local legal support in matters involving investigations, prosecutorial actions, court proceedings, and applicable procedural incidents.",
+          "Legal due diligence: Review of documentation, background, corporate structures, operations, or specific circumstances from the perspective of Venezuelan law, with identification of contingencies.",
+          "Documentary & institutional coordination: Support in identifying, organizing, reviewing, and preparing the documentation required for actions within Venezuela, as well as professional and institutional coordination.",
+          "Cross-border matters: Participation as local legal liaison when a matter handled in another jurisdiction involves persons, companies, assets, documents, or operations connected with Venezuela."
         ]
       },
       "approach": {
         "title": "Tailored intervention for each matter",
-        "p1": "The modality of engagement is determined following a thorough case assessment. Not all matters require litigation. Some require an expert legal opinion; others, regulatory research, documentary review, risk analysis, or local coordination.",
-        "p2": "Our mandate begins by defining the exact legal requirements of the international firm, delivering rigorous, proportionate, and technically sound legal execution."
+        "p1": "The form of cooperation is determined after learning about the matter. Not every matter requires court representation. Some require a legal opinion; others, regulatory research, document review, risk analysis, or local coordination.",
+        "p2": "Our work begins by determining what the international firm actually needs, in order to structure a precise, technical, and tailored legal response."
+      },
+      "disclaimer": {
+        "title": "Legal notice",
+        "text": "The information on this page is general and informational in nature. It does not constitute legal advice or an opinion on any specific matter, nor does it by itself create a professional engagement. Any cooperation is defined in writing, with agreed scope, fees and responsibilities, following a conflicts check and in accordance with applicable professional rules."
       }
     },
     "landing_t3": {

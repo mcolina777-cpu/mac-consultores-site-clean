@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     : 'Areas of Legal Cooperation | Mac Consultores Jurídicos & Asociados';
   const description = isEs
     ? 'Capacidad jurídica local para asuntos y operaciones con conexión con Venezuela.'
-    : 'Local legal capacity for cross-border matters and transactions connected to Venezuela.';
+    : 'Local legal capacity for matters and transactions connected with Venezuela.';
 
   const url = `https://mac-consultores-site-clean.vercel.app/${locale}/services/international-cooperation/areas-cooperacion`;
   const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/international-cooperation/areas-cooperacion';
@@ -135,6 +135,29 @@ export default async function AreasCooperacionPage({ params }: { params: Promise
               </p>
             )}
           </div>
+
+          {/* Aviso legal */}
+          {data?.disclaimer && (
+            <div className="content-section mb-3rem">
+              <div
+                className="scope-disclaimer-box text-sm"
+                style={{
+                  backgroundColor: 'rgba(0,0,0,0.02)',
+                  borderRadius: '6px',
+                  border: '1px solid var(--border-color, #e5e7eb)',
+                  borderLeft: '4px solid var(--color-primary, #002845)',
+                  lineHeight: '1.6',
+                }}
+              >
+                <h2 className="serif font-bold text-primary mb-0-5rem" style={{ fontSize: '1rem' }}>
+                  {data.disclaimer.title}
+                </h2>
+                <p className="mb-0" style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-main, #1f2937)' }}>
+                  {data.disclaimer.text}
+                </p>
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
@@ -147,7 +170,7 @@ export default async function AreasCooperacionPage({ params }: { params: Promise
             <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
               {isEs 
                 ? 'Áreas de cooperación jurídica para asuntos y operaciones con conexión con Venezuela.' 
-                : 'Areas of legal cooperation for matters and transactions connected to Venezuela.'}
+                : 'Areas of legal cooperation for matters and transactions connected with Venezuela.'}
             </h2>
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"
@@ -158,8 +181,8 @@ export default async function AreasCooperacionPage({ params }: { params: Promise
               }}
             >
               {isEs 
-                ? 'Ofrecemos capacidad jurídica local en opinión legal, debida diligencia, gestión de riesgo penal corporativo, coordinación documental y acompañamiento estratégico en la jurisdicción venezolana.' 
-                : 'We provide local legal capacity in legal opinions, due diligence, corporate criminal risk management, document coordination, and strategic support within the Venezuelan jurisdiction.'}
+                ? 'Ofrecemos capacidad jurídica local en opinión legal, debida diligencia, evaluación de riesgo penal corporativo, coordinación documental y acompañamiento estratégico en la jurisdicción venezolana.' 
+                : 'We provide local legal capacity in legal opinions, due diligence, corporate criminal risk assessment, document coordination, and strategic support within the Venezuelan jurisdiction.'}
             </p>
             <div
               style={{
@@ -173,7 +196,7 @@ export default async function AreasCooperacionPage({ params }: { params: Promise
                 {isEs ? 'CONTACTAR A LA FIRMA' : 'CONTACT THE FIRM'}
               </Link>
               <Link href={getRoute(locale, 'services.international_cooperation')} className="btn btn-outline">
-                {isEs ? '← VOLVER A ALIANZAS' : '← BACK TO INTERNATIONAL COOPERATION'}
+                {isEs ? '← VOLVER A ALIANZAS' : '← BACK TO ALLIANCES'}
               </Link>
             </div>
           </div>
