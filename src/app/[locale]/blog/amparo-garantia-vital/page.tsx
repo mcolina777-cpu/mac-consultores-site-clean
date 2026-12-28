@@ -168,8 +168,8 @@ export default async function BlogAmparo({ params }: Props) {
             </h2>
             <p className="max-w-800 mx-auto mb-2rem text-muted" style={{ lineHeight: 1.6, fontSize: '0.95rem' }}>
               {isEs
-                ? 'MAC Consultores Jurídicos & Asociados analiza asuntos de Derecho constitucional, evalúa la procedencia de las acciones disponibles y acompaña la preparación de estrategias procesales de acuerdo con los hechos y el marco jurídico aplicable.'
-                : 'MAC Consultores Jurídicos & Asociados analyzes constitutional-law matters, assesses the availability of legal actions, and supports the preparation of procedural strategies based on the facts and the applicable legal framework.'}
+                ? 'Mac Consultores Jurídicos & Asociados analiza asuntos de Derecho constitucional, evalúa la procedencia de las acciones disponibles y acompaña la preparación de estrategias procesales de acuerdo con los hechos y el marco jurídico aplicable.'
+                : 'Mac Consultores Jurídicos & Asociados analyzes constitutional-law matters, assesses the availability of legal actions, and supports the preparation of procedural strategies based on the facts and the applicable legal framework.'}
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link href={getRoute(locale, 'contact')} className="btn btn-primary">

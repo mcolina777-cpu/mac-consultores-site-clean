@@ -168,8 +168,8 @@ export default async function BlogCriminalidadEconomica({ params }: Props) {
             </h2>
             <p className="max-w-800 mx-auto mb-2rem text-muted" style={{ lineHeight: 1.6, fontSize: '0.95rem' }}>
               {isEs
-                ? 'MAC Consultores Jurídicos & Asociados asesora a empresas, accionistas y directivos en la identificación de riesgos, el diseño de medidas de prevención y la preparación de respuestas ante investigaciones o actuaciones de autoridades.'
-                : 'MAC Consultores Jurídicos & Asociados advises companies, shareholders, and executives on risk identification, preventive measures, and the preparation of responses to investigations or actions by authorities.'}
+                ? 'Mac Consultores Jurídicos & Asociados asesora a empresas, accionistas y directivos en la identificación de riesgos, el diseño de medidas de prevención y la preparación de respuestas ante investigaciones o actuaciones de autoridades.'
+                : 'Mac Consultores Jurídicos & Asociados advises companies, shareholders, and executives on risk identification, preventive measures, and the preparation of responses to investigations or actions by authorities.'}
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link href={getRoute(locale, 'contact')} className="btn btn-primary">

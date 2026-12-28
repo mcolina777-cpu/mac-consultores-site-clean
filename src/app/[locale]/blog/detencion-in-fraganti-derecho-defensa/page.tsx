@@ -168,8 +168,8 @@ export default async function DetencionInFragantiArticle({ params }: Props) {
             </h2>
             <p className="max-w-800 mx-auto mb-2rem text-muted" style={{ lineHeight: 1.6, fontSize: '0.95rem' }}>
               {isEs
-                ? 'MAC Consultores Jurídicos & Asociados analiza asuntos de Derecho penal y constitucional, y acompaña la preparación de estrategias de defensa de acuerdo con los hechos, las garantías aplicables y el marco jurídico correspondiente.'
-                : 'MAC Consultores Jurídicos & Asociados analyzes criminal and constitutional-law matters and supports the preparation of defense strategies based on the facts, applicable safeguards, and relevant legal framework.'}
+                ? 'Mac Consultores Jurídicos & Asociados analiza asuntos de Derecho penal y constitucional, y acompaña la preparación de estrategias de defensa de acuerdo con los hechos, las garantías aplicables y el marco jurídico correspondiente.'
+                : 'Mac Consultores Jurídicos & Asociados analyzes criminal and constitutional-law matters and supports the preparation of defense strategies based on the facts, applicable safeguards, and relevant legal framework.'}
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link href={getRoute(locale, 'contact')} className="btn btn-primary">

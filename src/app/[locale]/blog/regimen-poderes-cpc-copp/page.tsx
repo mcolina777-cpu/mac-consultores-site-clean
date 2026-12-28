@@ -168,8 +168,8 @@ export default async function BlogPoderes({ params }: Props) {
             </h2>
             <p className="max-w-800 mx-auto mb-2rem text-muted" style={{ lineHeight: 1.6, fontSize: '0.95rem' }}>
               {isEs
-                ? 'MAC Consultores Jurídicos & Asociados asesora a personas y empresas en la revisión de poderes, facultades de representación y documentación necesaria para actuaciones en materia civil, mercantil y penal.'
-                : 'MAC Consultores Jurídicos & Asociados advises individuals and companies on powers of attorney, authority to represent, and documentation required for civil, commercial, and criminal proceedings.'}
+                ? 'Mac Consultores Jurídicos & Asociados asesora a personas y empresas en la revisión de poderes, facultades de representación y documentación necesaria para actuaciones en materia civil, mercantil y penal.'
+                : 'Mac Consultores Jurídicos & Asociados advises individuals and companies on powers of attorney, authority to represent, and documentation required for civil, commercial, and criminal proceedings.'}
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link href={getRoute(locale, 'contact')} className="btn btn-primary">

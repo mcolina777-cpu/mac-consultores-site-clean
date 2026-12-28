@@ -206,7 +206,7 @@ export default async function BlogIndex({ params }: Props) {
             className="card card-closing"
           >
             <span className="section-tag">
-              MAC CONSULTORES JURÍDICOS & ASOCIADOS
+              Mac Consultores Jurídicos & Asociados
             </span>
 
             <h2
