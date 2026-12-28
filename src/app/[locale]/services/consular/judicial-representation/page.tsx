@@ -62,5 +62,5 @@ export default async function JudicialRepresentationPage({ params }: { params: P
   const dict = await getDictionary(locale);
   const data = dict?.consular?.representacion_judicial;
 
-  return <ServiceT01View locale={locale} data={data} />;
+  return <ServiceT01View locale={locale} data={data} disclaimer={dict?.scope_disclaimers?.consular} />;
 }

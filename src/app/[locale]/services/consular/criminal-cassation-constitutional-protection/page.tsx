@@ -62,5 +62,5 @@ export default async function CriminalCassationConstitutionalProtectionPage({ pa
   const dict = await getDictionary(locale);
   const data = dict?.consular?.casacion_tutela;
 
-  return <ServiceT04View locale={locale} data={data} />;
+  return <ServiceT04View locale={locale} data={data} disclaimer={dict?.scope_disclaimers?.consular} />;
 }

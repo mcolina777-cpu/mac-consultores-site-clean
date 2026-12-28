@@ -54,7 +54,15 @@ interface ServiceT03Data {
   };
 }
 
-export default function ServiceT03View({ locale, data }: { locale: string; data: ServiceT03Data }) {
+export default function ServiceT03View({
+  locale,
+  data,
+  disclaimer,
+}: {
+  locale: string;
+  data: ServiceT03Data;
+  disclaimer?: { title: string; text: string };
+}) {
   const isEs = locale === 'es';
 
   return (
@@ -210,6 +218,29 @@ export default function ServiceT03View({ locale, data }: { locale: string; data:
               </div>
             )}
           </div>
+
+          {/* Aviso legal */}
+          {disclaimer && (
+            <div className="content-section mb-3rem">
+              <div
+                className="scope-disclaimer-box text-sm"
+                style={{
+                  backgroundColor: 'rgba(0,0,0,0.02)',
+                  borderRadius: '6px',
+                  border: '1px solid var(--border-color, #e5e7eb)',
+                  borderLeft: '4px solid var(--color-primary, #002845)',
+                  lineHeight: '1.6',
+                }}
+              >
+                <h2 className="serif font-bold text-primary mb-0-5rem" style={{ fontSize: '1rem' }}>
+                  {disclaimer.title}
+                </h2>
+                <p className="mb-0" style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-main, #1f2937)' }}>
+                  {disclaimer.text}
+                </p>
+              </div>
+            </div>
+          )}
         </div>
       </section>
 

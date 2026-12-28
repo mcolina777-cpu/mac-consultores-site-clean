@@ -62,5 +62,5 @@ export default async function ContratosInternacionalesPage({ params }: { params:
   const dict = await getDictionary(locale);
   const data = dict?.consular?.contratos_internacionales;
 
-  return <ServiceT02View locale={locale} data={data} />;
+  return <ServiceT02View locale={locale} data={data} disclaimer={dict?.scope_disclaimers?.consular} />;
 }

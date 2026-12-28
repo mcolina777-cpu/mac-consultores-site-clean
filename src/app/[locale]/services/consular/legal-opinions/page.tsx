@@ -62,5 +62,5 @@ export default async function LegalOpinionsPage({ params }: { params: Promise<{ 
   const dict = await getDictionary(locale);
   const data = dict?.consular?.opiniones_juridicas;
 
-  return <ServiceT03View locale={locale} data={data} />;
+  return <ServiceT03View locale={locale} data={data} disclaimer={dict?.scope_disclaimers?.consular} />;
 }

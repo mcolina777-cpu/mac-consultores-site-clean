@@ -62,5 +62,5 @@ export default async function ExtradicionCoordinacionInternacionalPage({ params 
   const dict = await getDictionary(locale);
   const data = dict?.consular?.extradicion;
 
-  return <ServiceT05View locale={locale} data={data} />;
+  return <ServiceT05View locale={locale} data={data} disclaimer={dict?.scope_disclaimers?.consular} />;
 }
