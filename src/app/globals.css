@@ -236,18 +236,17 @@ nav .nav-links a {
   font-family: var(--font-cormorant), 'Cormorant Garamond', serif;
 }
 
-nav .nav-links a:not(.lang-btn).active {
+nav .nav-links a[aria-current="page"] {
   color: var(--color-primary);
-}
-
-nav .nav-links a:not(.lang-btn).active::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 4px;
-  height: 2px;
-  background-color: var(--color-primary);
+  border: none;
+  outline: none;
+  box-shadow: none;
+  background: none;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+  transition: none;
 }
 
 @media (min-width: 1025px) {
@@ -2522,14 +2521,6 @@ footer > .container,
         color: var(--primary);
         text-decoration: none;
         transition: background-color 0.2s ease, color 0.2s ease;
-    }
-
-    nav .nav-links a:not(.lang-btn).active::after {
-        left: 50%;
-        right: auto;
-        transform: translateX(-50%);
-        width: 32px;
-        bottom: 8px;
     }
 
     /* Contraste accesible WCAG: fondo dorado (#D4AF37) con texto azul oscuro (#001f38) */

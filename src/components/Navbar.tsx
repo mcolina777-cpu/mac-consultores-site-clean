@@ -315,7 +315,7 @@ export default function Navbar({ dict, locale }: { dict: Record<string, string>,
             <li key={item.key}>
               <Link
                 href={item.href}
-                className={item.isActive ? 'active' : undefined}
+                className={item.isActive ? 'nav-current' : undefined}
                 aria-current={item.isActive ? 'page' : undefined}
                 onClick={closeMenu}
               >
