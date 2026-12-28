@@ -220,7 +220,7 @@ export default async function ModeloB2BPage({ params }: { params: Promise<{ loca
                 {isEs ? 'CONTACTAR A LA FIRMA' : 'CONTACT THE FIRM'}
               </Link>
               <Link href={getRoute(locale, 'services.international_cooperation')} className="btn btn-outline">
-                {isEs ? '← VOLVER A ALIANZAS' : '← BACK TO INTERNATIONAL COOPERATION'}
+                {isEs ? '← VOLVER A ALIANZAS' : '← BACK TO ALLIANCES'}
               </Link>
             </div>
           </div>
