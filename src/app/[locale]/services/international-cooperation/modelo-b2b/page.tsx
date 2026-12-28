@@ -7,8 +7,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const isEs = locale === 'es';
   const title = isEs
-    ? 'Modelo de Alianza B2B | Mac Consultores Jurídicos & Asociados'
-    : 'B2B Partnership Model | Mac Consultores Jurídicos & Asociados';
+    ? 'Modelo de Alianza Jurídica | Mac Consultores Jurídicos & Asociados'
+    : 'Legal Alliance Model | Mac Consultores Jurídicos & Asociados';
   const description = isEs
     ? 'Cooperación profesional basada en confianza, delimitación y no interferencia.'
     : 'Professional cooperation founded on trust, clear scope definition, and non-interference.';

@@ -284,8 +284,8 @@ export default async function ConfidencialidadSecretoPage({ params }: { params: 
               }}
             >
               {isEs
-                ? 'En relaciones B2B y asuntos internacionales, esta cuestión adquiere particular relevancia, especialmente cuando participan firmas extranjeras, Local Counsel, consultores, traductores u otros profesionales.'
-                : 'In B2B relationships and international matters, this takes on heightened relevance, especially when foreign firms, Local Counsel, consultants, or translators participate.'}
+                ? 'En relaciones de cooperación jurídica y asuntos internacionales, esta cuestión adquiere particular relevancia, especialmente cuando participan firmas extranjeras, Local Counsel, consultores, traductores u otros profesionales.'
+                : 'In legal cooperation relationships and international matters, this takes on heightened relevance, especially when foreign firms, Local Counsel, consultants, or translators participate.'}
             </p>
           </div>
 
