@@ -3478,5 +3478,15 @@
       }
     },
     "enquiry_notice": "La recepción de la consulta no implica aceptación del encargo ni inicio de representación profesional. El intercambio de documentación reservada se efectuará por los canales y bajo las condiciones previamente acordados."
+  },
+  "scope_disclaimers": {
+    "services": {
+      "title": "Aviso legal",
+      "text": "La información de esta página tiene carácter general e informativo. No constituye asesoría jurídica individualizada ni garantiza resultados. La prestación de servicios requiere una evaluación previa del caso, la verificación de conflictos de interés y un encargo profesional acordado por escrito."
+    },
+    "consular": {
+      "title": "Aviso legal",
+      "text": "La información de esta página tiene carácter general e informativo. No constituye asesoría jurídica individualizada ni garantiza resultados ante autoridades consulares, registrales, judiciales o administrativas, cuyos criterios y plazos no dependen de la firma. Los requisitos y la normativa pueden variar. La gestión de cada caso requiere una evaluación previa de los documentos y un encargo profesional acordado por escrito."
+    }
   }
 }

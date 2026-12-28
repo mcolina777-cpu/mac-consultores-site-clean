@@ -3491,5 +3491,15 @@
       }
     },
     "enquiry_notice": "Receipt of an enquiry does not constitute acceptance of an engagement or commencement of legal representation. Confidential documents will be exchanged through channels and under conditions agreed in advance."
+  },
+  "scope_disclaimers": {
+    "services": {
+      "title": "Legal notice",
+      "text": "The information on this page is general and informational in nature. It does not constitute individualized legal advice and does not guarantee results. The provision of services requires a prior case assessment, a conflict-of-interest check, and an engagement agreed in writing."
+    },
+    "consular": {
+      "title": "Legal notice",
+      "text": "The information on this page is general and informational in nature. It does not constitute individualized legal advice and does not guarantee results before consular, registry, judicial, or administrative authorities, whose criteria and timelines do not depend on the firm. Requirements and regulations may change. Handling each matter requires a prior review of the documents and an engagement agreed in writing."
+    }
   }
 }

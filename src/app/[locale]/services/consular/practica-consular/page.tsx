@@ -82,6 +82,29 @@ export default async function PracticaConsularPage({ params }: { params: Promise
             <p className="text-left max-w-100 mb-1-5rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>{data?.approach?.p3}</p>
             <p className="text-left max-w-100 mb-1-5rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>{data?.approach?.p4}</p>
           </div>
+
+          {/* Aviso legal */}
+          {dict?.scope_disclaimers?.consular && (
+            <div className="content-section mb-3rem">
+              <div
+                className="scope-disclaimer-box text-sm"
+                style={{
+                  backgroundColor: 'rgba(0,0,0,0.02)',
+                  borderRadius: '6px',
+                  border: '1px solid var(--border-color, #e5e7eb)',
+                  borderLeft: '4px solid var(--color-primary, #002845)',
+                  lineHeight: '1.6',
+                }}
+              >
+                <h2 className="serif font-bold text-primary mb-0-5rem" style={{ fontSize: '1rem' }}>
+                  {dict.scope_disclaimers.consular.title}
+                </h2>
+                <p className="mb-0" style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-main, #1f2937)' }}>
+                  {dict.scope_disclaimers.consular.text}
+                </p>
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
