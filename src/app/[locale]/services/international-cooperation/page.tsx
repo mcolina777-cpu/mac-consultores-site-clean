@@ -209,8 +209,8 @@ export default async function ColaboracionInternacional({ params }: { params: Pr
               style={{ lineHeight: 1.6, fontSize: '0.95rem' }}
             >
               {isEs
-                ? 'MAC Consultores Jurídicos & Asociados apoya a firmas y departamentos legales internacionales en encargos que requieren análisis, coordinación o asistencia jurídica local en Venezuela.'
-                : 'MAC Consultores Jurídicos & Asociados supports international law firms and legal departments in matters requiring legal analysis, coordination, or local assistance in Venezuela.'}
+                ? 'Mac Consultores Jurídicos & Asociados apoya a firmas y departamentos legales internacionales en encargos que requieren análisis, coordinación o asistencia jurídica local en Venezuela.'
+                : 'Mac Consultores Jurídicos & Asociados supports international law firms and legal departments in matters requiring legal analysis, coordination, or local assistance in Venezuela.'}
             </p>
 
             <div

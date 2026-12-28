@@ -241,8 +241,8 @@ export default async function ServicesConsultoriaPreventiva({ params }: { params
               style={{ lineHeight: 1.6, fontSize: '0.95rem' }}
             >
               {isEs
-                ? 'MAC Consultores Jurídicos & Asociados asesora a empresas, directivos y particulares en la evaluación de riesgos, la revisión de decisiones y la preparación de medidas jurídicas preventivas.'
-                : 'MAC Consultores Jurídicos & Asociados advises companies, executives, and individuals on risk assessment, decision review, and the preparation of preventive legal measures.'}
+                ? 'Mac Consultores Jurídicos & Asociados asesora a empresas, directivos y particulares en la evaluación de riesgos, la revisión de decisiones y la preparación de medidas jurídicas preventivas.'
+                : 'Mac Consultores Jurídicos & Asociados advises companies, executives, and individuals on risk assessment, decision review, and the preparation of preventive legal measures.'}
             </p>
 
             <div

@@ -220,8 +220,8 @@ export default async function ServicesPenal({ params }: Props) {
               style={{ lineHeight: 1.6, fontSize: '0.95rem' }}
             >
               {isEs
-                ? 'MAC Consultores Jurídicos & Asociados asesora a empresas, directivos, accionistas y personas naturales en investigaciones y procesos penales, de acuerdo con las circunstancias y necesidades de cada asunto.'
-                : 'MAC Consultores Jurídicos & Asociados advises companies, executives, shareholders, and individuals in criminal investigations and proceedings, based on the circumstances and needs of each matter.'}
+                ? 'Mac Consultores Jurídicos & Asociados asesora a empresas, directivos, accionistas y personas naturales en investigaciones y procesos penales, de acuerdo con las circunstancias y necesidades de cada asunto.'
+                : 'Mac Consultores Jurídicos & Asociados advises companies, executives, shareholders, and individuals in criminal investigations and proceedings, based on the circumstances and needs of each matter.'}
             </p>
 
             <div

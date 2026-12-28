@@ -182,8 +182,8 @@ export default async function ModeloB2BPage({ params }: { params: Promise<{ loca
               }}
             >
               {isEs 
-                ? 'Estructuramos relaciones de cooperación jurídica en las que cada firma conserva su dirección estratégica, mientras MAC Consultores aporta respaldo local con independencia técnica, confidencialidad y rigor normativo.' 
-                : 'We structure legal cooperation relationships in which each firm retains its strategic direction, while MAC Consultores provides independent, confidential, and rigorous local support.'}
+                ? 'Estructuramos relaciones de cooperación jurídica en las que cada firma conserva su dirección estratégica, mientras Mac Consultores aporta respaldo local con independencia técnica, confidencialidad y rigor normativo.' 
+                : 'We structure legal cooperation relationships in which each firm retains its strategic direction, while Mac Consultores provides independent, confidential, and rigorous local support.'}
             </p>
             <div
               style={{

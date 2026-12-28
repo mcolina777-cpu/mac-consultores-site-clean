@@ -209,8 +209,8 @@ export default async function ServicesConstitucional({ params }: Props) {
               style={{ lineHeight: 1.6, fontSize: '0.95rem' }}
             >
               {isEs
-                ? 'MAC Consultores Jurídicos & Asociados asesora a personas y empresas en asuntos que involucran derechos constitucionales, garantías procesales y decisiones que puedan requerir análisis especializado.'
-                : 'MAC Consultores Jurídicos & Asociados advises individuals and companies on matters involving constitutional rights, procedural safeguards, and decisions that may require specialized analysis.'}
+                ? 'Mac Consultores Jurídicos & Asociados asesora a personas y empresas en asuntos que involucran derechos constitucionales, garantías procesales y decisiones que puedan requerir análisis especializado.'
+                : 'Mac Consultores Jurídicos & Asociados advises individuals and companies on matters involving constitutional rights, procedural safeguards, and decisions that may require specialized analysis.'}
             </p>
 
             <div

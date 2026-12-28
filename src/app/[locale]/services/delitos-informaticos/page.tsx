@@ -196,8 +196,8 @@ export default async function ServicesDelitosInformaticos({ params }: { params: 
               style={{ lineHeight: 1.6, fontSize: '0.95rem' }}
             >
               {isEs
-                ? 'MAC Consultores Jurídicos & Asociados asesora a personas y organizaciones en investigaciones, fraudes electrónicos, incidentes digitales y asuntos que involucran evidencia tecnológica.'
-                : 'MAC Consultores Jurídicos & Asociados advises individuals and organizations on investigations, electronic fraud, digital incidents, and matters involving technological evidence.'}
+                ? 'Mac Consultores Jurídicos & Asociados asesora a personas y organizaciones en investigaciones, fraudes electrónicos, incidentes digitales y asuntos que involucran evidencia tecnológica.'
+                : 'Mac Consultores Jurídicos & Asociados advises individuals and organizations on investigations, electronic fraud, digital incidents, and matters involving technological evidence.'}
             </p>
 
             <div
