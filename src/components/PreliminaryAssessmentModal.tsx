@@ -1644,7 +1644,7 @@ export default function PreliminaryAssessmentModal({ dict, locale }: AssessmentM
                         style={{
                           fontSize: '0.82rem',
                           fontStyle: 'italic',
-                          color: 'var(--text-muted, #4b5563)',
+                          color: 'var(--text-main, #1f2937)',
                           margin: '0.5rem 0 0 0',
                           lineHeight: 1.45,
                         }}

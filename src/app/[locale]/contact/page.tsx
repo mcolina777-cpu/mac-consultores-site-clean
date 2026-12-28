@@ -370,7 +370,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                   </div>
 
                   {dict?.contacto?.form?.desc_notice && (
-                    <p className="form-hint form-hint-text mb-1rem">
+                    <p className="form-hint form-hint-text mb-1rem" style={{ color: 'var(--text-main, #1f2937)' }}>
                       {dict.contacto.form.desc_notice}
                     </p>
                   )}

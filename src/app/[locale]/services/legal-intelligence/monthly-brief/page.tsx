@@ -390,7 +390,7 @@ export default async function MonthlyBriefPage({ params }: Props) {
           {data?.compliance_disclaimer && (
             <p
               className="text-center text-sm max-w-800 mx-auto mb-2rem"
-              style={{ fontStyle: 'italic', color: 'var(--text-muted, #4b5563)', lineHeight: 1.6 }}
+              style={{ fontStyle: 'italic', color: 'var(--text-main, #1f2937)', lineHeight: 1.6 }}
             >
               {data.compliance_disclaimer}
             </p>
