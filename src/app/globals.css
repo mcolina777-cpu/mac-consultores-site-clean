@@ -58,7 +58,7 @@ body {
   line-height: 1.6;
   color: var(--text-main);
   background-color: var(--bg-white);
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -123,7 +123,8 @@ a {
 /* Header */
 nav {
     background: rgba(255, 255, 255, 0.95);
-    position: relative;
+    position: sticky;
+    top: 0;
     z-index: 1000;
     -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
@@ -222,6 +223,7 @@ nav .nav-links {
 }
 
 nav .nav-links a {
+  position: relative;
   display: block;
   padding: 10px 0;
   font-size: 0.85rem;
@@ -232,6 +234,20 @@ nav .nav-links a {
   text-decoration: none;
   transition: color 0.3s ease;
   font-family: var(--font-cormorant), 'Cormorant Garamond', serif;
+}
+
+nav .nav-links a:not(.lang-btn).active {
+  color: var(--color-primary);
+}
+
+nav .nav-links a:not(.lang-btn).active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 4px;
+  height: 2px;
+  background-color: var(--color-primary);
 }
 
 @media (min-width: 1025px) {
@@ -612,6 +628,27 @@ nav .nav-links a {
 .page-header h1 {
     font-size: 3.5rem;
     margin-bottom: 0;
+}
+
+.page-header .section-tag {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.55rem;
+    color: var(--color-primary);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+}
+
+.page-header .section-tag::after {
+    content: "";
+    display: block;
+    width: 28px;
+    height: 1px;
+    background-color: var(--color-primary);
 }
 
 .breadcrumb {
@@ -2430,7 +2467,8 @@ footer > .container,
     }
 
     nav {
-        position: relative;
+        position: sticky;
+        top: 0;
     }
 
     /* Menú desplegable móvil/tablet: oculto por defecto */
@@ -2484,6 +2522,14 @@ footer > .container,
         color: var(--primary);
         text-decoration: none;
         transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    nav .nav-links a:not(.lang-btn).active::after {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        width: 32px;
+        bottom: 8px;
     }
 
     /* Contraste accesible WCAG: fondo dorado (#D4AF37) con texto azul oscuro (#001f38) */

@@ -1,7 +1,7 @@
 {
   "contacto": {
     "title": "Contacto | Mac Consultores Jurídicos & Asociados",
-    "breadcrumb": "Atención al Cliente",
+    "breadcrumb": "CONTACTO · ATENCIÓN AL CLIENTE",
     "h1": "Contacto y Consultas",
     "messaging_notice": "Las consultas se canalizan exclusivamente a través del proceso formal de admisión, que resguarda la reserva de cada asunto. La firma no brinda asesoría jurídica a través de mensajes de texto.",
     "info": {
@@ -167,7 +167,7 @@
     "meta_title": "La Firma | Mac Consultores Jurídicos & Asociados",
     "meta_description": "Firma boutique en Caracas especializada en litigio penal corporativo y constitucional. Conozca nuestro método, admisión selectiva y principios deontológicos.",
     "hero": {
-      "eyebrow": "LA FIRMA · IDENTIDAD INSTITUCIONAL",
+      "eyebrow": "FIRMA · IDENTIDAD INSTITUCIONAL",
       "h1": "Una firma boutique para asuntos jurídicos de alta complejidad",
       "subtitle": "Fundada en 2015 en Caracas, Mac Consultores combina rigor técnico, método de trabajo y dedicación selectiva en la defensa de intereses jurídicos en Venezuela."
     },
@@ -378,7 +378,7 @@
     }
   },
   "title": "Mac Consultores Jurídicos & Asociados | Excelencia Legal",
-  "breadcrumb": "Áreas de Excelencia",
+  "breadcrumb": "SERVICIOS",
   "h1": "Servicios Jurídicos",
   "intro": {
     "tag": "Áreas de Excelencia",

@@ -60,9 +60,7 @@ export default async function Servicios({ params }: { params: Promise<{ locale: 
     <main id="contenido-principal" className="page-servicios">
       <header className="page-header header-soft-bg">
         <div className="container">
-          <span className="section-tag">
-            {dict?.breadcrumb || (isEs ? 'INICIO / SERVICIOS' : 'HOME / SERVICES')}
-          </span>
+          <span className="section-tag">{dict?.breadcrumb}</span>
 
           <h1 className="mb-1-5rem serif">
             {isEs

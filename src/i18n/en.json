@@ -1,7 +1,7 @@
 {
   "contacto": {
     "title": "Contact | Mac Consultores Jurídicos & Asociados",
-    "breadcrumb": "Client Intake",
+    "breadcrumb": "CONTACT · CLIENT INTAKE",
     "h1": "Contact & Inquiries",
     "messaging_notice": "Inquiries are channeled exclusively through the firm's formal intake process, which safeguards the confidentiality of each matter. The firm does not provide legal advice by text message.",
     "info": {
@@ -378,7 +378,7 @@
     }
   },
   "title": "Mac Consultores Jurídicos & Asociados | Legal Excellence",
-  "breadcrumb": "Areas of Excellence",
+  "breadcrumb": "SERVICES",
   "h1": "Legal Services",
   "intro": {
     "tag": "Areas of Excellence",
@@ -616,7 +616,7 @@
     }
   },
   "colaboracion_internacional": {
-    "breadcrumb": "INTERNATIONAL LEGAL ALLIANCES",
+    "breadcrumb": "ALLIANCES · INTERNATIONAL LEGAL COOPERATION",
     "h1": "International legal cooperation and local counsel in Venezuela",
     "title": "Local legal support for international law firms and legal departments with matters connected with Venezuela.",
     "intro": {

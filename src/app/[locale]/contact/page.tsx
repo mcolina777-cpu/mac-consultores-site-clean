@@ -89,7 +89,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
     <main id="contenido-principal" className="page-contacto">
       <header className="page-header">
         <div className="container">
-          <span className="breadcrumb">{dict?.contacto?.breadcrumb}</span>
+          <span className="section-tag">{dict?.contacto?.breadcrumb}</span>
           <h1>{dict?.contacto?.h1}</h1>
         </div>
       </header>

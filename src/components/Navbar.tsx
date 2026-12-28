@@ -246,10 +246,41 @@ export default function Navbar({ dict, locale }: { dict: Record<string, string>,
     return resolveLocalizedUrl(targetLocale, fullPath);
   };
 
+  // Determinar ítem activo incluyendo subrutas (sin solapar Internacional/Alianzas con Servicios)
+  const normalizePath = (value: string) =>
+    value.length > 1 && value.endsWith('/') ? value.slice(0, -1) : value;
+
+  const currentPath = normalizePath(pathname || '/');
+  const homeHref = getRoute(locale, "home");
+  const aboutHref = getRoute(locale, "about");
+  const servicesHref = getRoute(locale, "services");
+  const consularHref = getRoute(locale, "services.consular");
+  const alliancesHref = getRoute(locale, "services.international_cooperation");
+  const contactHref = getRoute(locale, "contact");
+
+  const matchesPrefix = (href: string) => {
+    const target = normalizePath(href);
+    return currentPath === target || currentPath.startsWith(target + '/');
+  };
+
+  const navItems = [
+    { key: "home", href: homeHref, label: dict?.inicio, isActive: currentPath === normalizePath(homeHref) },
+    { key: "about", href: aboutHref, label: dict?.firma, isActive: matchesPrefix(aboutHref) },
+    {
+      key: "services",
+      href: servicesHref,
+      label: dict?.servicios,
+      isActive: matchesPrefix(servicesHref) && !matchesPrefix(consularHref) && !matchesPrefix(alliancesHref),
+    },
+    { key: "consular", href: consularHref, label: dict?.internacional, isActive: matchesPrefix(consularHref) },
+    { key: "alliances", href: alliancesHref, label: dict?.alianzas, isActive: matchesPrefix(alliancesHref) },
+    { key: "contact", href: contactHref, label: dict?.contacto, isActive: matchesPrefix(contactHref) },
+  ];
+
   return (
     <nav ref={navRef}>
       <div className="container">
-        <Link href={getRoute(locale, "home")} className="logo no-underline" onClick={closeMenu}>
+        <Link href={homeHref} className="logo no-underline" onClick={closeMenu}>
           <LogoSVG />
         </Link>
         
@@ -280,12 +311,18 @@ export default function Navbar({ dict, locale }: { dict: Record<string, string>,
           id="mobile-menu"
           className={`nav-links ${isMobileMenuOpen ? 'active' : ''}`}
         >
-          <li><Link href={getRoute(locale, "home")} onClick={closeMenu}>{dict?.inicio}</Link></li>
-          <li><Link href={getRoute(locale, "about")} onClick={closeMenu}>{dict?.firma}</Link></li>
-          <li><Link href={getRoute(locale, "services")} onClick={closeMenu}>{dict?.servicios}</Link></li>
-          <li><Link href={getRoute(locale, "services.consular")} onClick={closeMenu}>{dict?.internacional}</Link></li>
-          <li><Link href={getRoute(locale, "services.international_cooperation")} onClick={closeMenu}>{dict?.alianzas}</Link></li>
-          <li><Link href={getRoute(locale, "contact")} onClick={closeMenu}>{dict?.contacto}</Link></li>
+          {navItems.map((item) => (
+            <li key={item.key}>
+              <Link
+                href={item.href}
+                className={item.isActive ? 'active' : undefined}
+                aria-current={item.isActive ? 'page' : undefined}
+                onClick={closeMenu}
+              >
+                {item.label}
+              </Link>
+            </li>
+          ))}
           
           <li className="lang-selector flex-center-y">
             <Link 
