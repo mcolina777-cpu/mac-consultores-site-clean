@@ -455,7 +455,7 @@ export default async function LegalIntelligencePage({ params }: Props) {
               <h2 className="serif font-bold text-primary mb-0-5rem" style={{ fontSize: '1rem' }}>
                 {data?.disclaimer?.title}
               </h2>
-              <p className="mb-0 text-muted" style={{ margin: 0, fontSize: '0.9rem' }}>
+              <p className="mb-0" style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-main, #1f2937)' }}>
                 {data?.disclaimer?.text}
               </p>
             </div>

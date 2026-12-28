@@ -408,17 +408,17 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                     >
                       {isEs ? 'Alcance de la solicitud' : 'Scope of the request'}
                     </h4>
-                    <p className="mb-0-75rem text-muted">
+                    <p className="mb-0-75rem" style={{ color: 'var(--text-main, #1f2937)' }}>
                       {isEs
                         ? 'Este canal no está habilitado para emitir criterios legales ni indicar qué debe hacer en su caso concreto. Su finalidad es exclusivamente administrativa: recopilar información básica para valorar la pertinencia del asunto y, según corresponda, coordinar una consulta profesional privada o evaluar una solicitud Pro Bono.'
                         : 'This channel is not authorized to issue legal criteria or indicate what you should do in your specific case. Its purpose is exclusively administrative: to collect basic information to evaluate the relevance of the matter and, as appropriate, coordinate a private professional consultation or evaluate a Pro Bono application.'}
                     </p>
-                    <p className="mb-0-75rem text-muted">
+                    <p className="mb-0-75rem" style={{ color: 'var(--text-main, #1f2937)' }}>
                       {isEs
                         ? 'Las consultas profesionales privadas están sujetas a honorarios, facturables por hora o según el alcance del encargo. La eventual admisión de una solicitud dentro del Programa Pro Bono se rige por su Reglamento y está limitada a orientación jurídica inicial de carácter técnico y documental.'
                         : 'Private professional consultations are subject to fees, billable hourly or according to the scope of the engagement. The eventual admission of an application within the Pro Bono Program is governed by its Regulations and is limited to initial technical and documentary legal guidance.'}
                     </p>
-                    <p className="mb-0 text-muted">
+                    <p className="mb-0" style={{ color: 'var(--text-main, #1f2937)' }}>
                       {isEs
                         ? 'Las solicitudes Pro Bono no incluyen litigación, audiencias, comparecencias, representación judicial, patrocinio ni seguimiento procesal. En asuntos vinculados con una denuncia penal, cualquier orientación o apoyo documental estará sujeto al alcance definido por la firma y, cuando corresponda, a un máximo de dos (2) folios. Las actuaciones de representación privada requieren un poder de representación previamente analizado y redactado para el caso concreto.'
                         : 'Pro Bono applications do not include litigation, hearings, appearances, legal representation, courtroom advocacy, or procedural monitoring. For matters involving a criminal complaint, any guidance or documentary support will be subject to the scope defined by the firm and, where applicable, to a maximum of two (2) pages. Private representation matters require a power of attorney previously reviewed and drafted for the specific matter.'}
