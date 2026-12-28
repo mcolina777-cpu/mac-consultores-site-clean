@@ -709,26 +709,26 @@
       "h1": "Legal Alliance Model",
       "subtitle": "Professional cooperation founded on trust, clear scope definition, and non-interference.",
       "intro": {
-        "p1": "An effective international alliance extends beyond hiring legal services in another jurisdiction. It requires a structured cooperation model where each legal team clearly understands its specific scope, role, and professional responsibility.",
+        "p1": "An effective international alliance extends beyond hiring legal services in another jurisdiction. It requires a structured cooperation model where each legal team clearly understands its specific scope, role and professional responsibility, and where communications, deliverables and the limits of each intervention are defined from the outset.",
         "p2": "The legal alliance model at Mac Consultores Jurídicos & Asociados is designed so that the international firm maintains full strategic direction and client relationship, while our firm delivers specialized Local Counsel services in Venezuela under agreed parameters."
       },
       "when_we_intervene": {
         "title": "How the partnership operates",
         "items": [
-          "01 — Cooperation request: The international firm presents the matter and shares essential background documentation.",
-          "02 — Scope determination: Specific requirements are defined: statutory research, expert opinions, due diligence, corporate risk audits, or procedural support.",
-          "03 — Conflicts & independence review: Rigorous assessment of potential conflicts of interest and conditions ensuring technical independence prior to engagement.",
-          "04 — Engagement proposal: Formal definition of deliverables, timelines, methodology, communication channels, and fee structure.",
-          "05 — Execution & communication: Performance of agreed legal work with continuous updates through designated protocols.",
-          "06 — Delivery & closing: Substantive reports and documentation delivered to the lead firm, clearly delineating local legal findings from cross-border strategic matters."
+          "01 — Cooperation request: The international firm presents the matter and shares the essential information and documentation available, indicating the jurisdiction, the parties involved, the stage of the matter and the relevant deadlines, subject to applicable confidentiality conditions.",
+          "02 — Scope determination: The firms identify exactly what is required from Local Counsel: legal research, legal opinion, document review, risk analysis, procedural assistance or institutional coordination, and which matters fall outside the engagement.",
+          "03 — Conflicts & independence review: Before accepting an engagement, the firm assesses potential conflicts of interest and the conditions needed to preserve professional independence. If those conditions cannot be ensured, the firm may decline or limit its involvement.",
+          "04 — Engagement proposal: The scope, methodology, deliverables, timelines, responsibilities, communication channels and fee structure are set out in writing before any work begins.",
+          "05 — Execution & communication: The agreed work is carried out with professional communication to the instructing firm under the defined protocol, with timely notice of any circumstance that may affect scope or timelines.",
+          "06 — Delivery & closing: Findings, reports and documents are delivered to the instructing firm, clearly delineating the matters handled by Local Counsel from those that remain the responsibility of the international firm, and the close of the engagement is documented."
         ]
       },
       "approach": {
         "title": "Core principles of cooperation",
-        "p1": "Confidentiality: Strict safeguarding of all shared information under applicable statutory and professional standards.",
-        "p2": "Independence & Non-interference: Technical autonomy is preserved, ensuring our support never displaces or interferes with the international firm's client relationship.",
-        "p3": "Transparency & Specialization: Clearly defined scopes, fees, and timelines, assessing each case based on technical complexity.",
-        "p4": "Beyond traditional correspondence: We build long-term legal cooperation relationships where international firms rely on predictable, solvent, and structured legal capability in Venezuela."
+        "p1": "Confidentiality: Safeguarding of all information received under applicable professional and legal obligations, with access limited to those involved in the engagement and use solely for the agreed purposes.",
+        "p2": "Independence & non-interference: Each firm retains technical autonomy over its own matters, and the cooperation does not alter the international firm's professional relationship with its client. Mac Consultores does not assume representation of the end client unless expressly agreed in writing.",
+        "p3": "Transparency & specialization: Scope, fees and timelines are defined in advance, and each matter is assessed according to its nature and complexity, with the appropriate specialist assigned.",
+        "p4": "Beyond traditional correspondence: Our approach goes beyond the traditional correspondent-counsel model. We build long-term legal cooperation relationships so that international firms can rely on a dependable, predictable and technically sound local legal capability in Venezuela, with each engagement defined and agreed individually."
       }
     },
     "contactBox": {
