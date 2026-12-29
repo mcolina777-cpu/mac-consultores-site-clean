@@ -164,8 +164,8 @@ export default async function EjercicioForensePage({ params }: { params: Promise
               style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}
             >
               {isEs
-                ? 'La firma actúa con solvencia en la articulación con despachos internacionales y asesores corporativos que requieren un Local Counsel riguroso, confiable y con capacidad de respuesta técnica inmediata en territorio venezolano.'
-                : 'The firm regularly collaborates with international law firms and corporate counsel requiring a rigorous, reliable Local Counsel with immediate technical responsiveness within Venezuelan jurisdiction.'}
+                ? 'La firma actúa con solvencia en la articulación con despachos internacionales y asesores corporativos que requieren un Local Counsel riguroso, confiable y con capacidad de respuesta técnica oportuna en territorio venezolano.'
+                : 'The firm regularly collaborates with international law firms and corporate counsel requiring a rigorous, reliable Local Counsel with timely technical responsiveness within Venezuelan jurisdiction.'}
             </p>
           </div>
         </div>
@@ -210,8 +210,8 @@ export default async function EjercicioForensePage({ params }: { params: Promise
                 {isEs ? 'CONTACTAR A LA FIRMA' : 'CONTACT THE FIRM'}
               </Link>
 
-              <Link href={getRoute(locale, 'about')} className="btn btn-secondary">
-                {isEs ? '← VOLVER A LA FIRMA' : '← BACK TO THE FIRM'}
+              <Link href={getRoute(locale, 'ourCeo')} className="btn btn-secondary">
+                {isEs ? '← VOLVER AL DIRECTOR GENERAL' : '← BACK TO MANAGING DIRECTOR'}
               </Link>
             </div>
           </div>

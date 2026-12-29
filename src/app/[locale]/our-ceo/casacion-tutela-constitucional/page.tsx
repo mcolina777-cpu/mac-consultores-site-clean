@@ -157,7 +157,7 @@ export default async function CasacionTutelaPage({ params }: { params: Promise<{
             >
               {isEs
                 ? 'La formalización de recursos extraordinarios ante el Tribunal Supremo de Justicia exige un control previo y exhaustivo de viabilidad técnica.'
-                : 'Pursuing extraordinary remedies before the Supreme Court demands prior viability screening.'}
+                : 'Pursuing extraordinary remedies before the Supreme Tribunal of Justice (TSJ) demands prior viability screening.'}
             </p>
             <p
               className="text-left max-w-100 mb-1-5rem"
@@ -210,8 +210,8 @@ export default async function CasacionTutelaPage({ params }: { params: Promise<{
                 {isEs ? 'CONTACTAR A LA FIRMA' : 'CONTACT THE FIRM'}
               </Link>
 
-              <Link href={getRoute(locale, 'about')} className="btn btn-secondary">
-                {isEs ? '← VOLVER A LA FIRMA' : '← BACK TO THE FIRM'}
+              <Link href={getRoute(locale, 'ourCeo')} className="btn btn-secondary">
+                {isEs ? '← VOLVER AL DIRECTOR GENERAL' : '← BACK TO MANAGING DIRECTOR'}
               </Link>
             </div>
           </div>

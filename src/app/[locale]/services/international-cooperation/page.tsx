@@ -99,7 +99,7 @@ export default async function ColaboracionInternacional({ params }: { params: Pr
             className="mb-2-5rem"
             style={{
               paddingLeft: '1.25rem',
-              borderLeft: '2px solid var(--accent, #990000)',
+              borderLeft: '2px solid var(--accent, #D4AF37)',
             }}
           >
             <span

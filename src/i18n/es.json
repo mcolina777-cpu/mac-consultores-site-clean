@@ -243,7 +243,7 @@
       "title": "Despliegue operativo y alcance de práctica",
       "card_1_tag": "01 · CAPACIDADES FORENSES",
       "card_1_title": "Defensa Penal y Litigio Constitucional",
-      "card_1_desc": "Litigio penal corporativo, delitos económicos, tutela de derechos fundamentales y recursos extraordinarios de casación ante el Tribunal Supremo de Justicia.",
+      "card_1_desc": "Litigio penal corporativo, delitos económicos, tutela de derechos fundamentales y recursos extraordinarios de casación ante el Tribunal Supremo de Justicia, sujetos a examen previo de admisibilidad.",
       "card_1_link": "Ver áreas de práctica →",
       "card_2_tag": "02 · ASUNTOS TRANSFRONTERIZOS",
       "card_2_title": "Internacional · Representación Jurídica en Venezuela",
@@ -653,12 +653,12 @@
       }
     },
     "landing_t1": {
-      "h1": "Local Counsel for Venezuela",
+      "h1": "Local Counsel en Venezuela",
       "subtitle": "Un punto de apoyo jurídico dentro de Venezuela para firmas y corporaciones internacionales.",
       "intro": {
         "p1": "La participación de una firma local puede resultar determinante cuando una operación, procedimiento o relación jurídica desarrollada internacionalmente presenta elementos vinculados con Venezuela.",
         "p2": "El conocimiento de la legislación venezolana constituye solo una parte de la ecuación. La adecuada comprensión de un asunto puede requerir analizar simultáneamente legislación, jurisprudencia, criterios institucionales, procedimientos, documentación, competencias de las autoridades y condiciones prácticas de ejecución.",
-        "p3": "Mac Consultores Jurídicos & Asociados interviene como Local Counsel for Venezuela cuando una firma internacional necesita incorporar conocimiento jurídico venezolano a un asunto que dirige o coordina desde otra jurisdicción.",
+        "p3": "Mac Consultores Jurídicos & Asociados interviene como Local Counsel en Venezuela cuando una firma internacional necesita incorporar conocimiento jurídico venezolano a un asunto que dirige o coordina desde otra jurisdicción.",
         "p4": "La intervención se define caso por caso y puede comprender investigación jurídica, análisis normativo y jurisprudencial, elaboración de informes, revisión documental, identificación de riesgos, coordinación institucional o asistencia jurídica local, según la naturaleza del encargo y las competencias profesionales aplicables."
       },
       "when_we_intervene": {
@@ -718,7 +718,7 @@
       "subtitle": "Cooperación profesional basada en confianza, delimitación y no interferencia.",
       "intro": {
         "p1": "Una alianza internacional eficaz no consiste simplemente en contratar servicios jurídicos en otro país. Requiere establecer una estructura de cooperación en la que cada profesional conozca exactamente su función, responsabilidad y ámbito de actuación, y en la que las comunicaciones, los entregables y los límites de cada intervención estén definidos desde el inicio.",
-        "p2": "El modelo de alianza jurídica de Mac Consultores Jurídicos & Asociados está diseñado para que la firma internacional mantenga la relación y dirección estratégica de su cliente, mientras nuestra firma interviene como Local Counsel for Venezuela dentro del alcance específicamente acordado."
+        "p2": "El modelo de alianza jurídica de Mac Consultores Jurídicos & Asociados está diseñado para que la firma internacional mantenga la relación y dirección estratégica de su cliente, mientras nuestra firma interviene como Local Counsel en Venezuela dentro del alcance específicamente acordado."
       },
       "when_we_intervene": {
         "title": "Así funciona la alianza",
@@ -1155,12 +1155,12 @@
     "anticipation": {
       "title": "Anticipación y formulación de escenarios",
       "p1": "Los asuntos sensibles no se gestionan reaccionando tardíamente ante cada actuación de la contraparte. Nuestra metodología formula escenarios anticipatorios: ¿Qué decisiones podría adoptar la autoridad?, ¿Qué elementos de convicción pueden surgir? y ¿Cuáles son los riesgos inherentes a cada alternativa procesal?",
-      "p2": "La anticipación permite estructurar respuestas técnicas antes de que el escenario se materialice, garantizando que la defensa mantenga en todo momento la iniciativa procesal."
+      "p2": "La anticipación permite estructurar respuestas técnicas antes de que el escenario se materialice, procurando que la defensa mantenga la iniciativa procesal en cada etapa."
     },
     "approach": {
       "title": "Estrategia, prueba y protección integral",
       "p1": "En litigios complejos, la defensa eficaz exige articular tres objetivos inseparables: proteger la posición jurídica del cliente, asegurar la prueba relevante y tomar decisiones sustentadas en información técnica completa.",
-      "p2": "No existen fórmulas universales para asuntos sensibles: cada caso exige una estrategia procesalmente coherente, jurídicamente fundada y probatoriamente blindada."
+      "p2": "No existen fórmulas universales para asuntos sensibles: cada caso exige una estrategia procesalmente coherente, jurídicamente fundada y probatoriamente sólida."
     }
   },
   "blog": {
@@ -1359,12 +1359,12 @@
     "subtitle": "Acceso responsable a la orientación jurídica técnica.",
     "intro": "Compromiso institucional de Mac Consultores Jurídicos & Asociados con la justicia y la responsabilidad profesional.",
     "p1": "El Programa Pro Bono de la firma constituye una iniciativa orientada a facilitar una primera orientación jurídica técnica a personas que requieran apoyo para comprender la dimensión legal de una situación concreta. Entendemos el trabajo pro bono como un deber deontológico y no como un servicio comercial gratuito.",
-    "p2": "Atendemos entre UNO (1) y DOS (2) casos mensuales mediante una intervención estrictamente documental y orientativa. El programa no comprende litigación, comparecencia ante tribunales ni patrocinio judicial continuado, focalizándose en el análisis preliminar de viabilidad y derechos.",
+    "p2": "Según disponibilidad operativa, atendemos un cupo de entre UNO (1) y DOS (2) casos mensuales mediante una intervención estrictamente documental y orientativa. El programa no comprende litigación, comparecencia ante tribunales ni patrocinio judicial continuado, focalizándose en el análisis preliminar de viabilidad y derechos.",
     "p3": "Para denuncias penales rige un límite estricto de DOS (2) folios. Toda postulación es evaluada individualmente bajo rigurosos criterios de compatibilidad temática, capacidad operativa e inexistencia de conflictos de interés.",
     "reglamento_section_title": "Normativa y Condiciones del Programa",
     "reglamento_oficial_title": "Consultar Reglamento Oficial del Programa Pro Bono →",
     "reglamento_oficial_desc": "Condiciones institucionales, principios rectores, exclusión de litigación, límite de folios y procedimiento de admisión.",
-    "commitment_badge": "UNO O DOS CASOS AL MES · INTERVENCIÓN CONCRETA · COMPROMISO ÉTICO",
+    "commitment_badge": "CUPO DE UNO O DOS CASOS AL MES (SEGÚN DISPONIBILIDAD) · INTERVENCIÓN CONCRETA · COMPROMISO ÉTICO",
     "form_title": "Solicitud de Orientación Pro Bono",
     "form_desc": "Complete el formulario para que evaluemos la compatibilidad preliminar de su caso con el programa.",
     "form_nombre_label": "Nombre completo",

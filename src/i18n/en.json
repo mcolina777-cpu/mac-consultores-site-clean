@@ -183,7 +183,7 @@
       "tag": "PRACTICE MODEL",
       "title": "The Boutique Model: Depth of Technical Analysis Over Mass Volume",
       "p1": "We operate deliberately as a boutique law firm. Rather than pursuing high-volume caseloads, we consciously restrict our engagements to devote exhaustive doctrinal analysis and direct evidentiary immersion to every controversy.",
-      "p2": "Every matter is conducted under the direct supervision and strategic judgment of senior counsel, with technical oversight tailored to its complexity. This structure preserves analytical depth, procedural discipline, and continuous communication with the client."
+      "p2": "Every matter is conducted under the direct supervision of our professional leadership, with technical oversight tailored to its complexity. This structure preserves analytical depth, procedural discipline, and continuous communication with the client."
     },
     "intake": {
       "tag": "INTAKE CRITERIA",
@@ -207,7 +207,7 @@
       "phase_3_tag": "PHASE 03",
       "phase_3_title": "Strategic Advocacy and Litigation Scenarios",
       "phase_3_subtitle": "Procedural risk anticipation, urgent relief, and constitutional protection.",
-      "phase_3_desc": "In high-stakes legal disputes, we deploy immediate technical responses to corporate investigations, injunctive measures, and complex procedural contingencies. We structure anticipatory scenarios to maintain procedural initiative, preserve critical evidence, and protect constitutional safeguards through disciplined litigation practice.",
+      "phase_3_desc": "We deploy immediate technical responses to corporate investigations, injunctive measures, and complex procedural contingencies. We structure anticipatory scenarios to maintain procedural initiative, preserve critical evidence, and protect constitutional safeguards through disciplined litigation practice.",
       "phase_3_link": "View Litigation and Advocacy Scenarios →"
     },
     "principles": {
@@ -243,7 +243,7 @@
       "title": "Operational Reach and Practice Scope",
       "card_1_tag": "01 · LITIGATION CAPACITIES",
       "card_1_title": "Criminal Defense & Constitutional Litigation",
-      "card_1_desc": "Corporate criminal defense, economic crimes, fundamental rights protection, and extraordinary cassation appeals before the Supreme Tribunal of Justice.",
+      "card_1_desc": "Corporate criminal defense, economic crimes, fundamental rights protection, and extraordinary cassation appeals before the Supreme Tribunal of Justice, subject to a prior admissibility review.",
       "card_1_link": "View practice areas →",
       "card_2_tag": "02 · CROSS-BORDER MATTERS",
       "card_2_title": "International · Legal Representation in Venezuela",
@@ -309,7 +309,7 @@
         "number": "03",
         "tag": "TSJ / SUPREME COURT",
         "title": "Cassation & Constitutional Protection",
-        "desc": "His practice includes drafting and litigating cassation appeals before the Supreme Tribunal of Justice and constitutional amparo actions. Each case is examined according to its facts, the rulings challenged, the relevant legal framework, and any compromised constitutional guarantees.",
+        "desc": "His practice includes preparing cassation appeals before the Supreme Tribunal of Justice and constitutional amparo actions. Each case is examined according to its facts, the rulings challenged, the relevant legal framework, and any compromised constitutional guarantees.",
         "link": "View cassation and constitutional protection →"
       }
     },
@@ -1104,7 +1104,7 @@
     "subtitle": "Preliminary factual, evidentiary, and procedural evaluation for responsible legal action.",
     "intro": {
       "p1": "Specialized legal practice requires understanding that not every legally relevant problem must necessarily become a lawsuit, nor does every client claim have the necessary conditions to sustain effective judicial action.",
-      "p2": "At Mac Consultores Jurídicos & Asociados, accepting a matter begins with a preliminary evaluation aimed at determining its legal, evidentiary, and procedural viability. The objective is not simply to identify a possible action, but to establish if there are sufficient grounds to exercise it responsibly, what its real chances of success are, and what risks may arise from its promotion.",
+      "p2": "At Mac Consultores Jurídicos & Asociados, accepting a matter begins with a preliminary evaluation aimed at determining its legal, evidentiary, and procedural viability. The objective is not simply to identify a possible action, but to establish if there are sufficient grounds to exercise it responsibly, what its real prospects of success are, and what risks may arise from its promotion.",
       "p3": "This methodology is particularly relevant in criminal, criminal procedural, and constitutional matters, where a prematurely adopted decision can produce consequences that are difficult to reverse. The existence of a conflict, complaint, or investigation does not by itself determine the convenience of initiating legal action: it is essential to examine the problem from a comprehensive perspective."
     },
     "methodology": {
@@ -1155,12 +1155,12 @@
     "anticipation": {
       "title": "Anticipation and formulation of scenarios",
       "p1": "Sensitive matters are not managed by reacting late to every move by the opposing party. Our methodology formulates anticipatory scenarios: What decisions could the authority adopt? What elements of conviction could arise? And what are the inherent risks of each procedural alternative?",
-      "p2": "Anticipation makes it possible to structure technical responses before the scenario materializes, ensuring that the defense maintains procedural initiative at all times."
+      "p2": "Anticipation makes it possible to structure technical responses before the scenario materializes, seeking to ensure that the defense maintains procedural initiative at each stage."
     },
     "approach": {
       "title": "Strategy, evidence, and comprehensive protection",
       "p1": "In complex litigation, effective defense requires articulating three inseparable objectives: protecting the client's legal position, securing relevant evidence, and making decisions based on complete technical information.",
-      "p2": "There are no universal formulas for sensitive matters: each case requires a procedurally coherent, legally founded, and evidentiarily airtight strategy."
+      "p2": "There are no universal formulas for sensitive matters: each case requires a procedurally coherent, legally founded, and evidentiarily sound strategy."
     }
   },
   "blog": {
@@ -1359,12 +1359,12 @@
     "subtitle": "Responsible access to technical legal guidance.",
     "intro": "Institutional commitment of Mac Consultores Jurídicos & Asociados to justice and professional responsibility.",
     "p1": "The firm's Pro Bono Program is an initiative aimed at providing preliminary technical legal guidance to individuals who require assistance in understanding the legal dimensions of a specific situation. We understand pro bono work as a deontological duty, not as a free commercial service.",
-    "p2": "We handle between ONE (1) and TWO (2) cases per month through strictly documentary and advisory intervention. The program does not include litigation, court appearances, or continuous legal representation, focusing on the preliminary analysis of legal viability and rights.",
+    "p2": "Subject to operational availability, we handle a quota of between ONE (1) and TWO (2) cases per month through strictly documentary and advisory intervention. The program does not include litigation, court appearances, or continuous legal representation, focusing on the preliminary analysis of legal viability and rights.",
     "p3": "For criminal complaints, a strict limit of TWO (2) pages applies. Every application is evaluated individually under rigorous criteria of subject matter alignment, operational capacity, and absence of conflicts of interest.",
     "reglamento_section_title": "Program Terms & Official Guidelines",
     "reglamento_oficial_title": "Review Official Pro Bono Program Guidelines →",
     "reglamento_oficial_desc": "Institutional terms, governing principles, litigation exclusion, page limits, and admission procedures.",
-    "commitment_badge": "ONE OR TWO CASES PER MONTH · TARGETED INTERVENTION · ETHICAL COMMITMENT",
+    "commitment_badge": "QUOTA OF ONE OR TWO CASES PER MONTH (SUBJECT TO AVAILABILITY) · TARGETED INTERVENTION · ETHICAL COMMITMENT",
     "form_title": "Application for Pro Bono Guidance",
     "form_desc": "Complete the form so we can evaluate the preliminary compatibility of your case with the program.",
     "form_nombre_label": "Full Name",
@@ -2434,7 +2434,7 @@
       {
         "num": "ARTICLE 3",
         "title": "MONTHLY QUOTA",
-        "content": "The firm will handle one (1) to two (2) cases per month, subject to operational availability and qualifying matters."
+        "content": "The firm will handle one (1) to two (2) cases per month, subject to operational availability and qualifying matters. The actual number may be lower when there are no compatible applications or when operational circumstances advise against new admissions."
       },
       {
         "num": "ARTICLE 4",
@@ -2494,12 +2494,12 @@
       {
         "num": "ARTICLE 15",
         "title": "NO GUARANTEE OF OUTCOME",
-        "content": "Guidance constitutes a limited professional assessment and does not guarantee results before courts or public authorities."
+        "content": "Guidance constitutes a limited professional assessment and does not guarantee results before courts or public authorities. Any decisions made by the applicant are their sole responsibility."
       },
       {
         "num": "ARTICLE 16",
         "title": "PROGRAM AMENDMENTS",
-        "content": "The firm reserves the right to modify, suspend, or terminate the program as institutional requirements dictate."
+        "content": "The firm reserves the right to modify, temporarily suspend, or terminate the program as institutional requirements dictate."
       },
       {
         "num": "ARTICLE 17",

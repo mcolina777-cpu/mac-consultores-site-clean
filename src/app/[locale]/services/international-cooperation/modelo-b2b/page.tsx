@@ -169,7 +169,7 @@ export default async function ModeloB2BPage({ params }: { params: Promise<{ loca
                   backgroundColor: 'rgba(0,0,0,0.02)',
                   borderRadius: '6px',
                   border: '1px solid var(--border-color, #e5e7eb)',
-                  borderLeft: '4px solid var(--color-primary, #002845)',
+                  borderLeft: '4px solid var(--color-primary, #003865)',
                   lineHeight: '1.6',
                 }}
               >

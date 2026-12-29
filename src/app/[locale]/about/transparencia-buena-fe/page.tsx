@@ -98,7 +98,7 @@ export default async function TransparenciaBuenaFePage({ params }: { params: Pro
               }}
             >
               {isEs
-                ? 'El cliente debe conocer, dentro de lo razonablemente posible, qué servicio se prestará, cuál será su alcance, qué información se necesita, cuáles son los riesgos, qué responsabilidades corresponden a cada parte y bajo qué condiciones se desarrollará la relación.'
+                ? 'El cliente debe conocer, dentro de lo razonablemente posible, qué servicio se prestará, cuál será su alcance, qué información se necesita, cuáles son los riesgos, qué responsabilidades corresponden a cada parte y bajo qué condiciones se desarrollará la relación.'
                 : 'The client must know, within what is reasonably possible, what service will be provided, what its scope will be, what information is needed, what the risks are, what responsibilities belong to each party, and under what conditions the relationship will develop.'}
             </p>
           </div>
@@ -465,7 +465,7 @@ export default async function TransparenciaBuenaFePage({ params }: { params: Pro
             >
               {isEs
                 ? 'Mac Consultores Jurídicos & Asociados promueve relaciones profesionales definidas por la transparencia, la buena fe y una comunicación responsable durante cada etapa del asunto.'
-                : 'Mac Consultores Jurídicos & Associates promotes professional relationships defined by transparency, good faith, and responsible communication throughout every stage of a matter.'}
+                : 'Mac Consultores Jurídicos & Asociados promotes professional relationships defined by transparency, good faith, and responsible communication throughout every stage of a matter.'}
             </p>
 
             <div

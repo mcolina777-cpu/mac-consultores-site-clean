@@ -210,8 +210,8 @@ export default async function NivelAcademicoDocenciaPage({ params }: { params: P
                 {isEs ? 'CONTACTAR A LA FIRMA' : 'CONTACT THE FIRM'}
               </Link>
 
-              <Link href={getRoute(locale, 'about')} className="btn btn-secondary">
-                {isEs ? '← VOLVER A LA FIRMA' : '← BACK TO THE FIRM'}
+              <Link href={getRoute(locale, 'ourCeo')} className="btn btn-secondary">
+                {isEs ? '← VOLVER AL DIRECTOR GENERAL' : '← BACK TO MANAGING DIRECTOR'}
               </Link>
             </div>
           </div>

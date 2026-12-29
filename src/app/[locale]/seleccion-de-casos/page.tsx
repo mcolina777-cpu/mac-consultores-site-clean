@@ -123,8 +123,8 @@ export default async function SeleccionDeCasos({ params }: Props) {
             </h2>
             <p className="max-w-800 mx-auto mb-2rem text-muted" style={{ lineHeight: 1.6, fontSize: '0.95rem' }}>
               {isEs
-                ? 'Evaluamos rigurosamente cada caso antes de asumir el mandato procesal, garantizando solvencia jurídica, dedicación exclusiva y dirección forense personalizada.'
-                : 'We rigorously evaluate each case before accepting legal representation, ensuring legal soundness, dedicated focus, and customized forensic counsel.'}
+                ? 'Evaluamos rigurosamente cada caso antes de asumir el mandato procesal, con solvencia jurídica, dedicación profesional y dirección forense personalizada.'
+                : 'We rigorously evaluate each case before accepting legal representation, with legal soundness, professional dedication, and customized forensic counsel.'}
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link href={getRoute(locale, "contact")} className="btn btn-primary">

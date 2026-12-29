@@ -153,7 +153,7 @@ export default async function ProBonoPenal({ params }: { params: Promise<{ local
                 backgroundColor: '#ffffff',
                 borderRadius: '6px',
                 border: '1px solid var(--border-color, #e5e7eb)',
-                borderLeft: '4px solid var(--color-primary, #1e3a8a)',
+                borderLeft: '4px solid var(--color-primary, #003865)',
               }}
             >
               <h3
