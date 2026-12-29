@@ -235,7 +235,6 @@
     },
     "director_bridge": {
       "tag": "DIRECCIÓN GENERAL",
-      "title": "Liderazgo procesal y supervisión directa de cada mandato",
       "quote": "Dirección directa en asuntos penales y constitucionales.",
       "desc": "Los asuntos que asume la firma se trabajan bajo la dirección del Dr. Marco A. Colina G., con análisis jurídico, preparación procesal y seguimiento de cada etapa.",
       "btn": "CONOCER AL DIRECTOR GENERAL →"
@@ -1129,13 +1128,6 @@
       "p3": "Nuestra función consiste en proporcionar al cliente una evaluación técnicamente fundada sobre qué puede hacerse, qué no resulta aconsejable hacer y qué condiciones deben cumplirse para avanzar.",
       "p4": "Porque una estrategia jurídica sólida no comienza presentando una demanda o una denuncia: comienza determinando si existe realmente un caso que pueda ser defendido."
     }
-  },
-  "strategy_case_selection": {
-    "title": "Selección de casos | Mac Consultores",
-    "h1": "Selección de casos: evaluación de viabilidad jurídica",
-    "p1": "En Mac Consultores Jurídicos & Asociados entendemos que una asesoría responsable comienza con una evaluación seria del asunto. Antes de definir una estrategia, examinamos los antecedentes disponibles, el marco jurídico aplicable, los riesgos, las alternativas y la información que debe ser precisada.",
-    "p2": "Cada consulta se estudia de manera individual. Valoramos los hechos expuestos, la documentación disponible, los plazos relevantes, la competencia de las autoridades y las posibles vías de actuación. Este análisis permite determinar si el asunto requiere una intervención inmediata, información adicional o una estrategia jurídica específica.",
-    "p3": "La evaluación preliminar tiene carácter orientador y no sustituye el estudio integral del expediente ni constituye garantía sobre el resultado de un procedimiento. Su propósito es ofrecer una orientación jurídica responsable sobre las posibilidades, limitaciones y pasos iniciales que conviene considerar."
   },
   "landing_estrategia_escenarios": {
     "tag": "ESTRATEGIA PROCESAL",

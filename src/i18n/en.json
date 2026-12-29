@@ -235,7 +235,6 @@
     },
     "director_bridge": {
       "tag": "MANAGING DIRECTOR",
-      "title": "Litigation Leadership and Direct Oversight of Every Matter",
       "quote": "Direct leadership in criminal and constitutional matters.",
       "desc": "The matters accepted by the firm are handled under the direction of Dr. Marco A. Colina G., with legal analysis, procedural preparation, and direct oversight at every stage.",
       "btn": "MEET THE MANAGING DIRECTOR →"
@@ -1020,7 +1019,7 @@
       "international": {
         "tag": "03 · CROSS-BORDER MATTERS",
         "title": "Legal Representation in Venezuela",
-        "desc": "Acting on behalf of non-resident companies, individuals, and their assets, with matters, operations, or interests in Venezuela.",
+        "desc": "Acting on behalf of non-resident companies, individuals and asset holdings with matters, operations, or interests in Venezuela.",
         "link": "International services →"
       },
       "alliances": {
@@ -1129,13 +1128,6 @@
       "p3": "Our function is to provide the client with a technically founded evaluation of what can be done, what is not advisable to do, and what conditions must be met to move forward.",
       "p4": "Because a solid legal strategy does not begin by filing a lawsuit or a complaint: it begins by determining if there is really a case that can be defended."
     }
-  },
-  "strategy_case_selection": {
-    "title": "Case Selection | Mac Consultores",
-    "h1": "Case Selection: Legal Viability Assessment",
-    "p1": "At Mac Consultores Jurídicos & Asociados, we understand that responsible legal advice begins with a careful assessment of the matter. Before defining a strategy, we examine the available background, the applicable legal framework, the risks, the alternatives, and the information that needs to be clarified.",
-    "p2": "Each consultation is assessed individually. We consider the facts presented, the available documentation, relevant deadlines, the jurisdiction of the authorities involved, and the possible courses of action. This assessment helps determine whether the matter requires immediate action, additional information, or a specific legal strategy.",
-    "p3": "The preliminary assessment is intended as guidance only. It does not replace a comprehensive review of the case file and does not guarantee the outcome of any proceeding. Its purpose is to provide responsible legal guidance on the possibilities, limitations, and initial steps that may be appropriate."
   },
   "landing_estrategia_escenarios": {
     "tag": "PROCEDURAL STRATEGY",
