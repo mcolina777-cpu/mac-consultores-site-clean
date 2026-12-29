@@ -26,22 +26,31 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
-export const metadata: Metadata = {
-  metadataBase: new URL(BASE_URL),
-  title: "Mac Consultores Jurídicos & Asociados | Excelencia Legal",
-  description: "Firma boutique en Caracas especializada en litigio penal de alta complejidad, derecho constitucional y compliance corporativo preventivo.",
-  manifest: "/site.webmanifest",
-  icons: {
-    icon: [
-      { url: "/favicon.ico", type: "image/x-icon" },
-      { url: "/assets/mac/favicon-32x32.png", sizes: "32x32", type: "image/png" },
-      { url: "/assets/mac/mac-icon-192.png", sizes: "192x192", type: "image/png" },
-    ],
-    apple: [
-      { url: "/assets/mac/apple-touch-icon.png" },
-    ],
-  },
-};
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const dict = await getDictionary(locale);
+
+  return {
+    metadataBase: new URL(BASE_URL),
+    title: dict?.home?.meta_title,
+    description: dict?.home?.meta_description,
+    manifest: "/site.webmanifest",
+    icons: {
+      icon: [
+        { url: "/favicon.ico", type: "image/x-icon" },
+        { url: "/assets/mac/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+        { url: "/assets/mac/mac-icon-192.png", sizes: "192x192", type: "image/png" },
+      ],
+      apple: [
+        { url: "/assets/mac/apple-touch-icon.png" },
+      ],
+    },
+  };
+}
 
 export function generateStaticParams() {
   return [{ locale: 'es' }, { locale: 'en' }];

@@ -1,6 +1,7 @@
 import React from "react";
 import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
+import { CONTACT_EMAIL } from "@/lib/constants";
 import InstitutionalClosingCard from "@/components/InstitutionalClosingCard";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -105,7 +106,7 @@ export default async function Privacidad({ params }: { params: Promise<{ locale:
           title={closingCard.title}
           description={closingCard.description}
           primaryActionLabel={closingCard.primary_action}
-          primaryActionHref={`mailto:infomacconsul@gmail.com?subject=${encodeURIComponent(locale === "en" ? "Privacy and Data Protection Inquiry" : "Consulta sobre Privacidad y Protección de Datos")}`}
+          primaryActionHref={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(locale === "en" ? "Privacy and Data Protection Inquiry" : "Consulta sobre Privacidad y Protección de Datos")}`}
           secondaryActionLabel={closingCard.secondary_action}
           secondaryActionHref={getRoute(locale, "legalNotice")}
           variant="legal"

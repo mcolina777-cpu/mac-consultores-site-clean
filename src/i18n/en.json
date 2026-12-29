@@ -88,7 +88,7 @@
     "notice": {
       "subtitle": "Terms of Use and Legal Information",
       "sec1_title": "1. Website Ownership and Terms of Use",
-      "sec1_desc": "This website is owned by Mac Consultores Jurídicos & Asociados. Its primary purpose is to provide general information about our legal services, professional team, and areas of practice. Accessing and using the site grants you user status and implies acceptance of these conditions. For any questions, please contact us through our official channels.",
+      "sec1_desc": "This website is owned by Mac Consultores Jurídicos & Asociados (RIF: J-40244634-9). Its primary purpose is to provide general information about our legal services, professional team, and areas of practice. Accessing and using the site grants you user status and implies acceptance of these conditions. For any questions, please contact us through our official channels.",
       "sec2_title": "2. No Individual Legal Advice",
       "sec2_desc": "The content of this website is general and informational in nature and does not, under any circumstances, constitute legal, tax, or professional advice. Reading or receiving it does not create an attorney-client relationship between the user and the firm. We recommend seeking appropriate legal advice before making decisions on any legal matter.",
       "sec3_title": "3. Intellectual and Industrial Property",
@@ -209,7 +209,7 @@
       "phase_3_tag": "PHASE 03",
       "phase_3_title": "Strategic Advocacy and Litigation Scenarios",
       "phase_3_subtitle": "Procedural risk anticipation, urgent relief, and constitutional protection.",
-      "phase_3_desc": "We deploy immediate technical responses to corporate investigations, injunctive measures, and complex procedural contingencies. We structure anticipatory scenarios to maintain procedural initiative, preserve critical evidence, and protect constitutional safeguards through disciplined litigation practice.",
+      "phase_3_desc": "We deploy timely technical responses to corporate investigations, injunctive measures, and complex procedural contingencies. We structure anticipatory scenarios to maintain procedural initiative, preserve critical evidence, and protect constitutional safeguards through disciplined litigation practice.",
       "phase_3_link": "View Litigation and Advocacy Scenarios →"
     },
     "principles": {
@@ -264,11 +264,11 @@
     },
     "editorial": {
       "tag": "INDEPENDENT LEGAL JUDGMENT AND PROFESSIONAL RESPONSIBILITY",
-      "title": "The relationship between the professional engagement, legal judgment and the reasoning underpinning a defence",
+      "title": "The relationship between the professional engagement, legal judgment and the reasoning underpinning a defense",
       "paragraphs": [
         "The principles of independent legal judgment, diligence, transparency and confidentiality presented on this page define complementary dimensions of professional practice. Independence concerns the formation of legal judgment; diligence, the examination and handling of the matter; transparency, communication of its scope and difficulties; and confidentiality, the handling of information received. Together, they explain the relationship between a lawyer’s autonomy of judgment and the responsibility assumed in protecting the interests entrusted to them.",
-        "The professional engagement defines the subject matter of the work, but does not predetermine the conclusions of the analysis. The client’s account provides background information and objectives that must be distinguished from their legal characterisation and the extent to which the relevant facts can be substantiated. Professional loyalty is expressed through the reasoned defence of entrusted interests, not through confirmation of every expectation or adoption of arguments inconsistent with examination of the facts and the law. Explaining a difficulty or identifying a limitation forms part of that relationship of trust.",
-        "The legal position ultimately advanced must be consistent with the background examined, the authorities and sources relied upon, and the scope of the engagement. Its reasoning requires a distinction between factual assertions, supporting evidence and the legal grounds for a claim or opposition. This correspondence between analysis, argument and action gives practical expression to the firm’s institutional perspective: conducting a defence with independent judgment, clarity in dealings with the client and respect for the safeguards and procedures applicable to each matter."
+        "The professional engagement defines the subject matter of the work, but does not predetermine the conclusions of the analysis. The client’s account provides background information and objectives that must be distinguished from their legal characterization and the extent to which the relevant facts can be substantiated. Professional loyalty is expressed through the reasoned defense of entrusted interests, not through confirmation of every expectation or adoption of arguments inconsistent with examination of the facts and the law. Explaining a difficulty or identifying a limitation forms part of that relationship of trust.",
+        "The legal position ultimately advanced must be consistent with the background examined, the authorities and sources relied upon, and the scope of the engagement. Its reasoning requires a distinction between factual assertions, supporting evidence and the legal grounds for a claim or opposition. This correspondence between analysis, argument and action gives practical expression to the firm’s institutional perspective: conducting a defense with independent judgment, clarity in dealings with the client and respect for the safeguards and procedures applicable to each matter."
       ]
     }
   },
@@ -382,7 +382,7 @@
   "breadcrumb": "SERVICES",
   "h1": "Legal Services",
   "intro": {
-    "tag": "Areas of Excellence",
+    "tag": "Practice Areas",
     "h2": "Comprehensive solutions tailored to the most demanding challenges."
   },
   "services": {
@@ -508,9 +508,9 @@
     },
     "editorial": {
       "tag": "SUBSTANTIVE LEGAL ANALYSIS AND PROCEDURAL STRATEGY",
-      "title": "Legal characterisation of facts, risk assessment and available courses of action",
+      "title": "Legal characterization of facts, risk assessment and available courses of action",
       "paragraphs": [
-        "Assessing a legal matter requires identifying the legally relevant facts, determining the applicable legal framework and examining the available documents and evidence. Where criminal, constitutional, property-related or regulatory issues arise together, the requirements of each area must be distinguished without overlooking their possible connections. Legal characterisation therefore provides a starting point for determining which issues require examination and which courses of action warrant consideration.",
+        "Assessing a legal matter requires identifying the legally relevant facts, determining the applicable legal framework and examining the available documents and evidence. Where criminal, constitutional, property-related or regulatory issues arise together, the requirements of each area must be distinguished without overlooking their possible connections. Legal characterization therefore provides a starting point for determining which issues require examination and which courses of action warrant consideration.",
         "The practice areas presented on this page approach these issues from distinct and complementary perspectives. Preventive legal advice, legal defense and the protection of rights serve different purposes. Coordinating them requires attention to both the substantive issues and their procedural dimensions. The appropriateness of a proposed step must be assessed in light of the claim or relief sought, the legal position of those concerned, the background and the circumstances of the particular matter.",
         "Defining a prospective professional engagement requires clarity about its subject matter, scope and purpose. It also requires distinguishing between a consultation, a legal opinion and participation in proceedings. This distinction helps organize the analysis, identify the information required and establish the limits of the requested work, without prejudging its viability or the outcome of a dispute."
       ]
@@ -535,13 +535,13 @@
       "card_1": {
         "tag": "01",
         "title": "Criminal defense and victim representation",
-        "desc": "Design of defense strategies and procedural advocacy in criminal investigations and court proceedings in Venezuela. Legal counsel and victim representation, formal complaint lodgment, and drafting of pleadings for the protection of their rights and interests.",
+        "desc": "Design of defense strategies and procedural advocacy in criminal investigations and court proceedings in Venezuela. Legal counsel and victim representation, filing of formal complaints, and drafting of pleadings for the protection of their rights and interests.",
         "link": "VIEW DETAILS →"
       },
       "card_2": {
         "tag": "02",
         "title": "Corporate criminal strategy in business operations",
-        "desc": "Legal research on criminal law contingencies connected to corporate operations in Venezuela. Preparation of legal opinions and development of prevention and response strategies for companies and governing bodies.",
+        "desc": "Legal research on criminal-law risks connected to corporate operations in Venezuela. Preparation of legal opinions and development of prevention and response strategies for companies and governing bodies.",
         "link": "VIEW DETAILS →"
       },
       "card_3": {
@@ -1057,12 +1057,12 @@
       "cta": "Explore Mac Legal Intelligence"
     },
     "editorial": {
-      "tag": "LEGAL ANALYSIS AND THE DEVELOPMENT OF A DEFENCE",
+      "tag": "LEGAL ANALYSIS AND THE DEVELOPMENT OF A DEFENSE",
       "title": "From defining the legal issue to identifying available courses of action",
       "paragraphs": [
-        "Legal analysis begins by defining the factual circumstances and identifying the questions that require an answer. Establishing a sequence of events is not enough: the alleged facts must be distinguished from the material available to substantiate them, and their relevance to the legal provisions under consideration must be clarified. This provides the basis for an initial legal characterisation, subject to revision as further information becomes available or alternative interpretations are assessed.",
-        "That characterisation helps organise the different dimensions of the matter. The possible criminal implications of conduct, an infringement of a constitutional safeguard and the existence of consequences affecting property or financial interests raise related but distinct issues. Each requires identification of its own legal requirements and a distinction between determining the right or interest at stake and the mechanisms available for its protection. Connections between areas of law therefore require coordinated analysis that preserves their distinct subject matters.",
-        "Identifying available courses of action also requires examining the legal position of the person concerned, the objective pursued and the substantive, procedural and evidentiary requirements of each option. The practice areas and legal content presented on this website follow that sequence: identifying the problem, understanding its connections and recognising the questions that must be resolved before defining a professional engagement. General guidance provides a starting point, not a conclusion that a particular course of action is legally available or appropriate."
+        "Legal analysis begins by defining the factual circumstances and identifying the questions that require an answer. Establishing a sequence of events is not enough: the alleged facts must be distinguished from the material available to substantiate them, and their relevance to the legal provisions under consideration must be clarified. This provides the basis for an initial legal characterization, subject to revision as further information becomes available or alternative interpretations are assessed.",
+        "That characterization helps organize the different dimensions of the matter. The possible criminal implications of conduct, an infringement of a constitutional safeguard and the existence of consequences affecting property or financial interests raise related but distinct issues. Each requires identification of its own legal requirements and a distinction between determining the right or interest at stake and the mechanisms available for its protection. Connections between areas of law therefore require coordinated analysis that preserves their distinct subject matters.",
+        "Identifying available courses of action also requires examining the legal position of the person concerned, the objective pursued and the substantive, procedural and evidentiary requirements of each option. The practice areas and legal content presented on this website follow that sequence: identifying the problem, understanding its connections and recognizing the questions that must be resolved before defining a professional engagement. General guidance provides a starting point, not a conclusion that a particular course of action is legally available or appropriate."
       ]
     }
   },
@@ -1096,7 +1096,7 @@
     "approach": {
       "title": "A verifiable strategy",
       "p1": "The case theory provides clear direction in the face of essential questions: What happened? What must we prove? With what elements do we demonstrate our position? What rule is applicable and where are the weaknesses of the accusation?",
-      "p2": "In this way, the defense ceases to be a succession of isolated actions and becomes a coherent procedural strategy, verifiable and oriented towards a defined legal objective."
+      "p2": "In this way, the defense ceases to be a succession of isolated actions and becomes a coherent procedural strategy, verifiable and oriented toward a defined legal objective."
     }
   },
   "landing_estrategia_seleccion_casos": {
@@ -1122,7 +1122,7 @@
       "p3": "Procedural and strategic viability: We evaluate jurisdiction, standing, timing, procedural burdens, risks, possible precautionary measures, and response scenarios. The result may lead to taking the case, requesting additional information, modifying the initial strategy, or recommending preventive solutions."
     },
     "approach": {
-      "title": "A methodology oriented towards responsible decisions",
+      "title": "A methodology oriented toward responsible decisions",
       "p1": "Case selection is not a barrier to accessing legal services. It is a mechanism of professional responsibility.",
       "p2": "We prefer to identify the weaknesses of a matter early on rather than generating artificial expectations or promoting actions with limited legal utility.",
       "p3": "Our function is to provide the client with a technically founded evaluation of what can be done, what is not advisable to do, and what conditions must be met to move forward.",
@@ -1213,8 +1213,8 @@
       "tag": "REGULATORY CONTEXT AND INTERPRETATION",
       "title": "From regulatory developments to their relevance for each operation",
       "paragraphs": [
-        "Learning about a legal development is the first step towards understanding its potential relevance. Reading a legal provision requires placing it in context: what it regulates, whom it addresses, when it takes effect and how it relates to previous rules. These considerations help distinguish the announcement of a change from the issues that warrant closer examination.",
-        "For companies and executives, the significance of an update does not depend solely on its publication date. Its relationship to the activities undertaken, internal procedures and the obligations applicable to each organisation also matters. The same news item may raise different questions depending on the operation, sector and circumstances under review.",
+        "Learning about a legal development is the first step toward understanding its potential relevance. Reading a legal provision requires placing it in context: what it regulates, whom it addresses, when it takes effect and how it relates to previous rules. These considerations help distinguish the announcement of a change from the issues that warrant closer examination.",
+        "For companies and executives, the significance of an update does not depend solely on its publication date. Its relationship to the activities undertaken, internal procedures and the obligations applicable to each organization also matters. The same news item may raise different questions depending on the operation, sector and circumstances under review.",
         "This section offers an initial introduction to these developments and directs readers to the sources identified in each publication for further reading. Its purpose is to provide context and support informed review, without turning a summary of current developments into a general conclusion applicable to every possible situation."
       ]
     }
@@ -3351,7 +3351,7 @@
   "consular_diplomatic": {
     "h1": "Legal advisory services for embassies and consulates in Venezuela",
     "lead": "Institutional legal advice, legal opinions and legal support for diplomatic missions and consular posts on matters of Venezuelan law, with particular reference to criminal law, criminal procedure and constitutional law.",
-    "introduction": "Mac Consultores Jurídicos & Asociados provides external legal advice on institutional enquiries, the assessment of legal risks and the identification of available courses of action. Each engagement is limited to its defined scope, the matters accepted by the firm and the authority of the representatives instructing it.",
+    "introduction": "Mac Consultores Jurídicos & Asociados provides external legal advice on institutional inquiries, the assessment of legal risks and the identification of available courses of action. Each engagement is limited to its defined scope, the matters accepted by the firm and the authority of the representatives instructing it.",
     "cta": "REQUEST INSTITUTIONAL LEGAL ADVICE",
     "back": "BACK TO INTERNATIONAL",
     "sections": {
@@ -3369,12 +3369,12 @@
           "Review of powers of attorney, mandates and instruments of representation intended for specific legal proceedings or acts.",
           "Legal support for the institutional coordination of matters falling within consular protection and assistance functions."
         ],
-        "closing_paragraph": "Advising a foreign mission or consular post does not, in itself, entail undertaking the defence or representation of its officials, employees or nationals."
+        "closing_paragraph": "Advising a foreign mission or consular post does not, in itself, entail undertaking the defense or representation of its officials, employees or nationals."
       },
       "consular_support": {
         "title": "Legal support for consular protection functions",
         "paragraphs": [
-          "Advice may extend to legal issues concerning nationals of the sending State who are under investigation, subject to criminal proceedings or deprived of their liberty in Venezuela, where the enquiry is submitted by a diplomatic mission or consular post in the exercise of its functions.",
+          "Advice may extend to legal issues concerning nationals of the sending State who are under investigation, subject to criminal proceedings or deprived of their liberty in Venezuela, where the inquiry is submitted by a diplomatic mission or consular post in the exercise of its functions.",
           "In such circumstances, the engagement may include:"
         ],
         "items": [
@@ -3383,16 +3383,16 @@
           "Review of available information concerning compliance with those safeguards.",
           "Preparation of reports on procedural status, subject to lawful access to the relevant records.",
           "Assessment of potential restrictions on rights and available legal avenues for their restoration.",
-          "Assistance in coordinating with defence counsel and other duly authorised interlocutors."
+          "Assistance in coordinating with defense counsel and other duly authorized interlocutors."
         ],
-        "closing_paragraph": "The purpose of this work is to provide legal support to the instructing mission or consular post. It does not replace the exercise of consular functions or the responsibilities of defence counsel."
+        "closing_paragraph": "The purpose of this work is to provide legal support to the instructing mission or consular post. It does not replace the exercise of consular functions or the responsibilities of defense counsel."
       },
       "legal_framework": {
         "title": "Legal framework",
         "diplomatic_consular": {
           "title": "Diplomatic and consular framework",
           "paragraphs": [
-            "The relevant legal framework includes the applicable provisions of the Vienna Convention on Diplomatic Relations of 1961 and the Vienna Convention on Consular Relations of 1963, according to the nature and subject matter of each enquiry.",
+            "The relevant legal framework includes the applicable provisions of the Vienna Convention on Diplomatic Relations of 1961 and the Vienna Convention on Consular Relations of 1963, according to the nature and subject matter of each inquiry.",
             "Article 3(1)(b) of the 1961 Convention includes, among the functions of a diplomatic mission, protecting the interests of the sending State and its nationals within the limits permitted by international law.",
             "Articles 5(a) and 5(e) of the 1963 Convention address the protection of, and assistance to, nationals of the sending State. Article 5(i) of that Convention provides for representation, or arrangements for appropriate representation, before courts and other authorities, subject to the requirements and conditions set out therein. Article 70 governs the exercise of consular functions by diplomatic missions.",
             "These provisions define the functional context in which external legal advice may provide support. They do not confer diplomatic or consular powers on the firm or displace the rules governing legal practice and procedural representation."
@@ -3402,7 +3402,7 @@
           "title": "Consular safeguards and Venezuelan constitutional law",
           "paragraphs": [
             "Article 36 of the Vienna Convention on Consular Relations of 1963 provides the specific framework for examining the consular information, notification and communication rights of detained foreign nationals, together with consular visiting rights and arrangements for their legal representation.",
-            "Under Venezuelan law, that framework operates in conjunction with the express reference to consular notification in Article 44(2) of the Constitution of the Bolivarian Republic of Venezuela and with the safeguards securing effective judicial protection, the right of defence and due process under Articles 26 and 49 of the same Constitution.",
+            "Under Venezuelan law, that framework operates in conjunction with the express reference to consular notification in Article 44(2) of the Constitution of the Bolivarian Republic of Venezuela and with the safeguards securing effective judicial protection, the right of defense and due process under Articles 26 and 49 of the same Constitution.",
             "The analysis must distinguish between:"
           ],
           "items": [
@@ -3412,7 +3412,7 @@
             "Consular communication, visiting rights and arrangements for legal representation, subject to the national’s express opposition as provided in Article 36(1)(c)."
           ],
           "paragraphs_post": [
-            "Consular assistance and legal defence perform complementary functions. Consular involvement does not replace legal assistance, the right to an interpreter or judicial review of the deprivation of liberty.",
+            "Consular assistance and legal defense perform complementary functions. Consular involvement does not replace legal assistance, the right to an interpreter or judicial review of the deprivation of liberty.",
             "Advisory Opinion OC-16/99 of the Inter-American Court of Human Rights provides interpretative guidance on the right to consular information and its relationship with due process guarantees."
           ]
         }
@@ -3439,7 +3439,7 @@
       "deliverables": {
         "title": "Legal opinions and reports",
         "paragraphs": [
-          "Professional deliverables will be defined according to the subject matter of the enquiry and may include:"
+          "Professional deliverables will be defined according to the subject matter of the inquiry and may include:"
         ],
         "items": [
           "A legal opinion setting out the background, the question submitted, the applicable legal framework, analysis and conclusions.",
@@ -3464,28 +3464,28 @@
       "confidentiality": {
         "title": "Professional relationship and confidentiality",
         "paragraphs": [
-          "The professional relationship will be established with the mission or consular post instructing the firm, following identification of its authorised interlocutors and their respective authority.",
-          "Access to records, receipt of information concerning a national and coordination with defence counsel will be subject to the applicable authorisations, duties of confidentiality and restrictions.",
+          "The professional relationship will be established with the mission or consular post instructing the firm, following identification of its authorized interlocutors and their respective authority.",
+          "Access to records, receipt of information concerning a national and coordination with defense counsel will be subject to the applicable authorizations, duties of confidentiality and restrictions.",
           "The exercise of consular protection functions does not, in itself, make the mission a party to the professional relationship between a national and their lawyer or automatically entitle it to access all information concerning the matter.",
-          "Any individual defence or representation subsequently requested will require separate assessment and formalisation from the institutional advisory engagement."
+          "Any individual defense or representation subsequently requested will require separate assessment and formalization from the institutional advisory engagement."
         ]
       },
       "independence": {
         "title": "Independence and terms of service",
         "paragraphs": [
           "Mac Consultores Jurídicos & Asociados acts as an independent law firm. It does not exercise diplomatic or consular functions or offer privileged access to national authorities or foreign missions.",
-          "The service does not include routine passport, visa or consular appointment processing, or general immigration, apostille or legalisation services.",
+          "The service does not include routine passport, visa or consular appointment processing, or general immigration, apostille or legalization services.",
           "Acceptance of an engagement will be subject to an assessment of its purpose, the firm’s relevant practice areas, professional availability and potential conflicts of interest. The work, deliverables, fees and terms of service will be agreed in advance."
         ]
       },
       "enquiries": {
-        "title": "Institutional enquiries",
+        "title": "Institutional inquiries",
         "paragraphs": [
-          "Diplomatic missions and consular posts may submit enquiries concerning Venezuelan law for assessment, identifying the subject matter, essential background and required legal deliverable."
+          "Diplomatic missions and consular posts may submit inquiries concerning Venezuelan law for assessment, identifying the subject matter, essential background and required legal deliverable."
         ]
       }
     },
-    "enquiry_notice": "Receipt of an enquiry does not constitute acceptance of an engagement or commencement of legal representation. Confidential documents will be exchanged through channels and under conditions agreed in advance."
+    "enquiry_notice": "Receipt of an inquiry does not constitute acceptance of an engagement or commencement of legal representation. Confidential documents will be exchanged through channels and under conditions agreed in advance."
   },
   "scope_disclaimers": {
     "services": {

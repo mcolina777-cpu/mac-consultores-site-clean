@@ -126,7 +126,11 @@ export default function Footer({
             >
               <Image
                 src="/assets/mac/mac-lion-footer-transparent.png"
-                alt="Escudo Institucional Mac Consultores"
+                alt={
+                  locale === "en"
+                    ? "Mac Consultores institutional crest"
+                    : "Escudo Institucional Mac Consultores"
+                }
                 width={42}
                 height={51}
                 className="footer-brand-crest"

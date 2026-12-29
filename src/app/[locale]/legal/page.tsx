@@ -1,6 +1,7 @@
 import React from "react";
 import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
+import { CONTACT_EMAIL } from "@/lib/constants";
 import InstitutionalClosingCard from "@/components/InstitutionalClosingCard";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -81,7 +82,11 @@ export default async function AvisoLegal({ params }: { params: Promise<{ locale:
             <h2>{notice?.subtitle}</h2>
 
             <h3 className="mt-2rem">{notice?.sec1_title}</h3>
-            <p>{notice?.sec1_desc}</p>
+            <p>
+              {notice?.sec1_desc}{" "}
+              {locale === "en" ? "Official email: " : "Correo oficial: "}
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+            </p>
 
             <h3 className="mt-2rem">{notice?.sec2_title}</h3>
             <p>{notice?.sec2_desc}</p>
