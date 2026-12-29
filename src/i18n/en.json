@@ -32,7 +32,7 @@
       "hint_practice": "The firm focuses its practice on corporate criminal law, economic and asset-related matters, and legal representation in Venezuela for clients abroad. Pro Bono evaluation requests will only be considered when compatible with the firm’s practice, specialization, and operational capacity.",
       "label_penal": "Type of facts (only if your inquiry is criminal)",
       "penal_default": "Not applicable / Non-criminal",
-      "penal_opt1": "Acts of an economic or corporate nature (fraud, corruption, embezzlement, corporate crimes)",
+      "penal_opt1": "Acts of an economic or corporate nature (fraud, corruption, breach of fiduciary duty, corporate crimes)",
       "penal_opt2": "Investigations into money laundering, financial, or banking offenses",
       "label_desc": "Brief description of inquiry",
       "placeholder_desc": "Describe briefly and objectively the reason for your inquiry (maximum 500 characters).",
@@ -44,7 +44,7 @@
       "success": "Your admission request has been registered. The firm will assess the information provided and, where appropriate, contact you to coordinate a private professional consultation or communicate the outcome of your application within the Pro Bono Program.",
       "admission_hint": "This form constitutes the firm’s legal admission channel. Based on the information provided, the relevance of the matter will be assessed and, where appropriate, a private professional consultation will be coordinated or an application within the Pro Bono Program will be evaluated.",
       "title": "Legal Admission Form",
-      "reason_opt6": "Others",
+      "reason_opt6": "Other",
       "reason_probono": "Pro Bono Evaluation Request",
       "label_phone": "Contact phone number (include country code)",
       "placeholder_phone": "e.g. +1 234 567 8900",
@@ -67,8 +67,10 @@
       "consular_notice": "Complete the preliminary information so the firm may assess the relevance and administrative or professional scope of your request.",
       "decl_truth": "I declare that the information provided is complete and truthful.",
       "decl_no_relation": "I understand that submitting this request does not create an attorney-client relationship, does not imply acceptance of the matter, and does not create an obligation of representation by the firm.",
-      "decl_fees": "I understand that every professional consultation, scope assessment, and any potential engagement by the firm is subject to fees, whose terms and scope will be communicated before engagement.",
-      "decl_no_confidential": "I declare that this request contains only general preliminary information. I am not submitting documents, sensitive personal data, strategies, confidential information, or facts whose disclosure requires professional confidentiality."
+      "decl_fees": "I understand that every private professional consultation, scope assessment, and any potential engagement by the firm is subject to fees, whose terms and scope will be communicated before engagement, except in matters expressly governed by the Pro Bono Program Regulations.",
+      "decl_no_confidential": "I declare that this request contains only general preliminary information. I am not submitting documents, sensitive personal data, strategies, confidential information, or facts whose disclosure requires professional confidentiality.",
+      "decl_privacy_prefix": "I have read and accept the ",
+      "decl_privacy_link": "Privacy Policy"
     },
     "channels": {
       "title": "Alternative Channels",
@@ -107,9 +109,9 @@
     "privacy": {
       "subtitle": "Data Protection and Confidentiality",
       "sec1_title": "1. Personal Data Processing",
-      "sec1_desc": "Mac Consultores Jurídicos & Asociados is committed to protecting the privacy and personal data of its clients and users. Through our contact form or by email, we collect only the strictly necessary data (name, email, telephone, and reason for inquiry), which is treated with strict confidentiality.",
+      "sec1_desc": "Mac Consultores Jurídicos & Asociados is committed to protecting the privacy and personal data of its clients and users. Through our contact form or by email, we collect only the strictly necessary data (name, email, telephone, country, profession, reason and description of the inquiry, urgency level, and related parties for conflict-of-interest review), which is treated with strict confidentiality.",
       "sec2_title": "2. Purpose of Processing",
-      "sec2_desc": "The data will be used exclusively to address your inquiry, schedule meetings, preliminarily evaluate your case, provide the legal services requested, and send you relevant information about our practice areas. We do not share, sell, or transfer your data to third parties, except as required by law.",
+      "sec2_desc": "The data will be used exclusively to address your inquiry, schedule meetings, preliminarily evaluate your case, provide the legal services requested, and send you relevant information about our practice areas. We do not share, sell, or transfer your data to third parties, except as required by law. The technical reception of the website's forms may be carried out through form and email service providers, subject to their own terms.",
       "sec3_title": "3. Legal Basis, Confidentiality and Security",
       "sec3_desc": "Processing is based on the user's express consent and on the performance of the pre-contractual or contractual relationship. The firm is bound by professional secrecy: all information provided, even before an attorney-client relationship is established, is treated with the utmost confidentiality. We have implemented technical and organizational measures to prevent loss, misuse, alteration, unauthorized access, and theft of data.",
       "sec4_title": "4. User Rights and Contact",
@@ -848,7 +850,7 @@
       "title": "Criminal Analysis: Evolution of Economic Crime | Mac Consultores Jurídicos & Asociados",
       "description": null,
       "og_title": "Criminal Analysis: Evolution of Economic Crime | Mac Consultores Jurídicos & Asociados",
-      "og_description": "High-complexity legal solutions focused on strategy, prevention, and the comprehensive protection of our clients' interests."
+      "og_description": "Boutique law firm in Caracas specializing in criminal law, constitutional law, and highly complex international advisory."
     },
     "privacidad": {
       "title": "Privacy Policy | Mac Consultores Jurídicos & Asociados",
@@ -860,7 +862,7 @@
       "title": "Legal Blog | Mac Consultores Jurídicos & Asociados",
       "description": null,
       "og_title": "Legal Blog | Mac Consultores Jurídicos & Asociados",
-      "og_description": "High-complexity legal solutions focused on strategy, prevention, and the comprehensive protection of our clients' interests."
+      "og_description": "Boutique law firm in Caracas specializing in criminal law, constitutional law, and highly complex international advisory."
     },
     "tramites_consulares": {
       "title": "International Practice | Mac Consultores Jurídicos & Asociados",
@@ -882,9 +884,9 @@
     },
     "noticias": {
       "title": "News & Legal Updates | Mac Consultores",
-      "description": "Stay informed with the latest legal bulletins, landmark rulings, criminal reforms, and expert opinions from our firm.",
+      "description": "Regulatory developments and legal updates in Venezuela with identification of the sources consulted.",
       "og_title": "Legal Updates and News | Mac Consultores",
-      "og_description": "Latest news, landmark rulings, and legal analysis from our experts in Venezuelan and international law."
+      "og_description": "Regulatory developments and legal updates in Venezuela with identification of the sources consulted."
     },
     "blog_regimen_poderes_cpc_copp": {
       "title": "Criminal Procedure: The Regime of Powers in the CPC and the COPP | Mac Consultores Jurídicos & Asociados",
@@ -920,7 +922,7 @@
       "title": "Contact | Mac Consultores Jurídicos & Asociados",
       "description": null,
       "og_title": "Contact | Mac Consultores Jurídicos & Asociados",
-      "og_description": "High-complexity legal solutions focused on strategy, prevention, and the comprehensive protection of our clients' interests."
+      "og_description": "Boutique law firm in Caracas specializing in criminal law, constitutional law, and highly complex international advisory."
     },
     "blog_amparo_garantia_vital": {
       "title": "Constitutional: Amparo as a Vital Guarantee | Mac Consultores Jurídicos & Asociados",

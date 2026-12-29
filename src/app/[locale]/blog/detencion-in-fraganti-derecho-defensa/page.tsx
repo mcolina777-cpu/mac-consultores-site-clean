@@ -158,6 +158,29 @@ export default async function DetencionInFragantiArticle({ params }: Props) {
             </ul>
           </div>
 
+          {/* Aviso legal */}
+          <div className="content-section mb-3rem">
+            <div
+              className="scope-disclaimer-box text-sm"
+              style={{
+                backgroundColor: 'rgba(0,0,0,0.02)',
+                borderRadius: '6px',
+                border: '1px solid var(--border-color, #e5e7eb)',
+                borderLeft: '4px solid var(--color-primary, #002845)',
+                lineHeight: '1.6',
+              }}
+            >
+              <h2 className="serif font-bold text-primary mb-0-5rem" style={{ fontSize: '1rem' }}>
+                {isEs ? 'Aviso legal' : 'Legal notice'}
+              </h2>
+              <p className="mb-0" style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-main, #1f2937)' }}>
+                {isEs
+                  ? 'La información de este artículo tiene carácter general e informativo. No constituye asesoría jurídica individualizada ni genera una relación abogado-cliente.'
+                  : 'The information in this article is general and informational in nature. It does not constitute individualized legal advice and does not create an attorney-client relationship.'}
+              </p>
+            </div>
+          </div>
+
           {/* BLOQUE 4: CONCLUSIÓN DOCTRINAL Y CTA INSTITUCIONAL */}
           <div className="card card-closing">
             <span className="section-tag">{isEs ? 'CRITERIO JURÍDICO DE LA FIRMA' : 'THE FIRM’S LEGAL INSIGHT'}</span>

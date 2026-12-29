@@ -258,7 +258,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                   <input
                     type="hidden"
                     name="_subject"
-                    value="Nueva solicitud de admisión web"
+                    value={isEs ? "Nueva solicitud de admisión web" : "New web intake request"}
                   />
                   <input type="hidden" name="_template" value="table" />
                   <input
@@ -468,7 +468,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                     </label>
                   </div>
 
-                  <div className="form-group mb-1-5rem" style={{ display: 'flex', alignItems: 'flex-start', gap: '0.75rem' }}>
+                  <div className="form-group mb-1rem" style={{ display: 'flex', alignItems: 'flex-start', gap: '0.75rem' }}>
                     <input
                       type="checkbox"
                       id="checkbox_no_confidential"
@@ -479,6 +479,23 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                     />
                     <label htmlFor="checkbox_no_confidential" className="text-sm" style={{ cursor: 'pointer', lineHeight: 1.4 }}>
                       {dict?.contacto?.form?.decl_no_confidential}
+                    </label>
+                  </div>
+
+                  <div className="form-group mb-1-5rem" style={{ display: 'flex', alignItems: 'flex-start', gap: '0.75rem' }}>
+                    <input
+                      type="checkbox"
+                      id="checkbox_privacy"
+                      name="aceptacion_privacidad"
+                      required
+                      className="contact-checkbox"
+                      style={{ marginTop: '0.25rem', cursor: 'pointer' }}
+                    />
+                    <label htmlFor="checkbox_privacy" className="text-sm" style={{ cursor: 'pointer', lineHeight: 1.4 }}>
+                      {dict?.contacto?.form?.decl_privacy_prefix}
+                      <Link href={getRoute(locale, 'privacy')} className="text-accent-bold">
+                        {dict?.contacto?.form?.decl_privacy_link}
+                      </Link>
                     </label>
                   </div>
 
