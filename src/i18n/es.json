@@ -478,6 +478,59 @@
         "title": "Evaluación inicial y confidencialidad",
         "p_1": "Antes de asumir un asunto, la firma evalúa su viabilidad y alcance. Para ello puede requerir los documentos, las notificaciones y las actuaciones disponibles, así como una descripción cronológica de los hechos. Esta evaluación es confidencial y permite determinar si la firma puede intervenir y con qué enfoque.",
         "p_2": "La información que el cliente proporciona se trata bajo el deber de secreto profesional y se utiliza únicamente para los fines del encargo."
+      },
+      "guarantees": {
+        "tag": "Garantías procesales",
+        "title": "Garantías en el proceso penal",
+        "p_1": "El proceso penal se rige por garantías procesales y constitucionales que condicionan toda estrategia jurídica. La presunción de inocencia, el derecho a la defensa y el debido proceso, vigentes desde el inicio de la investigación, junto con el acceso a las actuaciones, constituyen el fundamento de toda investigación de carácter penal.",
+        "p_2": "En atención a ello, la firma identifica en cada caso cuáles de estas garantías están siendo comprometidas y en qué momento deben ser invocadas."
+      },
+      "corporate_risks": {
+        "tag": "Exposición empresarial",
+        "title": "Riesgos penales para empresas y directivos",
+        "p_1": "La actividad empresarial puede generar exposición penal por decisiones de administración, manejo de fondos, contratación, relaciones con autoridades o información financiera. La responsabilidad puede recaer sobre administradores, representantes o personas con capacidad de decisión, según su grado de participación en los hechos. La firma analiza esa exposición de forma preventiva y, cuando existe una investigación, evalúa la posición de cada persona de manera individual, a fin de garantizar la efectividad de la defensa técnica."
+      },
+      "evidence": {
+        "tag": "Prueba",
+        "title": "Evidencia y documentación",
+        "p_1": "La evidencia documental y digital es central en las investigaciones empresariales. La firma orienta sobre la preservación de documentos y comunicaciones, la identificación de quién custodia cada elemento y los criterios para valorar su pertinencia y licitud. Asimismo, verifica que las actuaciones de obtención y presentación de evidencia respeten las garantías del debido proceso."
+      },
+      "precautionary": {
+        "tag": "Libertad y patrimonio",
+        "title": "Medidas cautelares y libertad personal",
+        "p_1": "Cuando se solicitan o imponen medidas que afectan la libertad o el patrimonio, la firma evalúa su fundamento, su proporcionalidad y los mecanismos disponibles para pedir su revocación, revisión o sustitución. Para ello, el análisis considera la etapa procesal, los elementos de convicción presentados por la representación fiscal y las circunstancias del hecho que los sustentan."
+      },
+      "challenges": {
+        "tag": "Recursos",
+        "title": "Impugnación de decisiones",
+        "p_1": "Los recursos de apelación y casación exigen identificar con precisión la decisión cuestionada, el vicio que se alega y la etapa del proceso en que corresponde actuar. Por su parte, la revisión es un recurso extraordinario que procede contra sentencias condenatorias firmes y únicamente a favor del condenado, en los supuestos taxativos que establece la ley. Por ello, la firma analiza la viabilidad de cada recurso antes de presentarlo, a fin de delimitar con claridad su alcance y evitar planteamientos que no se sostengan técnicamente."
+      },
+      "coordination": {
+        "tag": "Trabajo conjunto",
+        "title": "Coordinación con otras áreas",
+        "p_1": "Muchos asuntos penales requieren apoyo de otras especialidades. En tales casos, la firma coordina el trabajo con su práctica constitucional, cuando se comprometen derechos fundamentales; con la consultoría preventiva, para revisar controles internos; y con su práctica internacional, cuando hay elementos transfronterizos."
+      },
+      "faq": {
+        "tag": "Orientación",
+        "title": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Cuándo conviene consultar con un abogado penalista?",
+            "a": "Desde el momento en que existe una citación, un requerimiento o un indicio razonable de investigación. La intervención temprana permite definir la posición jurídica antes de que se tomen decisiones difíciles de revertir."
+          },
+          {
+            "q": "¿La firma garantiza resultados?",
+            "a": "No. La firma analiza los hechos, las garantías y las opciones disponibles, pero las decisiones corresponden a las autoridades competentes."
+          },
+          {
+            "q": "¿Se puede asesorar a una empresa y a sus directivos a la vez?",
+            "a": "Solo cuando no exista conflicto de intereses entre ellos. De lo contrario, la firma evalúa la posición de cada uno por separado."
+          },
+          {
+            "q": "¿Qué información se necesita para una evaluación inicial?",
+            "a": "Los documentos, las notificaciones y las actuaciones disponibles, junto con una descripción cronológica de los hechos."
+          }
+        ]
       }
     },
     "constitucional": {

@@ -478,6 +478,59 @@
         "title": "Initial Assessment and Confidentiality",
         "p_1": "Before taking on a matter, the firm assesses its viability and scope. To do so, it may request the available documents, notices, and case records, as well as a chronological account of the facts. This assessment is confidential and allows the firm to determine whether it can act and with what approach.",
         "p_2": "The information the client provides is handled under the duty of professional secrecy and is used solely for the purposes of the engagement."
+      },
+      "guarantees": {
+        "tag": "Procedural Safeguards",
+        "title": "Safeguards in Criminal Proceedings",
+        "p_1": "Criminal proceedings are governed by procedural and constitutional safeguards that shape every legal strategy. The presumption of innocence, the right to a defense, and due process, which apply from the start of an investigation, together with access to the case file, form the foundation of any criminal investigation.",
+        "p_2": "Accordingly, the firm identifies in each case which of these safeguards are being compromised and when they should be invoked."
+      },
+      "corporate_risks": {
+        "tag": "Corporate Exposure",
+        "title": "Criminal Risks for Companies and Executives",
+        "p_1": "Business activity can create criminal exposure through management decisions, handling of funds, contracting, dealings with authorities, or financial reporting. Liability may fall on officers, representatives, or other decision-makers, depending on their degree of involvement in the facts. The firm analyzes that exposure preventively and, when an investigation is underway, assesses each person's position individually in order to ensure an effective technical defense."
+      },
+      "evidence": {
+        "tag": "Evidence",
+        "title": "Evidence and Documentation",
+        "p_1": "Documentary and digital evidence is central to corporate investigations. The firm advises on preserving documents and communications, identifying who holds each item, and the criteria for assessing its relevance and lawfulness. It also verifies that the way evidence is obtained and presented respects due process safeguards."
+      },
+      "precautionary": {
+        "tag": "Liberty and Assets",
+        "title": "Precautionary Measures and Personal Liberty",
+        "p_1": "When measures affecting liberty or property are requested or imposed, the firm evaluates their basis and proportionality and the mechanisms available to seek their revocation, review, or substitution. To that end, the analysis considers the procedural stage, the evidence presented by the prosecution, and the circumstances of the underlying facts that support them."
+      },
+      "challenges": {
+        "tag": "Appeals and Remedies",
+        "title": "Challenging Decisions",
+        "p_1": "Appeals and cassation require identifying precisely the decision challenged, the defect alleged, and the stage of the proceedings at which action is appropriate. Review, for its part, is an extraordinary remedy available against final convictions and solely in favor of the convicted person, on the specific grounds the law establishes. For this reason, the firm assesses the viability of each remedy before filing, in order to define its scope clearly and avoid arguments that cannot be technically sustained."
+      },
+      "coordination": {
+        "tag": "Cross-Practice Support",
+        "title": "Coordination with Other Practice Areas",
+        "p_1": "Many criminal matters call for support from other specialties. In such cases, the firm coordinates its work with its constitutional practice, when fundamental rights are at stake; with its preventive advisory practice, to review internal controls; and with its international practice, when cross-border elements are involved."
+      },
+      "faq": {
+        "tag": "Guidance",
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "q": "When should I consult a criminal defense attorney?",
+            "a": "As soon as there is a summons, a request for information, or a reasonable indication of an investigation. Early involvement makes it possible to define the legal position before decisions are made that may be difficult to reverse."
+          },
+          {
+            "q": "Does the firm guarantee results?",
+            "a": "No. The firm analyzes the facts, the safeguards, and the options available, but decisions rest with the competent authorities."
+          },
+          {
+            "q": "Can the firm advise a company and its executives at the same time?",
+            "a": "Only when there is no conflict of interest between them. Otherwise, the firm evaluates each person's position separately."
+          },
+          {
+            "q": "What information is needed for an initial evaluation?",
+            "a": "The documents, notices, and proceedings available, together with a chronological account of the facts."
+          }
+        ]
       }
     },
     "constitucional": {

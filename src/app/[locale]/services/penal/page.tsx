@@ -253,6 +253,95 @@ export default async function ServicesPenal({ params }: Props) {
             </div>
           )}
 
+          {data?.guarantees && (
+            <div className="content-section mb-3rem">
+              <span className="section-tag">{data.guarantees.tag}</span>
+              <h2 className="serif section-title mt-1rem mb-1-5rem">
+                {data.guarantees.title}
+              </h2>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.guarantees.p_1}
+              </p>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.guarantees.p_2}
+              </p>
+            </div>
+          )}
+
+          {data?.corporate_risks && (
+            <div className="content-section mb-3rem">
+              <span className="section-tag">{data.corporate_risks.tag}</span>
+              <h2 className="serif section-title mt-1rem mb-1-5rem">
+                {data.corporate_risks.title}
+              </h2>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.corporate_risks.p_1}
+              </p>
+            </div>
+          )}
+
+          {data?.evidence && (
+            <div className="content-section mb-3rem">
+              <span className="section-tag">{data.evidence.tag}</span>
+              <h2 className="serif section-title mt-1rem mb-1-5rem">
+                {data.evidence.title}
+              </h2>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.evidence.p_1}
+              </p>
+            </div>
+          )}
+
+          {data?.precautionary && (
+            <div className="content-section mb-3rem">
+              <span className="section-tag">{data.precautionary.tag}</span>
+              <h2 className="serif section-title mt-1rem mb-1-5rem">
+                {data.precautionary.title}
+              </h2>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.precautionary.p_1}
+              </p>
+            </div>
+          )}
+
+          {data?.challenges && (
+            <div className="content-section mb-3rem">
+              <span className="section-tag">{data.challenges.tag}</span>
+              <h2 className="serif section-title mt-1rem mb-1-5rem">
+                {data.challenges.title}
+              </h2>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.challenges.p_1}
+              </p>
+            </div>
+          )}
+
+          {data?.coordination && (
+            <div className="content-section mb-3rem">
+              <span className="section-tag">{data.coordination.tag}</span>
+              <h2 className="serif section-title mt-1rem mb-1-5rem">
+                {data.coordination.title}
+              </h2>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.coordination.p_1}
+              </p>
+            </div>
+          )}
+
+          {data?.faq && (
+            <div className="content-section mb-3rem">
+              <span className="section-tag">{data.faq.tag}</span>
+              <h2 className="serif section-title mt-1rem mb-1-5rem">
+                {data.faq.title}
+              </h2>
+              {data.faq.items?.map((item: { q: string; a: string }, index: number) => (
+                <p key={index} className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                  <strong>{item.q}</strong> {item.a}
+                </p>
+              ))}
+            </div>
+          )}
+
           {data?.notice && (
             <p
               className="text-left max-w-100 mt-3rem text-muted"
