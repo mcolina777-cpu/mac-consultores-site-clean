@@ -299,7 +299,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                     </div>
                   </div>
 
-                  <div className="grid-2 form-grid-mobile mb-1rem gap-20px">
+                  <div className="grid-2 form-grid-mobile contact-phone-country-row mb-1rem gap-20px">
                     <div className="form-group">
                       <label htmlFor="contact_phone" className="form-label">
                         {dict?.contacto?.form?.label_phone}

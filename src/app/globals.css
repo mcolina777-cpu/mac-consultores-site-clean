@@ -3209,6 +3209,11 @@ section.section-padding-asym,
   }
 }
 
+/* Alineación inferior de la fila Teléfono / País en escritorio */
+.page-contacto .contact-phone-country-row {
+  align-items: end;
+}
+
 /* Corrección 1: Formulario en una sola columna hasta 1024px inclusive para evitar quiebre de subcolumnas en tabletas */
 @media (max-width: 1024px) {
   .page-contacto .form-grid-mobile {
