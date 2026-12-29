@@ -18,6 +18,7 @@ const ENVIRONMENTAL_SUBSECTIONS = [
   'corporate_and_individual_liability',
   'occupational_accidents_and_diseases',
   'operators_contractors_and_service_providers',
+  'preventative_assessment_and_criminal_defense',
 ] as const;
 
 const SCOPE_AREAS = [
@@ -117,7 +118,7 @@ export default async function SectorPetroleroPage({ params }: Props) {
       <header className="page-header header-soft-bg">
         <div className="container">
           <h1 className="mb-1-5rem serif">{data?.h1}</h1>
-          <p className="subtitle">{data?.subtitle}</p>
+          <p className="hero-subtitle">{data?.subtitle}</p>
         </div>
       </header>
 

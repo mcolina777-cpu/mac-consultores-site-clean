@@ -63,7 +63,7 @@ export default async function ModeloB2BPage({ params }: { params: Promise<{ loca
       <header className="page-header header-soft-bg">
         <div className="container">
           <h1 className="mb-1-5rem serif">{data?.h1}</h1>
-          <p className="subtitle">{data?.subtitle}</p>
+          <p className="hero-subtitle">{data?.subtitle}</p>
         </div>
       </header>
 
