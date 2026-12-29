@@ -7,10 +7,15 @@ import { getRoute } from "@/lib/routes";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const isEs = locale === 'es';
-  const title = isEs ? 'Áreas de Práctica y Servicios | Mac Consultores' : 'Practice Areas and Services | Mac Consultores';
-  const description = isEs
+  const dict = await getDictionary(locale);
+  const seo = dict?.seo?.servicios;
+
+  const title = seo?.title || (isEs ? 'Áreas de Práctica y Servicios | Mac Consultores' : 'Practice Areas and Services | Mac Consultores');
+  const description = seo?.description || (isEs
     ? 'Servicios jurídicos en derecho penal corporativo, protección constitucional, consultoría preventiva, delitos informáticos y práctica internacional en Venezuela.'
-    : 'Legal services in corporate criminal law, constitutional protection, preventive compliance, cybercrimes, and international legal practice in Venezuela.';
+    : 'Legal services in corporate criminal law, constitutional protection, preventive compliance, cybercrimes, and international legal practice in Venezuela.');
+  const ogTitle = seo?.og_title || title;
+  const ogDescription = seo?.og_description || description;
 
   const url = `https://mac-consultores-site-clean.vercel.app/${locale}/services`;
   const esUrl = `https://mac-consultores-site-clean.vercel.app/es/services`;
@@ -27,8 +32,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       },
     },
     openGraph: {
-      title,
-      description,
+      title: ogTitle,
+      description: ogDescription,
       url,
       siteName: 'Mac Consultores Jurídicos & Asociados',
       images: [
@@ -36,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
           url: '/assets/img/logo-mac-og.jpg',
           width: 1200,
           height: 630,
-          alt: 'Logo de Mac Consultores Jurídicos & Asociados',
+          alt: isEs ? 'Logo de Mac Consultores Jurídicos & Asociados' : 'Mac Consultores Jurídicos & Asociados logo',
         },
       ],
       locale: isEs ? 'es_VE' : 'en_US',
@@ -119,7 +124,7 @@ export default async function Servicios({ params }: { params: Promise<{ locale: 
             <div className="img-reveal">
               <Image
                 src="/assets/img-webp/servicios-actual-opt.webp"
-                alt="Sala de Reuniones y Despacho en Mac Consultores"
+                alt={isEs ? 'Sala de Reuniones y Despacho en Mac Consultores' : 'Meeting room and office at Mac Consultores'}
                 width={1200}
                 height={1606}
                 sizes="(max-width: 768px) 92vw, 50vw"

@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
           url: '/assets/img/logo-mac-og.jpg',
           width: 1200,
           height: 630,
-          alt: 'Logo de Mac Consultores Jurídicos & Asociados',
+          alt: isEs ? 'Logo de Mac Consultores Jurídicos & Asociados' : 'Mac Consultores Jurídicos & Asociados logo',
         },
       ],
       locale: isEs ? 'es_VE' : 'en_US',

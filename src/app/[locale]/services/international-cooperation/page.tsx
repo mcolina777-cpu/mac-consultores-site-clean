@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
           url: '/assets/img/logo-mac-og.jpg',
           width: 1200,
           height: 630,
-          alt: 'Logo de Mac Consultores Jurídicos & Asociados',
+          alt: isEs ? 'Logo de Mac Consultores Jurídicos & Asociados' : 'Mac Consultores Jurídicos & Asociados logo',
         },
       ],
       locale: isEs ? 'es_VE' : 'en_US',
@@ -85,7 +85,7 @@ export default async function ColaboracionInternacional({ params }: { params: Pr
             <div className="img-reveal">
               <Image
                 src="/assets/img-webp/ALIANZAS.webp"
-                alt="Colaboración Internacional"
+                alt={isEs ? 'Colaboración Internacional' : 'International Cooperation'}
                 width={1082}
                 height={1453}
                 sizes="(max-width: 768px) 92vw, 50vw"

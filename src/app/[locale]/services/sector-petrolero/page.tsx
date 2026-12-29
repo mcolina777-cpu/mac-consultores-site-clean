@@ -64,7 +64,7 @@ export async function generateMetadata({ params }: Props) {
           url: '/assets/img/logo-mac-og.jpg',
           width: 1200,
           height: 630,
-          alt: 'Logo de Mac Consultores Jurídicos & Asociados',
+          alt: isEs ? 'Logo de Mac Consultores Jurídicos & Asociados' : 'Mac Consultores Jurídicos & Asociados logo',
         },
       ],
       locale: isEs ? 'es_VE' : 'en_US',
@@ -285,7 +285,7 @@ export default async function SectorPetroleroPage({ params }: Props) {
               >
                 {data?.cierre?.btn_primary}
               </Link>
-              <Link href={getRoute(locale, 'home')} className="btn btn-secondary">
+              <Link href={getRoute(locale, 'services')} className="btn btn-secondary">
                 {data?.cierre?.btn_secondary}
               </Link>
             </div>
