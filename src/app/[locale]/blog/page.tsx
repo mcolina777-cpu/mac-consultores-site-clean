@@ -57,6 +57,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function BlogIndex({ params }: Props) {
   const { locale } = await params;
+  const dict = await getDictionary(locale);
   const isEs = locale === 'es';
 
   return (
@@ -193,6 +194,29 @@ export default async function BlogIndex({ params }: Props) {
                 : 'These publications provide a starting point for study and discussion, rather than ready-made answers for different situations. They invite readers to compare arguments, review the cited sources and distinguish a general explanation from the particular circumstances that may prove decisive in an individual matter.'}
             </p>
           </div>
+
+          {/* Aviso legal */}
+          {dict?.scope_disclaimers?.general && (
+            <div className="content-section mb-3rem">
+              <div
+                className="scope-disclaimer-box text-sm"
+                style={{
+                  backgroundColor: 'rgba(0,0,0,0.02)',
+                  borderRadius: '6px',
+                  border: '1px solid var(--border-color, #e5e7eb)',
+                  borderLeft: '4px solid var(--color-primary, #002845)',
+                  lineHeight: '1.6',
+                }}
+              >
+                <h2 className="serif font-bold text-primary mb-0-5rem" style={{ fontSize: '1rem' }}>
+                  {dict.scope_disclaimers.general.title}
+                </h2>
+                <p className="mb-0" style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-main, #1f2937)' }}>
+                  {dict.scope_disclaimers.general.text}
+                </p>
+              </div>
+            </div>
+          )}
         </div>
       </section>
 

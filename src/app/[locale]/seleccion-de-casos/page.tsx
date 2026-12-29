@@ -113,6 +113,29 @@ export default async function SeleccionDeCasos({ params }: Props) {
             {data?.approach?.p4 && <p className="mb-1-5rem font-bold" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>{data?.approach?.p4}</p>}
           </div>
 
+          {/* Aviso legal */}
+          {dict?.scope_disclaimers?.general && (
+            <div className="content-section mb-3rem">
+              <div
+                className="scope-disclaimer-box text-sm"
+                style={{
+                  backgroundColor: 'rgba(0,0,0,0.02)',
+                  borderRadius: '6px',
+                  border: '1px solid var(--border-color, #e5e7eb)',
+                  borderLeft: '4px solid var(--color-primary, #002845)',
+                  lineHeight: '1.6',
+                }}
+              >
+                <h2 className="serif font-bold text-primary mb-0-5rem" style={{ fontSize: '1rem' }}>
+                  {dict.scope_disclaimers.general.title}
+                </h2>
+                <p className="mb-0" style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-main, #1f2937)' }}>
+                  {dict.scope_disclaimers.general.text}
+                </p>
+              </div>
+            </div>
+          )}
+
           {/* CAJA DE CIERRE EDITORIAL ESTANDARIZADA */}
           <div className="card card-closing">
             <span className="section-tag">{isEs ? 'DIRECCIÓN ESTRATÉGICA Y LITIGIO' : 'STRATEGIC DIRECTION & LITIGATION'}</span>

@@ -3503,6 +3503,24 @@
     "consular": {
       "title": "Legal notice",
       "text": "The information on this page is general and informational in nature. It does not constitute individualized legal advice and does not guarantee results before consular, registry, judicial, or administrative authorities, whose criteria and timelines do not depend on the firm. Requirements and regulations may change. Handling each matter requires a prior review of the documents and an engagement agreed in writing."
+    },
+    "general": {
+      "title": "Legal notice",
+      "text": "The information on this page is general and informational in nature. It does not constitute individualized legal advice and does not create an attorney-client relationship."
+    },
+    "probono": {
+      "title": "Legal notice",
+      "text": "The information on this page is general and informational in nature. It does not constitute individualized legal advice, does not guarantee the acceptance of a case, and does not create an attorney-client relationship. The handling of each request depends on a prior assessment, a conflict-of-interest check, and the Pro Bono Program Regulations."
+    },
+    "news": {
+      "title": "Legal notice",
+      "text": "The content of this section is informational and based on the sources identified. It does not constitute legal advice and does not create an attorney-client relationship."
+    },
+    "contact": {
+      "title": "Legal notice",
+      "p1": "This channel is not authorized to issue legal criteria or indicate what you should do in your specific case. Its purpose is exclusively administrative: to collect basic information to evaluate the relevance of the matter and, as appropriate, coordinate a private professional consultation or evaluate a Pro Bono application.",
+      "p2": "Private professional consultations are subject to fees, billable hourly or according to the scope of the engagement. The eventual admission of an application within the Pro Bono Program is governed by its Regulations and is limited to initial technical and documentary legal guidance.",
+      "p3": "Pro Bono applications do not include litigation, hearings, appearances, legal representation, courtroom advocacy, or procedural monitoring. For matters involving a criminal complaint, any guidance or documentary support will be subject to the scope defined by the firm and, where applicable, to a maximum of two (2) pages. Private representation matters require a power of attorney previously reviewed and drafted for the specific matter."
     }
   }
 }

@@ -3503,6 +3503,24 @@
     "consular": {
       "title": "Aviso legal",
       "text": "La información de esta página tiene carácter general e informativo. No constituye asesoría jurídica individualizada ni garantiza resultados ante autoridades consulares, registrales, judiciales o administrativas, cuyos criterios y plazos no dependen de la firma. Los requisitos y la normativa pueden variar. La gestión de cada caso requiere una evaluación previa de los documentos y un encargo profesional acordado por escrito."
+    },
+    "general": {
+      "title": "Aviso legal",
+      "text": "La información de esta página tiene carácter general e informativo. No constituye asesoría jurídica individualizada ni genera una relación abogado-cliente."
+    },
+    "probono": {
+      "title": "Aviso legal",
+      "text": "La información de esta página tiene carácter general e informativo. No constituye asesoría jurídica individualizada, no garantiza la admisión de un caso ni genera una relación abogado-cliente. La atención de cada solicitud depende de una evaluación previa, de la verificación de conflictos de interés y del Reglamento del Programa Pro Bono."
+    },
+    "news": {
+      "title": "Aviso legal",
+      "text": "El contenido de esta sección es informativo y se basa en las fuentes identificadas. No constituye asesoría jurídica ni genera una relación abogado-cliente."
+    },
+    "contact": {
+      "title": "Aviso legal",
+      "p1": "Este canal no está habilitado para emitir criterios legales ni indicar qué debe hacer en su caso concreto. Su finalidad es exclusivamente administrativa: recopilar información básica para valorar la pertinencia del asunto y, según corresponda, coordinar una consulta profesional privada o evaluar una solicitud Pro Bono.",
+      "p2": "Las consultas profesionales privadas están sujetas a honorarios, facturables por hora o según el alcance del encargo. La eventual admisión de una solicitud dentro del Programa Pro Bono se rige por su Reglamento y está limitada a orientación jurídica inicial de carácter técnico y documental.",
+      "p3": "Las solicitudes Pro Bono no incluyen litigación, audiencias, comparecencias, representación judicial, patrocinio ni seguimiento procesal. En asuntos vinculados con una denuncia penal, cualquier orientación o apoyo documental estará sujeto al alcance definido por la firma y, cuando corresponda, a un máximo de dos (2) folios. Las actuaciones de representación privada requieren un poder de representación previamente analizado y redactado para el caso concreto."
     }
   }
 }
