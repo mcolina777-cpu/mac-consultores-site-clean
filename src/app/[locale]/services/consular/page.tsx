@@ -309,6 +309,22 @@ export default async function InternacionalPage({ params }: { params: Promise<{ 
               </Link>
             </div>
           </div>
+
+          {/* SECCIÓN EDITORIAL */}
+          {dict?.tramites_consulares?.editorial && (
+            <div className="layout-reading mt-3rem">
+              <span className="section-tag">
+                {dict.tramites_consulares.editorial.tag}
+              </span>
+              <h2 className="serif heading-lg mb-1-5rem">
+                {dict.tramites_consulares.editorial.title}
+              </h2>
+              {dict.tramites_consulares.editorial.paragraphs?.map((p: string, idx: number) => (
+                <p key={idx}>{p}</p>
+              ))}
+            </div>
+          )}
+
           {/* Aviso legal */}
           {dict?.scope_disclaimers?.consular && (
             <div className="layout-reading mt-3rem">
