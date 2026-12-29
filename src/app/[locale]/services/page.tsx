@@ -92,7 +92,7 @@ export default async function Servicios({ params }: { params: Promise<{ locale: 
           <div className="grid-split services-intro-grid mb-2-5rem">
             <div className="about-content">
               <span className="section-tag">
-                {dict?.intro?.tag || (isEs ? 'ÁREAS DE EXCELENCIA' : 'AREAS OF EXCELLENCE')}
+                {dict?.intro?.tag || (isEs ? 'ÁREAS DE PRÁCTICA' : 'PRACTICE AREAS')}
               </span>
 
               <h2 className="serif section-title mb-1-5rem">

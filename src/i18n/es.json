@@ -448,6 +448,36 @@
         "title": "¿Enfrenta una investigación o un procedimiento penal?",
         "desc": "Una intervención temprana permite evaluar riesgos, preservar derechos y estructurar una estrategia de defensa coherente.",
         "link": "Solicitar evaluación penal →"
+      },
+      "intervention_scenarios": {
+        "tag": "Supuestos de intervención",
+        "title": "Cuándo interviene la firma",
+        "intro": "La firma interviene cuando una persona, un directivo o una empresa enfrenta, o razonablemente anticipa, una actuación penal. Entre los supuestos más frecuentes se encuentran los siguientes:",
+        "items": [
+          "Citaciones o requerimientos de información por parte de órganos de investigación.",
+          "Investigaciones abiertas en las que se requiere conocer la situación procesal y las garantías aplicables.",
+          "Imputaciones, acusaciones o medidas cautelares que deban ser evaluadas y, de proceder, impugnadas.",
+          "Decisiones judiciales sobre las cuales deba determinarse si procede un recurso.",
+          "Situaciones corporativas en las que una decisión u operación pueda derivar en responsabilidad penal para administradores o para la empresa."
+        ]
+      },
+      "method": {
+        "tag": "Método de trabajo",
+        "title": "Análisis por etapas del proceso",
+        "p_1": "El análisis se organiza según la fase del proceso penal en que se encuentre el asunto: investigación o fase preparatoria, fase intermedia, juicio, recursos y ejecución.",
+        "p_2": "En cada etapa la firma revisa los hechos jurídicamente relevantes, las actuaciones practicadas y la información disponible. Luego identifica las garantías aplicables y los escenarios de responsabilidad posibles. A partir de esa revisión define las actuaciones procedentes, el orden en que conviene realizarlas y la documentación que debe preservarse o aportarse."
+      },
+      "scope": {
+        "tag": "Alcance del encargo",
+        "title": "Alcance y límites de la intervención",
+        "p_1": "Cada encargo se define por escrito según el asunto, la jurisdicción y la etapa procesal. La firma analiza opciones y riesgos con criterio técnico, pero no garantiza resultados ni plazos, porque las decisiones dependen de las autoridades competentes.",
+        "p_2": "El alcance de la intervención puede ampliarse o delimitarse conforme evolucione el procedimiento, siempre con acuerdo previo con el cliente."
+      },
+      "initial_assessment": {
+        "tag": "Evaluación inicial",
+        "title": "Evaluación inicial y confidencialidad",
+        "p_1": "Antes de asumir un asunto, la firma evalúa su viabilidad y alcance. Para ello puede requerir los documentos, las notificaciones y las actuaciones disponibles, así como una descripción cronológica de los hechos. Esta evaluación es confidencial y permite determinar si la firma puede intervenir y con qué enfoque.",
+        "p_2": "La información que el cliente proporciona se trata bajo el deber de secreto profesional y se utiliza únicamente para los fines del encargo."
       }
     },
     "constitucional": {

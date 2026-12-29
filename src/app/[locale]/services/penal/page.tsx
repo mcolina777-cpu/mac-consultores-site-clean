@@ -189,6 +189,70 @@ export default async function ServicesPenal({ params }: Props) {
             </p>
           </div>
 
+          {data?.intervention_scenarios && (
+            <div className="content-section mt-3rem mb-3rem">
+              <span className="section-tag">{data.intervention_scenarios.tag}</span>
+              <h2 className="serif section-title mt-1rem mb-1-5rem">
+                {data.intervention_scenarios.title}
+              </h2>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.intervention_scenarios.intro}
+              </p>
+              <ul className="service-list mb-2rem">
+                {data.intervention_scenarios.items?.map((item: string, index: number) => (
+                  <li key={index} style={{ lineHeight: 1.6 }}>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {data?.method && (
+            <div className="content-section mb-3rem">
+              <span className="section-tag">{data.method.tag}</span>
+              <h2 className="serif section-title mt-1rem mb-1-5rem">
+                {data.method.title}
+              </h2>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.method.p_1}
+              </p>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.method.p_2}
+              </p>
+            </div>
+          )}
+
+          {data?.scope && (
+            <div className="content-section mb-3rem">
+              <span className="section-tag">{data.scope.tag}</span>
+              <h2 className="serif section-title mt-1rem mb-1-5rem">
+                {data.scope.title}
+              </h2>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.scope.p_1}
+              </p>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.scope.p_2}
+              </p>
+            </div>
+          )}
+
+          {data?.initial_assessment && (
+            <div className="content-section mb-3rem">
+              <span className="section-tag">{data.initial_assessment.tag}</span>
+              <h2 className="serif section-title mt-1rem mb-1-5rem">
+                {data.initial_assessment.title}
+              </h2>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.initial_assessment.p_1}
+              </p>
+              <p className="text-left max-w-100 mb-1-5rem" style={paragraphStyle}>
+                {data.initial_assessment.p_2}
+              </p>
+            </div>
+          )}
+
           {data?.notice && (
             <p
               className="text-left max-w-100 mt-3rem text-muted"

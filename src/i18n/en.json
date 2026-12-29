@@ -448,6 +448,36 @@
         "title": "Are you facing a criminal investigation or proceeding?",
         "desc": "Early intervention makes it possible to assess risks, preserve rights, and structure a coherent defense strategy.",
         "link": "Request a criminal assessment →"
+      },
+      "intervention_scenarios": {
+        "tag": "Intervention Scenarios",
+        "title": "When the Firm Intervenes",
+        "intro": "The firm intervenes when an individual, an executive, or a company faces, or reasonably anticipates, criminal proceedings. The most common scenarios include:",
+        "items": [
+          "Summonses or information requests from investigative authorities.",
+          "Open investigations in which the procedural status and the applicable guarantees must be understood.",
+          "Charges, indictments, or precautionary measures that must be assessed and, where appropriate, challenged.",
+          "Court decisions on which it must be determined whether an appeal is available.",
+          "Corporate situations in which a decision or transaction may give rise to criminal liability for officers or for the company."
+        ]
+      },
+      "method": {
+        "tag": "Method",
+        "title": "Stage-by-Stage Analysis",
+        "p_1": "The analysis is organized according to the phase of the criminal process in which the matter stands: investigation or preparatory phase, intermediate phase, trial, appeals, and enforcement.",
+        "p_2": "At each stage, the firm reviews the legally relevant facts, the proceedings carried out, and the information available. It then identifies the applicable guarantees and the possible liability scenarios. Based on that review, it defines the appropriate actions, the order in which they should be taken, and the documentation that must be preserved or submitted."
+      },
+      "scope": {
+        "tag": "Scope of Engagement",
+        "title": "Scope and Limits of the Engagement",
+        "p_1": "Each engagement is defined in writing according to the matter, the jurisdiction, and the procedural stage. The firm analyzes options and risks with technical judgment but does not guarantee outcomes or timelines, because decisions rest with the competent authorities.",
+        "p_2": "The scope of the engagement may be expanded or narrowed as the proceedings evolve, always with the client's prior agreement."
+      },
+      "initial_assessment": {
+        "tag": "Initial Assessment",
+        "title": "Initial Assessment and Confidentiality",
+        "p_1": "Before taking on a matter, the firm assesses its viability and scope. To do so, it may request the available documents, notices, and case records, as well as a chronological account of the facts. This assessment is confidential and allows the firm to determine whether it can act and with what approach.",
+        "p_2": "The information the client provides is handled under the duty of professional secrecy and is used solely for the purposes of the engagement."
       }
     },
     "constitucional": {
