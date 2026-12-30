@@ -3366,20 +3366,24 @@ section.section-padding-asym,
 }
 
 /* Corrección 6: Estados de interacción y accesibilidad homologados (foco visible y accesible con contraste WCAG 2.1 AA) */
-.page-contacto .contact-select:focus {
+.page-contacto .contact-select:focus,
+#solicitud-institucional select.form-input:focus {
   outline: none;
   border-color: var(--accent, #D4AF37);
   box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.25);
 }
 
 .page-contacto .form-group input:focus,
-.page-contacto .form-group textarea:focus {
+.page-contacto .form-group textarea:focus,
+#solicitud-institucional .form-group input:focus {
   border-color: var(--accent, #D4AF37);
 }
 
 .page-contacto .contact-select:focus-visible,
 .page-contacto .form-group input:focus-visible,
-.page-contacto .form-group textarea:focus-visible {
+.page-contacto .form-group textarea:focus-visible,
+#solicitud-institucional select.form-input:focus-visible,
+#solicitud-institucional .form-group input:focus-visible {
   outline: 2px solid var(--accent, #D4AF37);
   outline-offset: 2px;
   box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.25);
