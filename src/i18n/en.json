@@ -3486,7 +3486,7 @@
       "card_1": {
         "tag": "01",
         "title": "Consular protection and legal support",
-        "desc": "Legal support for missions and consular offices in criminal and criminal procedure matters, linked to the protection of their nationals, through analysis of the applicable rules, review of proceedings and legal coordination in Venezuela.",
+        "desc": "Legal support for missions and consular offices in criminal and criminal procedure matters for the protection of their nationals, including their representation when the mission so requests and the national consents, with analysis of the applicable rules and legal coordination in Venezuela.",
         "link": "VIEW DETAILS →"
       },
       "card_2": {
@@ -3514,7 +3514,68 @@
       "p1": "Requests from diplomatic missions and consular offices are handled confidentially and with a prior definition of the purpose, scope and expected outputs. The first communication makes it possible to identify the subject matter and to guide the form of collaboration.",
       "p2": "The firm provides legal advice on Venezuelan law. It does not exercise diplomatic or consular functions, nor does it replace the decisions that belong to each mission or consular office."
     },
-    "back_to_diplomatic": "BACK TO EMBASSIES & CONSULATES"
+    "back_to_diplomatic": "BACK TO EMBASSIES & CONSULATES",
+    "pages": {
+      "proteccion_consular": {
+        "intro": {
+          "p1": "Diplomatic missions and consular offices frequently deal with criminal and procedural matters affecting their nationals in Venezuela or their own personnel. This page describes the legal support the firm provides in those situations, from the normative and procedural examination of the case to the representation of the national before the competent Venezuelan authorities, where requested and agreed.",
+          "p2": "The firm acts at the request of the mission or consular office, with the confidentiality the subject requires and in accordance with international treaty law and Venezuelan law."
+        },
+        "note": {
+          "label": "Defining the engagement: ",
+          "text": "Advising the mission and representing the national are separate engagements, each with its own interlocutors, scope and formalization. Both are defined in writing from the outset."
+        },
+        "objeto": {
+          "title": "Purpose of the advice",
+          "p1": "The advice is directed at establishing the legal position in the case: the authority handling it, the stage of the proceedings, the legal position of the person concerned, the applicable safeguards and the actions available. It may concern nationals of the sending State who are under investigation, subject to criminal proceedings or deprived of their liberty in Venezuela, where the inquiry is submitted by the mission or consular office in the exercise of its functions."
+        },
+        "marco": {
+          "title": "Treaty and constitutional framework",
+          "viena_title": "The Vienna Conventions",
+          "viena_p1": "Article 3(1)(b) of the 1961 Vienna Convention on Diplomatic Relations includes, among the functions of a diplomatic mission, protecting the interests of the sending State and of its nationals within the limits permitted by international law. Article 70 of the 1963 Convention allows diplomatic missions to perform consular functions, so the consular rules also apply when the request comes from an embassy.",
+          "viena_p2": "Article 5 of the 1963 Convention covers protecting the interests of the sending State and its nationals (subparagraph (a)), helping and assisting them (subparagraph (e)) and representing them before courts and other authorities, or arranging appropriate representation (subparagraph (i)). The latter is subject to the practices and procedures of the receiving State and aims at obtaining provisional measures to preserve rights where a national cannot defend them in time.",
+          "art36_title": "Consular communication and access",
+          "art36_p1": "Article 36 addresses, for a national deprived of liberty: freedom of communication and access with consular officers (1(a)); the duty to inform the person without delay of their consular rights and, at their request, to notify the consular post of the detention (1(b)); and the officers' right to visit the national, converse with them and arrange for their legal representation (1(c)). These rights are not exercised where the national expressly opposes, and under paragraph 2 they are exercised in conformity with the laws of the receiving State, which must enable full effect to be given to the purposes of the article.",
+          "ven_title": "Venezuelan law",
+          "ven_p1": "Article 44(2) of the Constitution of the Bolivarian Republic of Venezuela expressly refers to consular notification, and Articles 26 and 49 guarantee effective judicial protection, the right of defense and due process. Advisory Opinion OC-16/99 of the Inter-American Court of Human Rights links the right to consular information with due process guarantees.",
+          "ven_p2": "Consular involvement does not replace legal assistance, the right to an interpreter or judicial review of the deprivation of liberty. The Convention allows consular officers to arrange representation; that representation is carried out by a lawyer, in accordance with Venezuelan law."
+        },
+        "asistencia": {
+          "title": "Support to the mission",
+          "intro": "Where the inquiry is submitted by the mission or consular office, the engagement may include:",
+          "items": [
+            "Identification of the rules governing consular information, notification and communication rights.",
+            "Examination of the legal conditions governing consular access and visits.",
+            "Review of available information concerning compliance with those safeguards.",
+            "Preparation of reports on procedural status, subject to lawful access to the relevant records.",
+            "Assessment of potential restrictions on rights and available legal avenues for their restoration.",
+            "Assistance in coordinating with defense counsel and other duly authorized interlocutors."
+          ],
+          "closing": "The purpose of this engagement is to provide legal support to the instructing mission or consular office. It does not replace the exercise of consular functions or assume, in this engagement, the responsibilities of defense counsel."
+        },
+        "representacion": {
+          "title": "Representation of nationals",
+          "p1": "The mission or consular office may ask the firm to represent one of its nationals. In that case, the national grants the power of attorney to the firm and is its client. The mission requests the service, channels it and, as is common practice, bears the costs, which usually relate to the initial costs of the case, unless the parties agree otherwise.",
+          "p2": "The parties determine the scope: a specific stage of the proceedings, several stages or all of them. The firm acts on the national's instructions and owes them the confidentiality inherent in the lawyer–client relationship. Information about the case is shared with the mission with the national's authorization and within the limits of applicable confidentiality. The firm does not act if the national objects."
+        },
+        "funcionarios": {
+          "title": "Proceedings involving officials",
+          "p1": "Where proceedings are brought against an official of the mission or consular office, the client is the institution unless the parties agree otherwise, and the costs are borne by it. The regime of immunities and privileges applicable to the official is particularly relevant, and its invocation or waiver is for the sending State. The assistance is provided subject to that determination and requires assessment and formalization separate from the institutional advisory engagement."
+        },
+        "limites": {
+          "title": "Limits of the engagement",
+          "p1": "The firm does not exercise diplomatic or consular functions and does not replace the decisions that belong to each mission or consular office. It does not guarantee results before Venezuelan authorities, whose criteria and timelines do not depend on the firm. The service does not include routine passport, visa or consular appointment processing.",
+          "p2": "Acceptance of each engagement depends on an assessment of its purpose, the firm's relevant practice areas and a check for potential conflicts of interest. The work, deliverables, fees and allocation of costs are agreed in writing in advance."
+        },
+        "solicitud": {
+          "title": "How to submit a request",
+          "p1": "For an initial assessment, it is enough to state the person's identity, the authority handling the matter, the stage of the proceedings, the degree of urgency and whether advice to the mission or representation of the national is sought.",
+          "box_title": "Institutional request",
+          "box_text": "Embassies and consulates may submit their request through the contact form, providing only identification details, the authority handling the matter and the degree of urgency. The firm replies as promptly as possible. Case details are addressed in subsequent communication, through the channel agreed with the mission.",
+          "box_cta": "Submit a request"
+        }
+      }
+    }
   },
   "scope_disclaimers": {
     "services": {

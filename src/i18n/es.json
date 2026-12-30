@@ -3486,7 +3486,7 @@
       "card_1": {
         "tag": "01",
         "title": "Protección consular y asistencia técnico-jurídica",
-        "desc": "Asistencia técnico-jurídica a misiones y oficinas consulares en materia penal y procesal penal, vinculada con la protección de sus nacionales, mediante análisis normativo, examen de actuaciones y coordinación jurídica en Venezuela.",
+        "desc": "Asistencia técnico-jurídica a misiones y oficinas consulares en materia penal y procesal penal para la protección de sus nacionales, incluida su representación cuando la misión lo solicita y el nacional lo consiente, con análisis normativo y coordinación jurídica en Venezuela.",
         "link": "VER DETALLES →"
       },
       "card_2": {
@@ -3514,7 +3514,68 @@
       "p1": "Las solicitudes de misiones diplomáticas y oficinas consulares se atienden con reserva y con una definición previa del objeto, el alcance y los productos esperados. La primera comunicación permite identificar la materia y orientar la forma de colaboración.",
       "p2": "La firma presta asesoramiento jurídico en derecho venezolano. No ejerce funciones diplomáticas ni consulares ni sustituye las decisiones que corresponden a cada misión u oficina consular."
     },
-    "back_to_diplomatic": "VOLVER A EMBAJADAS Y CONSULADOS"
+    "back_to_diplomatic": "VOLVER A EMBAJADAS Y CONSULADOS",
+    "pages": {
+      "proteccion_consular": {
+        "intro": {
+          "p1": "Las misiones diplomáticas y las oficinas consulares atienden con frecuencia procedimientos penales y procesales que afectan a sus nacionales en Venezuela o a su propio personal. Esta página describe la asistencia técnico-jurídica que la firma presta en esos supuestos, desde el examen normativo y procesal del caso hasta la representación del nacional ante las autoridades venezolanas competentes, cuando así se solicite y se acuerde.",
+          "p2": "La intervención se produce a requerimiento de la misión u oficina consular, con la reserva que exige la materia y con sujeción al derecho internacional convencional y al ordenamiento jurídico venezolano."
+        },
+        "note": {
+          "label": "Definición del encargo: ",
+          "text": "La asistencia a la misión y la representación del nacional son encargos distintos, con interlocutores, alcance y formalización propios. Ambos se delimitan por escrito desde el inicio."
+        },
+        "objeto": {
+          "title": "Objeto del asesoramiento",
+          "p1": "El asesoramiento se dirige a determinar la situación jurídica del caso: la autoridad que conoce, la fase del procedimiento, la posición jurídica de la persona, las garantías aplicables y las actuaciones procedentes. Puede referirse a nacionales del Estado que envía sometidos a investigación, proceso penal o privación de libertad en Venezuela, cuando la consulta sea formulada por la misión u oficina consular en el marco de sus funciones."
+        },
+        "marco": {
+          "title": "Marco convencional y constitucional",
+          "viena_title": "Convenciones de Viena",
+          "viena_p1": "El artículo 3.1.b de la Convención de Viena sobre Relaciones Diplomáticas de 1961 incluye entre las funciones de la misión diplomática la protección de los intereses del Estado acreditante y de sus nacionales, dentro de los límites que permite el derecho internacional. El artículo 70 de la Convención de 1963 permite a las misiones diplomáticas ejercer funciones consulares, de modo que las normas consulares también rigen cuando la solicitud proviene de una embajada.",
+          "viena_p2": "El artículo 5 de la Convención de 1963 comprende la protección de los intereses del Estado que envía y de sus nacionales (literal a), la ayuda y asistencia a estos (literal e) y la representación ante tribunales y otras autoridades, o la gestión de una representación apropiada (literal i). Este último literal se sujeta a las prácticas y procedimientos del Estado receptor y se orienta a obtener medidas provisionales de preservación de derechos cuando el nacional no pueda defenderse oportunamente.",
+          "art36_title": "Comunicación y acceso consular",
+          "art36_p1": "El artículo 36 regula, respecto del nacional privado de libertad: la libertad de comunicación y acceso con los funcionarios consulares (1.a); el deber de informarle sin dilación de sus derechos consulares y de notificar la detención a la oficina consular, si el interesado lo solicita (1.b); y las facultades de los funcionarios para visitarlo, conversar con él y organizar su representación legal (1.c). Estas facultades no se ejercen cuando el nacional se opone expresamente, y conforme al párrafo 2 se ejercen según las leyes del Estado receptor, que deben permitir el pleno efecto de los fines del artículo.",
+          "ven_title": "Ordenamiento venezolano",
+          "ven_p1": "El artículo 44.2 de la Constitución de la República Bolivariana de Venezuela remite expresamente a la notificación consular, y los artículos 26 y 49 garantizan la tutela judicial efectiva, el derecho a la defensa y el debido proceso. La Opinión Consultiva OC-16/99 de la Corte Interamericana de Derechos Humanos vincula el derecho a la información consular con las garantías del debido proceso.",
+          "ven_p2": "La intervención consular no sustituye la asistencia letrada, el derecho a intérprete ni el control judicial de la privación de libertad. La Convención faculta a organizar la representación; esta se ejerce por abogado, conforme al derecho venezolano."
+        },
+        "asistencia": {
+          "title": "Asistencia a la misión",
+          "intro": "Cuando la consulta es formulada por la misión u oficina consular, la intervención podrá comprender:",
+          "items": [
+            "Determinación del régimen aplicable a los derechos de información, notificación y comunicación consular.",
+            "Examen de las condiciones jurídicas de acceso y visita consular.",
+            "Análisis de los antecedentes disponibles sobre la observancia de dichas garantías.",
+            "Elaboración de informes relativos a la situación procesal, con sujeción al acceso legítimo a las actuaciones.",
+            "Evaluación de eventuales restricciones de derechos y de las vías jurídicas para su restablecimiento.",
+            "Asistencia en la coordinación con la defensa técnica y demás interlocutores debidamente autorizados."
+          ],
+          "closing": "La finalidad de este encargo es proporcionar soporte jurídico a la representación consultante, sin sustituir el ejercicio de la función consular ni asumir en él las atribuciones propias de la defensa técnica."
+        },
+        "representacion": {
+          "title": "Representación de connacionales",
+          "p1": "La misión u oficina consular puede solicitar a la firma la representación de uno de sus nacionales. En ese supuesto, el nacional otorga el poder a la firma y es su cliente. La misión solicita el servicio, lo canaliza y, como es práctica común, asume los gastos, que suelen corresponder a los iniciales del caso, salvo acuerdo distinto entre las partes.",
+          "p2": "El alcance lo determinan las partes: una fase concreta del procedimiento, varias o su totalidad. La firma actúa conforme a las instrucciones del nacional y le debe la reserva propia de la relación abogado-cliente. La información del caso se comunica a la misión con autorización del nacional y dentro de los límites de la confidencialidad aplicable. La firma no interviene si el nacional se opone."
+        },
+        "funcionarios": {
+          "title": "Procedimientos que involucran a funcionarios",
+          "p1": "Cuando el procedimiento se sigue contra un funcionario de la misión o de la oficina consular, el cliente es la institución, salvo acuerdo distinto entre las partes, y los gastos corren por su cuenta. Adquiere especial relevancia el régimen de inmunidades y privilegios del funcionario, cuya invocación o renuncia corresponde al Estado acreditante o al Estado que envía, según se trate de funcionarios diplomáticos o consulares. La asistencia se presta con sujeción a esa determinación y requiere evaluación y formalización independientes del asesoramiento institucional."
+        },
+        "limites": {
+          "title": "Límites del encargo",
+          "p1": "La firma no ejerce funciones diplomáticas ni consulares, ni sustituye las decisiones que corresponden a cada misión u oficina consular. No garantiza resultados ante las autoridades venezolanas, cuyos criterios y plazos no dependen de ella. El servicio no comprende la tramitación ordinaria de pasaportes, visados o citas consulares.",
+          "p2": "La aceptación de cada encargo depende de la evaluación de su objeto, de la competencia material de la firma y de la verificación de posibles conflictos de interés. Las actuaciones, los productos, los honorarios y la distribución de gastos se establecen previamente por escrito."
+        },
+        "solicitud": {
+          "title": "Cómo plantear la solicitud",
+          "p1": "Para una evaluación inicial basta con indicar la identidad de la persona, la autoridad que conoce del asunto, la fase del procedimiento, el grado de urgencia y si se requiere asesoramiento a la misión o representación del nacional.",
+          "box_title": "Solicitud institucional",
+          "box_text": "Las embajadas y los consulados pueden plantear su solicitud a través del formulario de contacto, indicando únicamente los datos de identificación, la autoridad que conoce del asunto y el grado de urgencia. La firma responde a la mayor brevedad. El detalle del caso se trata en la comunicación posterior, por el canal que se acuerde.",
+          "box_cta": "Enviar solicitud"
+        }
+      }
+    }
   },
   "scope_disclaimers": {
     "services": {

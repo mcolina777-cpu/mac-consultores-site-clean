@@ -1,6 +1,7 @@
 import React from 'react';
 import { getDictionary } from '@/i18n/getDictionary';
-import DiplomaticServiceView from '@/components/diplomatic/DiplomaticServiceView';
+import DiplomaticDetailView from '@/components/diplomatic/DiplomaticDetailView';
+import { getRoute } from '@/lib/routes';
 import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -17,10 +18,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title,
     description,
-    robots: {
-      index: false,
-      follow: false,
-    },
     alternates: {
       canonical: url,
       languages: {
@@ -34,19 +31,32 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function ProteccionConsularPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const dict = await getDictionary(locale);
-  const data = dict?.consular_diplomatic;
-  const card = data?.areas?.card_1;
+  const diplomatic = dict?.consular_diplomatic;
+  const card = diplomatic?.areas?.card_1;
+  const pageData = diplomatic?.pages?.proteccion_consular;
+
+  const data = {
+    tag: diplomatic?.tag,
+    h1: card?.title,
+    subtitle: card?.desc,
+    cta: diplomatic?.cta,
+    closing: diplomatic?.closing,
+    ...pageData,
+  };
+
+  const contactUrl = `${getRoute(locale, 'contact')}?materia=internacional#formulario-contacto`;
+  const back = {
+    url: getRoute(locale, 'services.consular_diplomatic'),
+    label: diplomatic?.back_to_diplomatic,
+  };
 
   return (
-    <DiplomaticServiceView
+    <DiplomaticDetailView
       locale={locale}
-      tag={data?.tag}
-      title={card?.title}
-      subtitle={card?.desc}
-      section={data?.sections?.consular_support}
-      cta={data?.cta}
-      backLabel={data?.back_to_diplomatic}
+      data={data}
       disclaimer={dict?.scope_disclaimers?.consular}
+      contactUrl={contactUrl}
+      back={back}
     />
   );
 }

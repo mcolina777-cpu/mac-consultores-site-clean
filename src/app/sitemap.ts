@@ -38,6 +38,7 @@ const routes: RouteDefinition[] = [
   { es: '/services/consular/casacion-tutela-constitucional', en: '/services/consular/criminal-cassation-constitutional-protection' },
   { es: '/services/consular/extradicion-coordinacion-internacional', en: '/services/consular/extradition-international-coordination' },
   '/services/consular/diplomatic-advisory',
+  { es: '/services/consular/diplomatic-advisory/proteccion-consular', en: '/services/consular/diplomatic-advisory/consular-protection-support' },
   '/resources/economic-criminal-risk',
   '/resources/international-legal-services',
   '/resources/defense-documentation',
