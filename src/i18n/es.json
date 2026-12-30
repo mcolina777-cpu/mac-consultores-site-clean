@@ -133,6 +133,7 @@
     "noticias": "Noticias",
     "servicios": "Servicios",
     "internacional": "Internacional",
+    "embajadas_consulados": "Embajadas y Consulados",
     "alianzas": "Alianzas",
     "contacto": "Contacto"
   },
@@ -147,7 +148,8 @@
     "delitos_informaticos": "Delitos Informáticos y Evidencia Digital",
     "consultoria_preventiva": "Consultoría Jurídica Preventiva",
     "sector_petrolero": "Sector Petrolero",
-    "consular": "Práctica Internacional",
+    "consular": "Internacional",
+    "embajadas_consulados": "Embajadas y Consulados",
     "colaboracion": "Alianzas y Corresponsalía",
     "officeAddress": "Torre Financiera",
     "timezoneCity": "Caracas, Venezuela",
@@ -246,7 +248,7 @@
       "card_1_desc": "Litigio penal corporativo, delitos económicos, tutela de derechos fundamentales y recursos extraordinarios de casación ante el Tribunal Supremo de Justicia, sujetos a examen previo de admisibilidad.",
       "card_1_link": "Ver áreas de práctica →",
       "card_2_tag": "02 · ASUNTOS TRANSFRONTERIZOS",
-      "card_2_title": "Internacional · Representación Jurídica en Venezuela",
+      "card_2_title": "Internacional",
       "card_2_desc": "Representación jurídica y mandatos específicos para empresas extranjeras, directivos y personas no residentes con intereses patrimoniales y operaciones en Venezuela.",
       "card_2_link": "Servicios internacionales →",
       "card_3_tag": "03 · COOPERACIÓN JURÍDICA",
@@ -1081,7 +1083,7 @@
       },
       "international": {
         "tag": "03 · ASUNTOS TRANSFRONTERIZOS",
-        "title": "Representación Jurídica en Venezuela",
+        "title": "Internacional",
         "desc": "Actuación en nombre de empresas, personas y patrimonios no residentes con asuntos, operaciones o intereses en Venezuela.",
         "link": "Servicios internacionales →"
       },

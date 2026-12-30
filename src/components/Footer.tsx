@@ -19,6 +19,7 @@ type FooterDict = {
     consultoria_preventiva?: string;
     sector_petrolero?: string;
     consular?: string;
+    embajadas_consulados?: string;
     colaboracion?: string;
     legal_intelligence?: string;
     location?: string;
@@ -85,7 +86,10 @@ export default function Footer({
     f.sector_petrolero ||
     (locale === "en" ? "Oil Sector Advisory" : "Sector Petrolero");
   const consularLabel =
-    f.consular || (locale === "en" ? "International Practice" : "Práctica Internacional");
+    f.consular || (locale === "en" ? "International" : "Internacional");
+  const embajadasConsuladosLabel =
+    f.embajadas_consulados ||
+    (locale === "en" ? "Embassies & Consulates" : "Embajadas y Consulados");
   const colaboracionLabel =
     f.colaboracion ||
     (locale === "en" ? "Partnerships and Local Counsel" : "Alianzas y Corresponsalía");
@@ -179,6 +183,11 @@ export default function Footer({
               <li>
                 <Link href={getRoute(locale, "services.consular")}>
                   {consularLabel}
+                </Link>
+              </li>
+              <li>
+                <Link href={getRoute(locale, "services.consular_diplomatic")}>
+                  {embajadasConsuladosLabel}
                 </Link>
               </li>
               <li>

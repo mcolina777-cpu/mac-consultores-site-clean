@@ -133,6 +133,7 @@
     "noticias": "News",
     "servicios": "Services",
     "internacional": "International",
+    "embajadas_consulados": "Embassies & Consulates",
     "alianzas": "Alliances",
     "contacto": "Contact"
   },
@@ -147,7 +148,8 @@
     "delitos_informaticos": "Cybercrimes & Digital Evidence",
     "consultoria_preventiva": "Preventive Legal Consulting",
     "sector_petrolero": "Oil Sector Advisory",
-    "consular": "International Practice",
+    "consular": "International",
+    "embajadas_consulados": "Embassies & Consulates",
     "colaboracion": "Partnerships and Local Counsel",
     "officeAddress": "Torre Financiera",
     "timezoneCity": "Caracas, Venezuela",
@@ -246,7 +248,7 @@
       "card_1_desc": "Corporate criminal defense, economic crimes, fundamental rights protection, and extraordinary cassation appeals before the Supreme Tribunal of Justice, subject to a prior admissibility review.",
       "card_1_link": "View practice areas →",
       "card_2_tag": "02 · CROSS-BORDER MATTERS",
-      "card_2_title": "International · Legal Representation in Venezuela",
+      "card_2_title": "International",
       "card_2_desc": "Direct legal representation and specialized mandates for foreign corporations, executive boards, and non-resident individuals with assets or operations in Venezuela.",
       "card_2_link": "International legal services →",
       "card_3_tag": "03 · LEGAL COOPERATION",
@@ -1081,7 +1083,7 @@
       },
       "international": {
         "tag": "03 · CROSS-BORDER MATTERS",
-        "title": "Legal Representation in Venezuela",
+        "title": "International",
         "desc": "Acting on behalf of non-resident companies, individuals and asset holdings with matters, operations, or interests in Venezuela.",
         "link": "International services →"
       },

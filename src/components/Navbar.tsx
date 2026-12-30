@@ -252,6 +252,7 @@ export default function Navbar({ dict, locale }: { dict: Record<string, string>,
   const aboutHref = getRoute(locale, "about");
   const servicesHref = getRoute(locale, "services");
   const consularHref = getRoute(locale, "services.consular");
+  const diplomaticHref = getRoute(locale, "services.consular_diplomatic");
   const alliancesHref = getRoute(locale, "services.international_cooperation");
   const contactHref = getRoute(locale, "contact");
 
@@ -269,7 +270,13 @@ export default function Navbar({ dict, locale }: { dict: Record<string, string>,
       label: dict?.servicios,
       isActive: matchesPrefix(servicesHref) && !matchesPrefix(consularHref) && !matchesPrefix(alliancesHref),
     },
-    { key: "consular", href: consularHref, label: dict?.internacional, isActive: matchesPrefix(consularHref) },
+    {
+      key: "consular",
+      href: consularHref,
+      label: dict?.internacional,
+      isActive: matchesPrefix(consularHref) && !matchesPrefix(diplomaticHref),
+    },
+    { key: "diplomatic", href: diplomaticHref, label: dict?.embajadas_consulados, isActive: matchesPrefix(diplomaticHref) },
     { key: "alliances", href: alliancesHref, label: dict?.alianzas, isActive: matchesPrefix(alliancesHref) },
     { key: "contact", href: contactHref, label: dict?.contacto, isActive: matchesPrefix(contactHref) },
   ];

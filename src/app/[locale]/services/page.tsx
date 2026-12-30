@@ -240,7 +240,7 @@ export default async function Servicios({ params }: { params: Promise<{ locale: 
               </span>
             </Link>
 
-            {/* TARJETA 07: REPRESENTACIÓN JURÍDICA EN VENEZUELA */}
+            {/* TARJETA 07: INTERNACIONAL */}
             <Link
               href={getRoute(locale, "services.consular")}
               className="card"
@@ -249,8 +249,8 @@ export default async function Servicios({ params }: { params: Promise<{ locale: 
               <span className="section-tag">07</span>
               <h3 className="serif">
                 {isEs
-                  ? 'Práctica Internacional'
-                  : 'International Practice'}
+                  ? 'Internacional'
+                  : 'International'}
               </h3>
               <p className="card-editorial-text">
                 {isEs

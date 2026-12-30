@@ -1265,7 +1265,7 @@ footer > .container,
 .footer-services-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-template-rows: repeat(3, auto);
+  grid-template-rows: repeat(4, auto);
   grid-auto-flow: column;
   column-gap: 40px;
   row-gap: 12px;
@@ -1568,7 +1568,7 @@ footer > .container,
 
   .footer-services-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: repeat(3, auto);
+    grid-template-rows: repeat(4, auto);
     grid-auto-flow: column;
     column-gap: 28px;
     row-gap: 12px;
