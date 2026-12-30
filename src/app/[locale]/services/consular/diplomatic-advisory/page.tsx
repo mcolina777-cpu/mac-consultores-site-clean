@@ -63,7 +63,7 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
   const sec = data?.sections;
 
   const contactUrl = `${getRoute(locale, 'contact')}?materia=internacional#formulario-contacto`;
-  const returnUrl = getRoute(locale, 'services.consular');
+  const returnUrl = getRoute(locale, 'services');
 
   return (
     <main id="contenido-principal" className="page-consular-detail">
@@ -71,6 +71,7 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
       <header className="page-header header-soft-bg">
         <div className="container">
           <div className="layout-reading">
+            <span className="section-tag">{data?.tag}</span>
             <h1 className="mb-1-5rem serif">{data?.h1}</h1>
             <p className="hero-subtitle mb-1-5rem">{data?.lead}</p>
             <p className="text-left mb-2rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>

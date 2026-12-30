@@ -3333,11 +3333,12 @@
     }
   },
   "consular_diplomatic": {
+    "tag": "EMBAJADAS Y CONSULADOS",
     "h1": "Asesoría jurídica a embajadas y consulados en Venezuela",
     "lead": "Asesoramiento jurídico institucional, elaboración de dictámenes y asistencia técnico-jurídica a misiones diplomáticas y oficinas consulares en materias de derecho venezolano, con especial referencia al ámbito penal, procesal penal y constitucional.",
     "introduction": "Mac Consultores Jurídicos & Asociados presta asesoramiento externo para el examen de consultas institucionales, la evaluación de contingencias y la determinación de alternativas de actuación jurídica. La intervención se circunscribe al objeto del encargo, a las materias aceptadas por la firma y a las facultades de los representantes autorizados para conferirlo.",
     "cta": "SOLICITAR ASESORAMIENTO INSTITUCIONAL",
-    "back": "VOLVER A INTERNACIONAL",
+    "back": "VOLVER A SERVICIOS",
     "sections": {
       "scope": {
         "title": "Objeto y alcance del asesoramiento",

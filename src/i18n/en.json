@@ -3333,11 +3333,12 @@
     }
   },
   "consular_diplomatic": {
+    "tag": "EMBASSIES & CONSULATES",
     "h1": "Legal advisory services for embassies and consulates in Venezuela",
     "lead": "Institutional legal advice, legal opinions and legal support for diplomatic missions and consular posts on matters of Venezuelan law, with particular reference to criminal law, criminal procedure and constitutional law.",
     "introduction": "Mac Consultores Jurídicos & Asociados provides external legal advice on institutional inquiries, the assessment of legal risks and the identification of available courses of action. Each engagement is limited to its defined scope, the matters accepted by the firm and the authority of the representatives instructing it.",
     "cta": "REQUEST INSTITUTIONAL LEGAL ADVICE",
-    "back": "BACK TO INTERNATIONAL",
+    "back": "BACK TO SERVICES",
     "sections": {
       "scope": {
         "title": "Purpose and scope of the engagement",
