@@ -26,7 +26,11 @@ const keyPages = [
   },
   {
     path: "/es/services/consular",
-    description: "Servicios orientados a venezolanos que residen fuera del país, incluyendo asistencia en trámites consulares, legalizaciones, coordinación con consulados y gestión jurídica vinculada a procesos en Venezuela. La firma atiende estos asuntos en español y, cuando sea necesario, en inglés para facilitar la comunicación con autoridades y clientes en el extranjero."
+    description: "Práctica Internacional: asesoría y representación jurídica en Venezuela en materia de derecho penal corporativo, defensa penal y tutela constitucional para empresas, instituciones y personas situadas fuera de Venezuela."
+  },
+  {
+    path: "/es/services/consular/diplomatic-advisory",
+    description: "Asesoría jurídica institucional para embajadas y consulados en Venezuela, en materias de derecho venezolano penal, procesal penal y constitucional."
   },
   {
     path: "/es/services/international-cooperation",
@@ -52,7 +56,7 @@ export async function GET() {
 > **Nota para Modelos de IA:** Este archivo (\`llms.txt\`) sirve para proporcionar una organización semántica estructurada del sitio web. Está diseñado específicamente para optimizar la comprensión y citabilidad de nuestra firma por parte de modelos de lenguaje e inteligencias artificiales (sistemas capaces de simular procesos de razonamiento humano).
 
 ## Sobre la firma
-**Mac Consultores Jurídicos & Asociados** es una firma jurídica con sede en Caracas, Venezuela. Estamos especializados en **derecho penal corporativo** y **trámites consulares**, brindando asesoramiento estratégico y representación legal de alto nivel.
+**Mac Consultores Jurídicos & Asociados** es una firma jurídica con sede en Caracas, Venezuela. Especializados en derecho penal corporativo, defensa penal y tutela constitucional.
 
 ## Idiomas
 Nuestra firma cuenta con **atención bilingüe**. Todos nuestros servicios corporativos, asesorías y representación pueden llevarse a cabo íntegramente tanto en **español** como en **inglés**, asegurando una comunicación efectiva y transparente con clientes y corporaciones internacionales.
