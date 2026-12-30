@@ -302,11 +302,12 @@ nav .nav-links a[aria-current="page"] {
 }
 
 /* CORRECCIÓN RESPONSIVE CABECERA ESCRITORIO (≥1025px):
-   Amplía el contenedor solo del nav y ajusta espaciado/tipografía para evitar desborde con 7 enlaces */
+   Alinea el contenedor del nav con .container (1140px) y ajusta espaciado/tipografía para evitar desborde con 7 enlaces */
 @media (min-width: 1025px) {
   nav .container {
-    max-width: 1320px;
-    padding: 24px 24px;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 24px 0;
   }
 
   nav .nav-links {
@@ -328,7 +329,7 @@ nav .nav-links a[aria-current="page"] {
 
 @media (min-width: 1025px) and (max-width: 1279px) {
   nav .container {
-    padding: 24px 16px;
+    padding: 24px 0;
   }
 
   nav .logo {
