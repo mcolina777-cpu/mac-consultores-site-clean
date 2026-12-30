@@ -428,6 +428,19 @@ nav .nav-links a[aria-current="page"] {
   padding-bottom: 80px;
 }
 
+@media (min-width: 769px) and (max-width: 1200px) {
+  .hero .container {
+    width: 95%;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
 .hero-content {
   max-width: 720px;
   position: relative;
