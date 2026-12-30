@@ -39,13 +39,23 @@ const nextConfig: NextConfig = {
       // Consular Cross-URL 308 Permanent Redirects (evitar duplicidad y canibalización SEO)
       // 1. Cruces de slugs en inglés bajo /es -> hacia slug oficial en español
       {
+        source: '/es/services/consular/practica-consular',
+        destination: '/es/services/consular',
+        permanent: true,
+      },
+      {
         source: '/es/services/consular/consular-practice',
-        destination: '/es/services/consular/practica-consular',
+        destination: '/es/services/consular',
+        permanent: true,
+      },
+      {
+        source: '/es/services/consular/gestion-documental',
+        destination: '/es/services/consular',
         permanent: true,
       },
       {
         source: '/es/services/consular/document-management',
-        destination: '/es/services/consular/gestion-documental',
+        destination: '/es/services/consular',
         permanent: true,
       },
       {
@@ -74,8 +84,13 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: '/es/services/consular/poderes-y-mandatos',
+        destination: '/es/services/consular',
+        permanent: true,
+      },
+      {
         source: '/es/services/consular/strategic-powers',
-        destination: '/es/services/consular/poderes-y-mandatos',
+        destination: '/es/services/consular',
         permanent: true,
       },
       {
@@ -95,13 +110,23 @@ const nextConfig: NextConfig = {
       },
       // 2. Cruces de slugs en español bajo /en -> hacia slug oficial en inglés
       {
+        source: '/en/services/consular/consular-practice',
+        destination: '/en/services/consular',
+        permanent: true,
+      },
+      {
         source: '/en/services/consular/practica-consular',
-        destination: '/en/services/consular/consular-practice',
+        destination: '/en/services/consular',
+        permanent: true,
+      },
+      {
+        source: '/en/services/consular/document-management',
+        destination: '/en/services/consular',
         permanent: true,
       },
       {
         source: '/en/services/consular/gestion-documental',
-        destination: '/en/services/consular/document-management',
+        destination: '/en/services/consular',
         permanent: true,
       },
       {
@@ -130,8 +155,13 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: '/en/services/consular/strategic-powers',
+        destination: '/en/services/consular',
+        permanent: true,
+      },
+      {
         source: '/en/services/consular/poderes-y-mandatos',
-        destination: '/en/services/consular/strategic-powers',
+        destination: '/en/services/consular',
         permanent: true,
       },
       {

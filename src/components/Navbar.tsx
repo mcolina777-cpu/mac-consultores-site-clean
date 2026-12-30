@@ -36,12 +36,9 @@ export function resolveLocalizedUrl(targetLocale: string, currentPath: string): 
   const routePairs: [string, string][] = [
     ['/es/services/constitucional', '/en/services/constitutional'],
     ['/es/seleccion-de-casos', '/en/case-selection'],
-    ['/es/services/consular/practica-consular', '/en/services/consular/consular-practice'],
-    ['/es/services/consular/gestion-documental', '/en/services/consular/document-management'],
     ['/es/services/consular/contratos-internacionales', '/en/services/consular/international-contracts'],
     ['/es/services/sector-petrolero', '/en/services/oil-sector'],
     ['/es/services/consular/representacion-judicial', '/en/services/consular/judicial-representation'],
-    ['/es/services/consular/poderes-y-mandatos', '/en/services/consular/strategic-powers'],
     ['/es/services/consular/opiniones-juridicas', '/en/services/consular/legal-opinions'],
     ['/es/services/consular/casacion-tutela-constitucional', '/en/services/consular/criminal-cassation-constitutional-protection'],
     ['/es/services/consular/extradicion-coordinacion-internacional', '/en/services/consular/extradition-international-coordination'],

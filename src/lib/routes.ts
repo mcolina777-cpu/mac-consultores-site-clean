@@ -39,11 +39,8 @@ export type RouteKey =
   | "resources.economic_criminal_risk"
   | "resources.defense_documentation"
   | "resources.international_legal_services"
-  | "consular.practica_consular"
-  | "consular.gestion_documental"
   | "consular.contratos_internacionales"
   | "consular.representacion_judicial"
-  | "consular.poderes_y_mandatos"
   | "consular.opiniones_juridicas"
   | "consular.casacion_tutela"
   | "consular.extradicion"
@@ -89,11 +86,8 @@ const routes: Record<AppLocale, Record<RouteKey, string>> = {
     "resources.economic_criminal_risk": "/es/resources/economic-criminal-risk",
     "resources.defense_documentation": "/es/resources/defense-documentation",
     "resources.international_legal_services": "/es/resources/international-legal-services",
-    "consular.practica_consular": "/es/services/consular/practica-consular",
-    "consular.gestion_documental": "/es/services/consular/gestion-documental",
     "consular.contratos_internacionales": "/es/services/consular/contratos-internacionales",
     "consular.representacion_judicial": "/es/services/consular/representacion-judicial",
-    "consular.poderes_y_mandatos": "/es/services/consular/poderes-y-mandatos",
     "consular.opiniones_juridicas": "/es/services/consular/opiniones-juridicas",
     "consular.casacion_tutela": "/es/services/consular/casacion-tutela-constitucional",
     "consular.extradicion": "/es/services/consular/extradicion-coordinacion-internacional",
@@ -138,11 +132,8 @@ const routes: Record<AppLocale, Record<RouteKey, string>> = {
     "resources.economic_criminal_risk": "/en/resources/economic-criminal-risk",
     "resources.defense_documentation": "/en/resources/defense-documentation",
     "resources.international_legal_services": "/en/resources/international-legal-services",
-    "consular.practica_consular": "/en/services/consular/consular-practice",
-    "consular.gestion_documental": "/en/services/consular/document-management",
     "consular.contratos_internacionales": "/en/services/consular/international-contracts",
     "consular.representacion_judicial": "/en/services/consular/judicial-representation",
-    "consular.poderes_y_mandatos": "/en/services/consular/strategic-powers",
     "consular.opiniones_juridicas": "/en/services/consular/legal-opinions",
     "consular.casacion_tutela": "/en/services/consular/criminal-cassation-constitutional-protection",
     "consular.extradicion": "/en/services/consular/extradition-international-coordination",

@@ -37,7 +37,6 @@
       "label_desc": "Descripción breve de su consulta",
       "placeholder_desc": "Describa de forma breve y objetiva el motivo de su consulta (máximo 500 caracteres).",
       "hint_admin": "Este canal no está habilitado para emitir criterios legales ni indicar qué debe hacer en su caso concreto. Su finalidad es exclusivamente administrativa: recopilar información básica para valorar la pertinencia de una consulta profesional sujeta a honorarios.",
-      "hint_fees": "Toda consulta profesional está sujeta a honorarios, que podrán ser facturados por hora o según el alcance del encargo. Para cualquier actuación de representación (por ejemplo, interposición de denuncias o querellas, gestión de trámites consulares o comparecencias en su nombre), es imprescindible el otorgamiento de un poder de representación previamente analizado y redactado de forma personalizada para su caso.",
       "hint_relation": "Las comunicaciones remitidas mediante este formulario no constituyen, por sí mismas, una relación abogado–cliente, no implican aceptación del asunto y no generan obligación de representación por parte de la firma.",
       "messaging_policy": "Por razones de confidencialidad, rigor técnico y resguardo del secreto profesional, la firma no brinda asesoría jurídica a través de mensajes de texto ni de plataformas de mensajería instantánea. Los asuntos se evalúan exclusivamente mediante este proceso formal de admisión.",
       "btn": "ENVIAR SOLICITUD DE ADMISIÓN",
@@ -609,7 +608,6 @@
     "breadcrumb": "INTERNACIONAL",
     "h1": "Práctica Internacional: Asesoría y Representación Jurídica en Venezuela",
     "subtitle": "Derecho penal corporativo, defensa penal y tutela constitucional para empresas, instituciones y personas situadas fuera de Venezuela.",
-    "intro_p": "Mac Consultores Jurídicos & Asociados atiende a personas y empresas situadas fuera de Venezuela que requieren intervención jurídica en el país en asuntos de derecho penal corporativo, defensa penal y tutela constitucional. Cada encargo se evalúa a partir de los hechos, la documentación disponible y el alcance de la actuación solicitada. La firma también examina riesgos penales en operaciones y relaciones contractuales con efectos en Venezuela y asesora en poderes y documentación vinculados con los servicios que presta.",
     "cta_primary": "SOLICITAR EVALUACIÓN JURÍDICA",
     "cta_secondary": "CONSULTAR SERVICIOS INTERNACIONALES",
     "bloque_1": {
@@ -656,17 +654,6 @@
       "desc": "La recepción de antecedentes permite establecer el alcance y los honorarios de la evaluación jurídica inicial. Su realización proporciona la base para determinar, cuando corresponda, las actuaciones, entregables y condiciones de una intervención posterior.",
       "cta": "SOLICITAR EVALUACIÓN JURÍDICA",
       "btn_secondary": "← VOLVER AL INICIO"
-    },
-    "form": {
-      "title": "Solicite Asistencia desde el Exterior",
-      "desc": "Indíquenos su situación y el país donde reside. Un experto le contactará para coordinar su representación en Venezuela.",
-      "label_name": "Nombre y Apellido",
-      "placeholder_name": "Ej. Juan Pérez",
-      "label_country": "País de Residencia",
-      "placeholder_country": "Ej. España, Estados Unidos, Chile",
-      "label_message": "Mensaje / Requerimiento",
-      "placeholder_message": "Describa brevemente el trámite o caso judicial en Venezuela",
-      "btn": "ENVIAR SOLICITUD DE EVALUACIÓN"
     },
     "editorial": {
       "tag": "REPRESENTACIÓN Y DOCUMENTACIÓN TRANSFRONTERIZA",
@@ -970,12 +957,6 @@
       "og_title": "Actualidad Jurídica y Noticias Legales | Mac Consultores",
       "og_description": "Novedades regulatorias y actualidad jurídica en Venezuela con identificación de las fuentes consultadas."
     },
-    "blog_regimen_poderes_cpc_copp": {
-      "title": "Procesal Penal: El Régimen de Poderes en el CPC y el COPP | Mac Consultores Jurídicos & Asociados",
-      "description": null,
-      "og_title": null,
-      "og_description": null
-    },
     "socios_colaboradores": {
       "title": "Socios y Colaboradores | Mac Consultores Jurídicos & Asociados",
       "description": null,
@@ -1059,8 +1040,7 @@
       "desc": "Ejercemos la tutela y defensa técnica de derechos fundamentales mediante la interposición de acciones de amparo constitucional, hábeas corpus, hábeas data y recursos de interpretación jurídica. Salvaguardamos la supremacía constitucional y el debido proceso en controversias complejas, restableciendo situaciones jurídicas infringidas y garantizando la tutela judicial efectiva ante la Sala Constitucional."
     },
     "card_3": {
-      "title": "Derecho Internacional",
-      "desc": "Brindamos asesoría jurídica integral y representación letrada en trámites y gestiones consulares para venezolanos y extranjeros no residentes. Diseñamos mandatos específicos, estructuramos actos jurídicos bilaterales y adecuamos instrumentos notariales para garantizar su inmediata eficacia legal y plena validez patrimonial en Venezuela, previniendo nulidades formales o demoras registrales."
+      "title": "Derecho Internacional"
     }
   },
   "news": {
@@ -1804,60 +1784,6 @@
     }
   },
   "consular": {
-    "practica_consular": {
-      "h1": "Asesoría jurídica vinculada con actuaciones consulares",
-      "intro": {
-        "p1": "Las actuaciones ante representaciones consulares y notarías en el exterior suelen constituir el presupuesto formal para actos jurídicos que surtirán efectos en Venezuela, particularmente en el otorgamiento de poderes, mandatos, autorizaciones y declaraciones.",
-        "p2": "Mac Consultores Jurídicos & Asociados asesora en la adecuación jurídica de los instrumentos y en la revisión de los requisitos formales exigidos por las autoridades venezolanas receptoras, evaluando previamente la correspondencia del asunto con los servicios de la firma.",
-        "p3": "Esta labor se dirige a personas y empresas situadas fuera de Venezuela que requieren otorgar o revisar documentos para su utilización en el país. La posibilidad de atender un asunto sin traslado personal no constituye una regla general y debe examinarse según el trámite y las exigencias de cada autoridad."
-      },
-      "when_we_intervene": {
-        "title": "Cuándo intervenimos",
-        "items": [
-          "Asesoría jurídica previa a actuaciones ante representaciones consulares y notarías extranjeras.",
-          "Preparación y adecuación de documentos destinados a surtir efectos jurídicos en Venezuela.",
-          "Revisión y delimitación de facultades en poderes especiales, mandatos y declaraciones.",
-          "Determinación del alcance de las atribuciones conferidas al apoderado o representante local.",
-          "Coordinación de requisitos formales entre el otorgante situado en el extranjero y las partes en Venezuela.",
-          "Revisión de documentos corporativos o societarios vinculados con las materias que asume la firma.",
-          "Coordinación con notarios y profesionales que intervengan en el otorgamiento del instrumento.",
-          "Evaluación de la correspondencia entre el documento otorgado y el trámite a realizarse en Venezuela."
-        ]
-      },
-      "approach": {
-        "title": "Nuestro enfoque",
-        "p1": "No concebimos la actuación consular como un trámite aislado. La pregunta central es qué efecto jurídico necesita producir el cliente y cuál es el instrumento adecuado para conseguirlo.",
-        "p2": "Por ello, examinamos previamente la finalidad de la actuación, la condición jurídica del otorgante y del representante, el alcance de las facultades requeridas y la autoridad ante la cual posteriormente deberá utilizarse el documento.",
-        "p3": "Esta metodología permite reducir errores frecuentes: poderes insuficientes, facultades excesivamente amplias o imprecisas, documentos incompatibles con la finalidad perseguida o actuaciones realizadas sin considerar la etapa jurídica posterior.",
-        "p4": "Nuestra función consiste en conectar la actuación realizada en el exterior con su finalidad jurídica efectiva en Venezuela, coordinando los distintos componentes de la operación bajo una dirección jurídica coherente."
-      }
-    },
-    "gestion_documental": {
-      "h1": "Documentos otorgados en el exterior",
-      "subtitle": "Revisión jurídica de requisitos formales para la utilización de documentos extranjeros en Venezuela.",
-      "intro": {
-        "p1": "La utilización en Venezuela de documentos otorgados en el extranjero exige verificar previamente su idoneidad formal, más allá de la obtención mecánica de una apostilla o legalización. La labor jurídica consiste en determinar qué documento se requiere, cuál es su finalidad ante las autoridades u órganos venezolanos y qué requisitos debe reunir para sustentar la actuación prevista.",
-        "p2": "Un instrumento válidamente otorgado en el país de origen puede resultar insuficiente o inadmisible ante órganos receptores en Venezuela si no satisface las exigencias de autenticación, legalización o apostilla, traducción oficial o adecuación formal previstas en la legislación aplicable.",
-        "p3": "Mac Consultores Jurídicos & Asociados asesora a personas y empresas situadas en el extranjero en el examen y adecuación formal de documentos destinados a surtir efectos en Venezuela, evaluando previamente su correspondencia con los servicios de la firma. La firma no atiende trámites documentales vinculados con divorcios, sucesiones, partición de bienes ni litigación civil."
-      },
-      "when_we_intervene": {
-        "title": "Cuándo intervenimos",
-        "items": [
-          "Examen de requisitos formales en documentos públicos y privados otorgados en el exterior para su presentación ante autoridades u órganos competentes en Venezuela.",
-          "Determinación de la vía de autenticación aplicable al instrumento, sea mediante apostilla bajo el Convenio de La Haya o legalización consular ordinaria.",
-          "Revisión de los requisitos de traducción aplicables al documento para su utilización en Venezuela.",
-          "Evaluación de la correspondencia formal entre el documento otorgado en el extranjero y la actuación específica que se pretende sustentar en el país.",
-          "Identificación preventiva de inconsistencias formales, omisiones o defectos que puedan impedir o demorar la admisibilidad del documento ante el órgano receptor."
-        ]
-      },
-      "approach": {
-        "title": "Nuestro enfoque",
-        "p1": "Toda gestión comienza con una pregunta esencial: ¿Qué efecto jurídico debe producir el documento y ante qué autoridad será utilizado? La respuesta determina la ruta que debe seguirse.",
-        "p2": "Analizamos la naturaleza del documento, su origen, la autoridad emisora, el destinatario, la finalidad jurídica y las formalidades que eventualmente deban cumplirse. Cuando existe intervención de profesionales de distintas jurisdicciones, procuramos que todos trabajen sobre una misma estructura documental y una finalidad jurídica común.",
-        "p3": "Esto permite evitar uno de los principales problemas de la gestión internacional: cumplir formalidades documentales sin haber determinado previamente si el documento es jurídicamente idóneo para el propósito perseguido.",
-        "p4": "Nuestro servicio no consiste simplemente en trasladar documentos de una jurisdicción a otra. Consiste en proporcionar criterio jurídico sobre su utilización y coordinación, procurando que la documentación forme parte de una estrategia jurídica previamente definida."
-      }
-    },
     "contratos_internacionales": {
       "tag": "INTERNACIONAL · DERECHO PENAL CORPORATIVO",
       "h1": "Estrategia jurídico-penal en operaciones empresariales",
@@ -2040,33 +1966,6 @@
         "p2": "La recepción de información para determinar el alcance y presupuesto de la evaluación no supone la aceptación de la defensa, representación o actuación procesal.",
         "cta": "SOLICITAR EVALUACIÓN JURÍDICA",
         "back": "← VOLVER A INTERNACIONAL"
-      }
-    },
-    "poderes_y_mandatos": {
-      "h1": "Poderes y mandatos",
-      "subtitle": "Revisión y preparación de poderes para actuaciones específicas en Venezuela.",
-      "intro": {
-        "p1": "Para quien se encuentra fuera de Venezuela, otorgar un poder exige precisar las facultades conferidas y su adecuación a la actuación que se pretende realizar ante autoridades, tribunales u organismos en el país.",
-        "p2": "Sin embargo, un poder no debe ser tratado como un documento meramente formal. Su verdadera utilidad depende de que las facultades conferidas sean jurídicamente suficientes, adecuadamente delimitadas y coherentes con la finalidad para la cual se otorgan.",
-        "p3": "Mac Consultores Jurídicos & Asociados asesora en la revisión y preparación de poderes para actuaciones específicas en Venezuela, previa evaluación del objeto del mandato y de su correspondencia con los servicios de la firma. La firma no atiende mandatos en materia de divorcios, sucesiones, partición de bienes ni litigación civil."
-      },
-      "when_we_intervene": {
-        "title": "Cuándo intervenimos",
-        "items": [
-          "Determinación de las facultades requeridas para la actuación específica que se pretende realizar en Venezuela.",
-          "Redacción y revisión de poderes y mandatos con delimitación precisa de su alcance, facultades y vigencia.",
-          "Delimitación de facultades de representación judicial o administrativa en asuntos vinculados con los servicios de la firma.",
-          "Revisión y adecuación de poderes preexistentes para constatar su suficiencia jurídica y corregir cláusulas ambiguas o excesivas.",
-          "Coordinación jurídica entre los requisitos de otorgamiento en el extranjero y su posterior utilización formal en Venezuela."
-        ]
-      },
-      "approach": {
-        "title": "Nuestro enfoque",
-        "p1": "La pregunta no es simplemente “¿qué poder necesita?”, sino: ¿Qué necesita hacer el representante y qué facultades requiere realmente para hacerlo?",
-        "p2": "A partir de esa premisa analizamos la finalidad concreta del mandato y determinamos las facultades que deben ser conferidas.",
-        "p3": "Un instrumento excesivamente genérico puede resultar insuficiente para determinadas actuaciones; uno excesivamente amplio puede conferir facultades que el otorgante no desea conceder. La correcta estructuración exige, por tanto, equilibrio entre suficiencia, precisión y control.",
-        "p4": "Cuando el poder es otorgado desde el extranjero, además, debe considerarse la interacción entre las formalidades de otorgamiento y su posterior utilización en Venezuela. Por ello, coordinamos el componente documental con la finalidad jurídica del instrumento.",
-        "p5": "Nuestro objetivo es que el poder no sea simplemente un documento formalmente válido, sino una herramienta jurídica funcional, diseñada para permitir al representante ejecutar las actuaciones que realmente necesita realizar en Venezuela dentro del alcance autorizado por el otorgante."
       }
     },
     "opiniones_juridicas": {
