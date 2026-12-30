@@ -3515,6 +3515,38 @@
       "p2": "The firm provides legal advice on Venezuelan law. It does not exercise diplomatic or consular functions, nor does it replace the decisions that belong to each mission or consular office."
     },
     "back_to_diplomatic": "BACK TO EMBASSIES & CONSULATES",
+    "contact_box": {
+      "tag": "INSTITUTIONAL CONTACT",
+      "title": "Institutional request",
+      "description": "Embassies and consulates may submit their request through this form, providing only identification details, the authority handling the matter and the degree of urgency. The firm replies as promptly as possible. Case details are addressed in subsequent communication, through the channel agreed with the mission.",
+      "privacy": "Information is handled in confidence and is limited to what is necessary to assess the request.",
+      "sent_notice": "We have received your request. The firm will reply as promptly as possible.",
+      "form": {
+        "subject": "Institutional request — Embassies & Consulates",
+        "full_name": "Name and position",
+        "organization": "Mission or consular office",
+        "country": "Country represented",
+        "email": "Institutional email",
+        "phone": "Phone (optional)",
+        "request_type": "Type of request",
+        "request_type_placeholder": "Select an option",
+        "request_options": {
+          "mission": "Advice to the mission or consular office",
+          "national": "Representation of a national",
+          "official": "Proceedings involving an official",
+          "other": "Other"
+        },
+        "authority": "Authority handling the matter (if known)",
+        "urgency": "Degree of urgency",
+        "urgency_placeholder": "Select an option",
+        "urgency_options": {
+          "immediate": "Immediate",
+          "priority": "Priority",
+          "standard": "Standard"
+        },
+        "submit": "Submit a request"
+      }
+    },
     "pages": {
       "proteccion_consular": {
         "intro": {

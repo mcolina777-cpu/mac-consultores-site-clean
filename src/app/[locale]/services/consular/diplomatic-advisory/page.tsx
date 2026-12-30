@@ -2,6 +2,8 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
+import DiplomaticContactBox from '@/components/diplomatic/DiplomaticContactBox';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -65,8 +67,8 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
   const areas = data?.areas;
   const closing = data?.closing;
 
-  const contactUrl = `${getRoute(locale, 'contact')}?materia=internacional#formulario-contacto`;
   const returnUrl = getRoute(locale, 'services');
+  const redirectUrl = `${BASE_URL}${getRoute(locale, 'services.consular_diplomatic')}?sent=success#solicitud-institucional`;
 
   const cards = [
     { key: 'card_1', data: areas?.card_1, href: getRoute(locale, 'services.consular_diplomatic.proteccion_consular') },
@@ -88,9 +90,9 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
               {data?.introduction}
             </p>
             <div className="btn-group" style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginTop: '1.5rem' }}>
-              <Link href={contactUrl} className="btn btn-primary">
+              <a href="#solicitud-institucional" className="btn btn-primary">
                 {data?.cta}
-              </Link>
+              </a>
             </div>
           </div>
         </div>
@@ -234,6 +236,15 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
             </article>
           </div>
 
+          {/* Caja de contacto institucional */}
+          <DiplomaticContactBox
+            data={data?.contact_box}
+            locale={locale}
+            id="solicitud-institucional"
+            origin="landing"
+            redirectUrl={redirectUrl}
+          />
+
           {/* Aviso legal */}
           {dict?.scope_disclaimers?.consular && (
             <div className="layout-reading mt-3rem">
@@ -295,12 +306,6 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
                 flexWrap: 'wrap',
               }}
             >
-              <Link
-                href={contactUrl}
-                className="btn btn-primary"
-              >
-                {data?.cta}
-              </Link>
               <Link
                 href={returnUrl}
                 className="btn btn-secondary btn-compact"

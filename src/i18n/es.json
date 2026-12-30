@@ -3515,6 +3515,38 @@
       "p2": "La firma presta asesoramiento jurídico en derecho venezolano. No ejerce funciones diplomáticas ni consulares ni sustituye las decisiones que corresponden a cada misión u oficina consular."
     },
     "back_to_diplomatic": "VOLVER A EMBAJADAS Y CONSULADOS",
+    "contact_box": {
+      "tag": "CONTACTO INSTITUCIONAL",
+      "title": "Solicitud institucional",
+      "description": "Las embajadas y los consulados pueden plantear su solicitud mediante este formulario, indicando únicamente los datos de identificación, la autoridad que conoce del asunto y el grado de urgencia. La firma responde a la mayor brevedad. El detalle del caso se trata en la comunicación posterior, por el canal que se acuerde.",
+      "privacy": "La información se trata con reserva y se limita a lo necesario para evaluar la solicitud.",
+      "sent_notice": "Hemos recibido su solicitud. La firma responderá a la mayor brevedad.",
+      "form": {
+        "subject": "Solicitud institucional — Embajadas y Consulados",
+        "full_name": "Nombre y cargo",
+        "organization": "Misión u oficina consular",
+        "country": "País que representa",
+        "email": "Correo institucional",
+        "phone": "Teléfono (opcional)",
+        "request_type": "Tipo de solicitud",
+        "request_type_placeholder": "Seleccione una opción",
+        "request_options": {
+          "mission": "Asesoramiento a la misión u oficina consular",
+          "national": "Representación de un nacional",
+          "official": "Procedimiento que involucra a un funcionario",
+          "other": "Otro"
+        },
+        "authority": "Autoridad que conoce del asunto (si se conoce)",
+        "urgency": "Grado de urgencia",
+        "urgency_placeholder": "Seleccione una opción",
+        "urgency_options": {
+          "immediate": "Inmediata",
+          "priority": "Prioritaria",
+          "standard": "Ordinaria"
+        },
+        "submit": "Enviar solicitud"
+      }
+    },
     "pages": {
       "proteccion_consular": {
         "intro": {

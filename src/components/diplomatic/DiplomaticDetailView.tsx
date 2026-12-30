@@ -1,5 +1,9 @@
 import React from 'react';
 import Link from 'next/link';
+import { getDictionary } from '@/i18n/getDictionary';
+import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
+import DiplomaticContactBox from './DiplomaticContactBox';
 
 export interface DiplomaticDetailData {
   tag: string;
@@ -75,12 +79,17 @@ export interface DiplomaticDetailViewProps {
   };
 }
 
-export default function DiplomaticDetailView({
+export default async function DiplomaticDetailView({
+  locale,
   data,
   disclaimer,
-  contactUrl,
   back,
 }: DiplomaticDetailViewProps) {
+  const dict = await getDictionary(locale);
+  const contactBoxData = dict?.consular_diplomatic?.contact_box;
+  const pageOrigin = locale === 'en' ? 'consular-protection-support' : 'proteccion-consular';
+  const redirectUrl = `${BASE_URL}${getRoute(locale, 'services.consular_diplomatic.proteccion_consular')}?sent=success#solicitud-institucional`;
+
   return (
     <main id="contenido-principal" className="page-consular-detail">
       {/* Header */}
@@ -103,9 +112,9 @@ export default function DiplomaticDetailView({
               {data?.intro?.p2}
             </p>
             <div style={{ marginTop: '1.5rem', marginBottom: '1.5rem' }}>
-              <Link href={contactUrl} className="btn btn-primary">
+              <a href="#solicitud-institucional" className="btn btn-primary">
                 {data?.cta}
-              </Link>
+              </a>
             </div>
             <div
               style={{
@@ -270,20 +279,13 @@ export default function DiplomaticDetailView({
               >
                 {data?.solicitud?.p1}
               </p>
-              <div className="card" style={{ backgroundColor: 'var(--bg-soft, #F8FAFC)' }}>
-                <h3>{data?.solicitud?.box_title}</h3>
-                <p
-                  className="text-left mb-1-5rem"
-                  style={{ lineHeight: 1.7, fontSize: '1rem', color: 'var(--text-main, #1f2937)' }}
-                >
-                  {data?.solicitud?.box_text}
-                </p>
-                <div>
-                  <Link href={contactUrl} className="btn btn-primary">
-                    {data?.solicitud?.box_cta}
-                  </Link>
-                </div>
-              </div>
+              <DiplomaticContactBox
+                data={contactBoxData}
+                locale={locale}
+                id="solicitud-institucional"
+                origin={pageOrigin}
+                redirectUrl={redirectUrl}
+              />
             </article>
 
             {/* Aviso legal */}
@@ -346,9 +348,6 @@ export default function DiplomaticDetailView({
                 flexWrap: 'wrap',
               }}
             >
-              <Link href={contactUrl} className="btn btn-primary">
-                {data?.cta}
-              </Link>
               <Link href={back.url} className="btn btn-secondary btn-compact">
                 {back.label}
               </Link>
