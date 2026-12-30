@@ -270,7 +270,7 @@ export default function DiplomaticDetailView({
               >
                 {data?.solicitud?.p1}
               </p>
-              <div className="card">
+              <div className="card" style={{ backgroundColor: 'var(--bg-soft, #F8FAFC)' }}>
                 <h3>{data?.solicitud?.box_title}</h3>
                 <p
                   className="text-left mb-1-5rem"
