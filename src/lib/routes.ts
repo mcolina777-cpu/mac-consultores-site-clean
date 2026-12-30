@@ -44,7 +44,11 @@ export type RouteKey =
   | "consular.opiniones_juridicas"
   | "consular.casacion_tutela"
   | "consular.extradicion"
-  | "services.consular_diplomatic";
+  | "services.consular_diplomatic"
+  | "services.consular_diplomatic.proteccion_consular"
+  | "services.consular_diplomatic.incidencias_actuacion"
+  | "services.consular_diplomatic.dictamenes_informes"
+  | "services.consular_diplomatic.redaccion_documentos";
 
 const routes: Record<AppLocale, Record<RouteKey, string>> = {
   es: {
@@ -92,6 +96,10 @@ const routes: Record<AppLocale, Record<RouteKey, string>> = {
     "consular.casacion_tutela": "/es/services/consular/casacion-tutela-constitucional",
     "consular.extradicion": "/es/services/consular/extradicion-coordinacion-internacional",
     "services.consular_diplomatic": "/es/services/consular/diplomatic-advisory",
+    "services.consular_diplomatic.proteccion_consular": "/es/services/consular/diplomatic-advisory/proteccion-consular",
+    "services.consular_diplomatic.incidencias_actuacion": "/es/services/consular/diplomatic-advisory/incidencias-y-vias-de-actuacion",
+    "services.consular_diplomatic.dictamenes_informes": "/es/services/consular/diplomatic-advisory/dictamenes-e-informes",
+    "services.consular_diplomatic.redaccion_documentos": "/es/services/consular/diplomatic-advisory/redaccion-de-documentos",
   },
   en: {
     home: "/en",
@@ -138,6 +146,10 @@ const routes: Record<AppLocale, Record<RouteKey, string>> = {
     "consular.casacion_tutela": "/en/services/consular/criminal-cassation-constitutional-protection",
     "consular.extradicion": "/en/services/consular/extradition-international-coordination",
     "services.consular_diplomatic": "/en/services/consular/diplomatic-advisory",
+    "services.consular_diplomatic.proteccion_consular": "/en/services/consular/diplomatic-advisory/consular-protection-support",
+    "services.consular_diplomatic.incidencias_actuacion": "/en/services/consular/diplomatic-advisory/legal-issues-courses-of-action",
+    "services.consular_diplomatic.dictamenes_informes": "/en/services/consular/diplomatic-advisory/legal-opinions-reports",
+    "services.consular_diplomatic.redaccion_documentos": "/en/services/consular/diplomatic-advisory/document-drafting-review",
   },
 };
 

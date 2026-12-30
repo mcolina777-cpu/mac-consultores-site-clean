@@ -61,9 +61,19 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
   const dict = await getDictionary(locale);
   const data = dict?.consular_diplomatic;
   const sec = data?.sections;
+  const editorial = data?.editorial;
+  const areas = data?.areas;
+  const closing = data?.closing;
 
   const contactUrl = `${getRoute(locale, 'contact')}?materia=internacional#formulario-contacto`;
   const returnUrl = getRoute(locale, 'services');
+
+  const cards = [
+    { key: 'card_1', data: areas?.card_1, href: getRoute(locale, 'services.consular_diplomatic.proteccion_consular') },
+    { key: 'card_2', data: areas?.card_2, href: getRoute(locale, 'services.consular_diplomatic.incidencias_actuacion') },
+    { key: 'card_3', data: areas?.card_3, href: getRoute(locale, 'services.consular_diplomatic.dictamenes_informes') },
+    { key: 'card_4', data: areas?.card_4, href: getRoute(locale, 'services.consular_diplomatic.redaccion_documentos') },
+  ];
 
   return (
     <main id="contenido-principal" className="page-consular-detail">
@@ -86,10 +96,22 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
         </div>
       </header>
 
-      {/* Secciones editoriales */}
+      {/* Editorial + 1. Objeto y alcance del asesoramiento */}
       <section className="section-padding-asym">
         <div className="container">
           <div className="layout-reading">
+            {/* EDITORIAL */}
+            {editorial && (
+              <article className="content-section mb-3rem">
+                <span className="section-tag">{editorial.tag}</span>
+                <h2 className="serif section-title mb-1-5rem">{editorial.title}</h2>
+                {editorial.paragraphs?.map((p: string, i: number) => (
+                  <p key={i} className="text-left mb-1-5rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>
+                    {p}
+                  </p>
+                ))}
+              </article>
+            )}
 
             {/* 1. Objeto y alcance del asesoramiento */}
             <article className="content-section mb-3rem">
@@ -110,27 +132,38 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
                 </p>
               )}
             </article>
+          </div>
+        </div>
+      </section>
 
-            {/* 2. Asistencia técnico-jurídica en materia de protección consular */}
-            <article className="content-section mb-3rem">
-              <h2 className="serif section-title mb-1-5rem">{sec?.consular_support?.title}</h2>
-              {sec?.consular_support?.paragraphs?.map((p: string, i: number) => (
-                <p key={i} className="text-left mb-1-5rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>
-                  {p}
-                </p>
+      {/* Bloque de 4 tarjetas */}
+      {areas && (
+        <section className="bg-soft section-padding-asym">
+          <div className="container">
+            <div className="section-header text-left mb-3rem">
+              <h2 className="section-title heading-xl mb-0-5rem">{areas.title}</h2>
+              <p className="text-left max-w-800" style={{ lineHeight: 1.7, fontSize: '1.05rem', color: 'var(--text-muted, #4b5563)' }}>
+                {areas.intro}
+              </p>
+            </div>
+            <div className="grid-2">
+              {cards.map((card) => (
+                <Link key={card.key} href={card.href} className="card hover-lift">
+                  <span className="section-tag">{card.data?.tag}</span>
+                  <h3>{card.data?.title}</h3>
+                  <p className="card-editorial-text">{card.data?.desc}</p>
+                  <span className="card-link mt-auto">{card.data?.link}</span>
+                </Link>
               ))}
-              <ul className="service-list mb-2rem">
-                {sec?.consular_support?.items?.map((item: string, i: number) => (
-                  <li key={i}>{item}</li>
-                ))}
-              </ul>
-              {sec?.consular_support?.closing_paragraph && (
-                <p className="text-left mb-1-5rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>
-                  {sec.consular_support.closing_paragraph}
-                </p>
-              )}
-            </article>
+            </div>
+          </div>
+        </section>
+      )}
 
+      {/* Secciones editoriales restantes + Aviso legal */}
+      <section className="section-padding-asym">
+        <div className="container">
+          <div className="layout-reading">
             {/* 3. Fundamento jurídico */}
             <article className="content-section mb-3rem">
               <h2 className="serif section-title mb-1-5rem">{sec?.legal_framework?.title}</h2>
@@ -170,56 +203,6 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
               </div>
             </article>
 
-            {/* 4. Evaluación de incidencias y alternativas de actuación jurídica */}
-            <article className="content-section mb-3rem">
-              <h2 className="serif section-title mb-1-5rem">{sec?.remedies?.title}</h2>
-              {sec?.remedies?.paragraphs?.map((p: string, i: number) => (
-                <p key={i} className="text-left mb-1-5rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>
-                  {p}
-                </p>
-              ))}
-              <ul className="service-list mb-2rem">
-                {sec?.remedies?.items?.map((item: string, i: number) => (
-                  <li key={i}>{item}</li>
-                ))}
-              </ul>
-              {sec?.remedies?.paragraphs_post?.map((p: string, i: number) => (
-                <p key={i} className="text-left mb-1-5rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>
-                  {p}
-                </p>
-              ))}
-            </article>
-
-            {/* 5. Dictámenes e informes jurídicos */}
-            <article className="content-section mb-3rem">
-              <h2 className="serif section-title mb-1-5rem">{sec?.deliverables?.title}</h2>
-              {sec?.deliverables?.paragraphs?.map((p: string, i: number) => (
-                <p key={i} className="text-left mb-1-5rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>
-                  {p}
-                </p>
-              ))}
-              <ul className="service-list mb-2rem">
-                {sec?.deliverables?.items?.map((item: string, i: number) => (
-                  <li key={i}>{item}</li>
-                ))}
-              </ul>
-              {sec?.deliverables?.paragraphs_post?.map((p: string, i: number) => (
-                <p key={i} className="text-left mb-1-5rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>
-                  {p}
-                </p>
-              ))}
-            </article>
-
-            {/* 6. Poderes, mandatos y documentación otorgada en el exterior */}
-            <article className="content-section mb-3rem">
-              <h2 className="serif section-title mb-1-5rem">{sec?.documents?.title}</h2>
-              {sec?.documents?.paragraphs?.map((p: string, i: number) => (
-                <p key={i} className="text-left mb-1-5rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>
-                  {p}
-                </p>
-              ))}
-            </article>
-
             {/* 7. Relación profesional y reserva de la información */}
             <article className="content-section mb-3rem">
               <h2 className="serif section-title mb-1-5rem">{sec?.confidentiality?.title}</h2>
@@ -249,7 +232,6 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
                 </p>
               ))}
             </article>
-
           </div>
 
           {/* Aviso legal */}
@@ -282,22 +264,26 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
       {/* Cierre institucional */}
       <section className="bg-soft section-padding-asym">
         <div className="container" style={{ maxWidth: '840px', margin: '0 auto' }}>
-          <div
-            className="card card-closing"
-          >
+          <div className="card card-closing">
             <span className="section-tag">
-              MAC CONSULTORES JURÍDICOS &amp; ASOCIADOS
+              {closing?.tag}
             </span>
 
             <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
-              {sec?.enquiries?.title}
+              {closing?.title}
             </h2>
 
+            <p
+              className="max-w-800 mx-auto mb-1rem text-muted"
+              style={{ lineHeight: 1.6, fontSize: '0.95rem' }}
+            >
+              {closing?.p1}
+            </p>
             <p
               className="max-w-800 mx-auto mb-2rem text-muted"
               style={{ lineHeight: 1.6, fontSize: '0.95rem' }}
             >
-              {data?.enquiry_notice}
+              {closing?.p2}
             </p>
 
             <div

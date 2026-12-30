@@ -3470,7 +3470,51 @@
         ]
       }
     },
-    "enquiry_notice": "Receipt of an inquiry does not constitute acceptance of an engagement or commencement of legal representation. Confidential documents will be exchanged through channels and under conditions agreed in advance."
+    "enquiry_notice": "Receipt of an inquiry does not constitute acceptance of an engagement or commencement of legal representation. Confidential documents will be exchanged through channels and under conditions agreed in advance.",
+    "editorial": {
+      "tag": "DIPLOMATIC AND CONSULAR FUNCTIONS",
+      "title": "Defining the engagement and examining legal matters connected with Venezuela",
+      "paragraphs": [
+        "Diplomatic missions and consular offices accredited in Venezuela, or with interests there, frequently face situations that call for local legal judgment: assistance to nationals involved in criminal proceedings, assessment of the conduct of Venezuelan authorities, advice on the scope of domestic rules, and the preparation of documents intended to produce effects in the country. Each situation requires identifying the nature of the matter, the authority before which it is developing, the legal position of the persons involved and the applicable legal framework, both domestic and treaty-based.",
+        "Institutional legal advice is distinct from representing a private party. The mission or consular office acts in the exercise of its own functions, and legal assistance must respect that character, as well as the limits arising from international law and Venezuelan law. For this reason, the engagement is defined from the outset: who requests it, what legal question it raises, what outputs are expected, such as legal opinions, reports or documents, and which actions fall outside its scope.",
+        "The analysis rests on statutory and case-law research and on examination of the specific circumstances. It does not presuppose outcomes, nor does it replace the competences of Venezuelan authorities or the decisions that belong to each mission. Whether it is possible to take part in a particular proceeding, to accompany an action or to prepare a document must be examined case by case, according to the subject matter, the stage of the proceedings and the information available. The following sections describe the four areas of advice and the legal framework that supports them."
+      ]
+    },
+    "areas": {
+      "title": "Areas of institutional legal advice",
+      "intro": "Each area addresses a type of legal need of missions and consular offices. Its scope is set out on the corresponding page.",
+      "card_1": {
+        "tag": "01",
+        "title": "Consular protection and legal support",
+        "desc": "Legal support for missions and consular offices in criminal and criminal procedure matters, linked to the protection of their nationals, through analysis of the applicable rules, review of proceedings and legal coordination in Venezuela.",
+        "link": "VIEW DETAILS →"
+      },
+      "card_2": {
+        "tag": "02",
+        "title": "Legal issues and courses of action",
+        "desc": "Assessment of potential issues in proceedings and in the conduct of authorities, and review of the procedural and constitutional options available, identifying the requirements, timing and limits of each avenue.",
+        "link": "VIEW DETAILS →"
+      },
+      "card_3": {
+        "tag": "03",
+        "title": "Legal opinions and reports",
+        "desc": "Preparation of legal opinions and reports on Venezuelan law to support institutional decisions, with statutory and case-law grounding, delimitation of the questions raised, and conclusions stated with the caution each subject requires.",
+        "link": "VIEW DETAILS →"
+      },
+      "card_4": {
+        "tag": "04",
+        "title": "Drafting and review of legal documents",
+        "desc": "Drafting and review of powers of attorney, mandates and a wide variety of other legal documents to be executed or used in connection with Venezuela, with attention to their form, content, purpose and effect.",
+        "link": "VIEW DETAILS →"
+      }
+    },
+    "closing": {
+      "tag": "MAC CONSULTORES JURÍDICOS & ASOCIADOS",
+      "title": "Institutional legal advice with a clearly defined engagement",
+      "p1": "Requests from diplomatic missions and consular offices are handled confidentially and with a prior definition of the purpose, scope and expected outputs. The first communication makes it possible to identify the subject matter and to guide the form of collaboration.",
+      "p2": "The firm provides legal advice on Venezuelan law. It does not exercise diplomatic or consular functions, nor does it replace the decisions that belong to each mission or consular office."
+    },
+    "back_to_diplomatic": "BACK TO EMBASSIES & CONSULATES"
   },
   "scope_disclaimers": {
     "services": {

@@ -3470,7 +3470,51 @@
         ]
       }
     },
-    "enquiry_notice": "La recepción de la consulta no implica aceptación del encargo ni inicio de representación profesional. El intercambio de documentación reservada se efectuará por los canales y bajo las condiciones previamente acordados."
+    "enquiry_notice": "La recepción de la consulta no implica aceptación del encargo ni inicio de representación profesional. El intercambio de documentación reservada se efectuará por los canales y bajo las condiciones previamente acordados.",
+    "editorial": {
+      "tag": "FUNCIONES DIPLOMÁTICAS Y CONSULARES",
+      "title": "Delimitación del encargo y examen jurídico de las actuaciones vinculadas con Venezuela",
+      "paragraphs": [
+        "Las misiones diplomáticas y las oficinas consulares acreditadas en Venezuela, o con intereses en ella, enfrentan con frecuencia situaciones que exigen criterio jurídico local: la asistencia a nacionales vinculados con procedimientos penales, la valoración de actuaciones de autoridades venezolanas, la consulta sobre el alcance de normas internas y la preparación de documentos que deban surtir efectos en el país. Cada situación requiere identificar la naturaleza del asunto, la autoridad ante la cual se desarrolla, la posición jurídica de las personas involucradas y el marco normativo aplicable, tanto interno como convencional.",
+        "El asesoramiento institucional se distingue de la representación de un particular. La misión o la oficina consular actúa en ejercicio de funciones propias, y la asistencia jurídica debe respetar ese carácter, así como los límites que derivan del derecho internacional y del derecho venezolano. Por ello, el encargo se define desde el inicio: quién lo formula, qué cuestión jurídica plantea, qué productos se esperan, como dictámenes, informes o documentos, y qué actuaciones quedan fuera de su objeto.",
+        "El análisis se apoya en la investigación normativa y jurisprudencial y en el examen de las circunstancias concretas. No presupone resultados ni sustituye las competencias de las autoridades venezolanas ni las decisiones que corresponden a cada misión. La posibilidad de intervenir en un procedimiento determinado, de acompañar una actuación o de preparar un documento debe examinarse en cada caso, según la materia, la instancia y la información disponible. Las secciones siguientes describen las cuatro áreas de asesoramiento y el marco jurídico que las sustenta."
+      ]
+    },
+    "areas": {
+      "title": "Áreas de asesoramiento institucional",
+      "intro": "Cada área responde a un tipo de necesidad jurídica de las misiones y oficinas consulares. Su alcance se precisa en la página correspondiente.",
+      "card_1": {
+        "tag": "01",
+        "title": "Protección consular y asistencia técnico-jurídica",
+        "desc": "Asistencia técnico-jurídica a misiones y oficinas consulares en materia penal y procesal penal, vinculada con la protección de sus nacionales, mediante análisis normativo, examen de actuaciones y coordinación jurídica en Venezuela.",
+        "link": "VER DETALLES →"
+      },
+      "card_2": {
+        "tag": "02",
+        "title": "Incidencias y vías de actuación jurídica",
+        "desc": "Evaluación de posibles incidencias en procedimientos y actuaciones de autoridades, y examen de las alternativas procesales y constitucionales disponibles, con identificación de los requisitos, la oportunidad y los límites de cada vía.",
+        "link": "VER DETALLES →"
+      },
+      "card_3": {
+        "tag": "03",
+        "title": "Dictámenes e informes jurídicos",
+        "desc": "Elaboración de dictámenes e informes sobre derecho venezolano para decisiones institucionales, con fundamentación normativa y jurisprudencial, delimitación de las cuestiones planteadas y exposición de conclusiones con la prudencia que cada materia exige.",
+        "link": "VER DETALLES →"
+      },
+      "card_4": {
+        "tag": "04",
+        "title": "Redacción y revisión de documentos jurídicos",
+        "desc": "Redacción y revisión de poderes, mandatos y otros documentos jurídicos, de una amplia variedad, que deban otorgarse o utilizarse en relación con Venezuela, con atención a su forma, contenido, finalidad y eficacia.",
+        "link": "VER DETALLES →"
+      }
+    },
+    "closing": {
+      "tag": "MAC CONSULTORES JURÍDICOS & ASOCIADOS",
+      "title": "Asesoramiento institucional con delimitación clara del encargo",
+      "p1": "Las solicitudes de misiones diplomáticas y oficinas consulares se atienden con reserva y con una definición previa del objeto, el alcance y los productos esperados. La primera comunicación permite identificar la materia y orientar la forma de colaboración.",
+      "p2": "La firma presta asesoramiento jurídico en derecho venezolano. No ejerce funciones diplomáticas ni consulares ni sustituye las decisiones que corresponden a cada misión u oficina consular."
+    },
+    "back_to_diplomatic": "VOLVER A EMBAJADAS Y CONSULADOS"
   },
   "scope_disclaimers": {
     "services": {
