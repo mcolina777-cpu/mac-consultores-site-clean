@@ -301,21 +301,55 @@ nav .nav-links a[aria-current="page"] {
     user-select: none;
 }
 
-/* CORRECCIÓN RESPONSIVE CABECERA (1025px a 1139px inclusive):
-   Ajuste de navegación horizontal compacta para evitar colisión de enlaces y selector de idioma */
-@media (min-width: 1025px) and (max-width: 1139px) {
-  nav .logo {
-    flex: 0 0 240px;
-    max-width: 240px;
+/* CORRECCIÓN RESPONSIVE CABECERA ESCRITORIO (≥1025px):
+   Amplía el contenedor solo del nav y ajusta espaciado/tipografía para evitar desborde con 7 enlaces */
+@media (min-width: 1025px) {
+  nav .container {
+    max-width: 1320px;
+    padding: 24px 24px;
   }
 
   nav .nav-links {
-    gap: 0.85rem;
-    margin-left: 1rem;
+    gap: 1rem;
+    margin-left: 1.5rem;
+  }
+
+  nav .nav-links a,
+  .lang-btn {
+    font-size: 0.8rem;
+    letter-spacing: 1.1px;
   }
 
   .lang-selector {
+    padding: 10px 8px;
     margin-left: 0.5rem;
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 1279px) {
+  nav .container {
+    padding: 24px 16px;
+  }
+
+  nav .logo {
+    flex: 0 0 200px;
+    max-width: 200px;
+  }
+
+  nav .nav-links {
+    gap: 0.65rem;
+    margin-left: 1rem;
+  }
+
+  nav .nav-links a,
+  .lang-btn {
+    font-size: 0.72rem;
+    letter-spacing: 0.6px;
+  }
+
+  .lang-selector {
+    padding: 10px 4px;
+    margin-left: 0.4rem;
   }
 }
 
