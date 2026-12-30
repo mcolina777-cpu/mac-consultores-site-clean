@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -18,9 +19,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Alcance, requisitos de procedencia y límites de la acción de amparo constitucional en casos concretos.'
     : 'Scope, admissibility requirements, and limits of constitutional amparo in specific matters.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/blog/amparo-garantia-vital`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/blog/amparo-garantia-vital`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/blog/amparo-garantia-vital`;
+  const url = `${BASE_URL}/${locale}/blog/amparo-garantia-vital`;
+  const esUrl = `${BASE_URL}/es/blog/amparo-garantia-vital`;
+  const enUrl = `${BASE_URL}/en/blog/amparo-garantia-vital`;
 
   return {
     title,

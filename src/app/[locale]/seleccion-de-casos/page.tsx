@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -20,10 +21,10 @@ export async function generateMetadata({ params }: Props) {
     : 'Rigorous case intake methodology and doctrinal, factual, and evidentiary feasibility evaluation for complex litigation in Venezuela.';
 
   const url = isEs
-    ? 'https://mac-consultores-site-clean.vercel.app/es/seleccion-de-casos'
-    : 'https://mac-consultores-site-clean.vercel.app/en/case-selection';
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/seleccion-de-casos';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/case-selection';
+    ? `${BASE_URL}/es/seleccion-de-casos`
+    : `${BASE_URL}/en/case-selection`;
+  const esUrl = `${BASE_URL}/es/seleccion-de-casos`;
+  const enUrl = `${BASE_URL}/en/case-selection`;
 
   return {
     title,

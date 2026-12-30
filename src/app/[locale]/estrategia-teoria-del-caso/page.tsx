@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -19,9 +20,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Diseño de teoría del caso, articulación probatoria y litigación estratégica para asuntos penales y constitucionales complejos en Venezuela.'
     : 'Case theory design, evidentiary articulation, and strategic litigation for complex criminal and constitutional matters in Venezuela.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/estrategia-teoria-del-caso`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/estrategia-teoria-del-caso';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/estrategia-teoria-del-caso';
+  const url = `${BASE_URL}/${locale}/estrategia-teoria-del-caso`;
+  const esUrl = `${BASE_URL}/es/estrategia-teoria-del-caso`;
+  const enUrl = `${BASE_URL}/en/estrategia-teoria-del-caso`;
 
   return {
     title,

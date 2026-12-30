@@ -3,6 +3,7 @@ import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
 import { CONTACT_EMAIL } from "@/lib/constants";
 import InstitutionalClosingCard from "@/components/InstitutionalClosingCard";
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -13,9 +14,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ? 'Política de privacidad y protección de datos personales de Mac Consultores Jurídicos & Asociados.' 
     : 'Privacy policy and personal data protection of Mac Consultores Jurídicos & Asociados.');
   
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/privacy`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/privacy`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/privacy`;
+  const url = `${BASE_URL}/${locale}/privacy`;
+  const esUrl = `${BASE_URL}/es/privacy`;
+  const enUrl = `${BASE_URL}/en/privacy`;
   
   return {
     title,

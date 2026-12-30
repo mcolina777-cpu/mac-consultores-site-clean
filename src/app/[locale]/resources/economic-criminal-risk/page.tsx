@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -19,9 +20,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Guía de cinco pasos para identificar, contener y mitigar el riesgo penal corporativo ante investigaciones económicas, regulatorias y judiciales en Venezuela.'
     : 'A five-step guide to identify, contain, and mitigate corporate criminal exposure in economic, regulatory, and judicial investigations in Venezuela.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/resources/economic-criminal-risk`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/resources/economic-criminal-risk';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/resources/economic-criminal-risk';
+  const url = `${BASE_URL}/${locale}/resources/economic-criminal-risk`;
+  const esUrl = `${BASE_URL}/es/resources/economic-criminal-risk`;
+  const enUrl = `${BASE_URL}/en/resources/economic-criminal-risk`;
 
   return {
     title,

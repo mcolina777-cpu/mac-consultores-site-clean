@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -11,9 +12,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const description = isEs
     ? 'Sustanciación técnica de recursos extraordinarios de casación penal y acciones de amparo constitucional ante el Tribunal Supremo de Justicia.'
     : 'Specialized substantiation of extraordinary criminal cassation appeals and constitutional amparo actions before the Supreme Tribunal of Justice.';
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/our-ceo/casacion-tutela-constitucional`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/our-ceo/casacion-tutela-constitucional`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/our-ceo/casacion-tutela-constitucional`;
+  const url = `${BASE_URL}/${locale}/our-ceo/casacion-tutela-constitucional`;
+  const esUrl = `${BASE_URL}/es/our-ceo/casacion-tutela-constitucional`;
+  const enUrl = `${BASE_URL}/en/our-ceo/casacion-tutela-constitucional`;
 
   return {
     title,

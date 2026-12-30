@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { getRoute } from '@/lib/routes';
 import { getDictionary } from '@/i18n/getDictionary';
 import B2BContactBox from '@/components/B2BContactBox';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -22,7 +23,6 @@ export async function generateMetadata({ params }: Props) {
     ? 'Monitoreo normativo mensual y análisis preventivo de contexto jurídico y regulatorio para organizaciones con actividades, operaciones o intereses en Venezuela.'
     : 'Monthly regulatory monitoring and preventive legal analysis for organizations with commercial activities, operations, or interests in Venezuela.');
 
-  const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://mac-consultores-site-clean.vercel.app';
   const url = `${BASE_URL}/${locale}/services/legal-intelligence/monthly-brief`;
   const esUrl = `${BASE_URL}/es/services/legal-intelligence/monthly-brief`;
   const enUrl = `${BASE_URL}/en/services/legal-intelligence/monthly-brief`;
@@ -68,7 +68,6 @@ export default async function MonthlyBriefPage({ params }: Props) {
   const dict = await getDictionary(locale);
   const data = dict?.legal_intelligence?.monthly_brief;
 
-  const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://mac-consultores-site-clean.vercel.app';
   const redirectUrl = `${BASE_URL}/${locale}/services/legal-intelligence/monthly-brief?sent=success#contacto`;
 
   const breadcrumbHome = dict?.nav?.inicio || (isEs ? 'Inicio' : 'Home');

@@ -3,6 +3,7 @@ import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
 import { CONTACT_EMAIL } from "@/lib/constants";
 import InstitutionalClosingCard from "@/components/InstitutionalClosingCard";
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -13,9 +14,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ? 'Condiciones de uso y aviso legal del sitio web de Mac Consultores Jurídicos & Asociados.' 
     : 'Terms of use and legal notice of the Mac Consultores Jurídicos & Asociados website.');
   
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/legal`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/legal`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/legal`;
+  const url = `${BASE_URL}/${locale}/legal`;
+  const esUrl = `${BASE_URL}/es/legal`;
+  const enUrl = `${BASE_URL}/en/legal`;
   
   return {
     title,

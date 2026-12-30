@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -9,7 +10,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const isEs = locale === 'es';
   const title = dict?.pro_bono_penal?.seo_title;
   const description = dict?.pro_bono_penal?.seo_desc;
-  const canonical = `https://mac-consultores-site-clean.vercel.app/${locale}/probono-penal`;
+  const canonical = `${BASE_URL}/${locale}/probono-penal`;
 
   return {
     title,
@@ -17,8 +18,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     alternates: {
       canonical,
       languages: {
-        es: 'https://mac-consultores-site-clean.vercel.app/es/probono-penal',
-        en: 'https://mac-consultores-site-clean.vercel.app/en/probono-penal',
+        es: `${BASE_URL}/es/probono-penal`,
+        en: `${BASE_URL}/en/probono-penal`,
       },
     },
     openGraph: {

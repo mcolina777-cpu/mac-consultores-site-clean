@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { getRoute } from '@/lib/routes';
 import { getDictionary } from '@/i18n/getDictionary';
 import B2BContactBox from '@/components/B2BContactBox';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -22,7 +23,6 @@ export async function generateMetadata({ params }: Props) {
     ? 'Alertas jurídicas puntuales para organizaciones con operaciones, contratos o intereses en Venezuela que requieren conocer oportunamente desarrollos normativos sobrevenidos antes de la siguiente entrega mensual.'
     : 'Targeted legal alerts for organizations with operations, contracts, or interests in Venezuela that need to be informed of relevant regulatory developments before the next Monthly Strategic Brief.');
 
-  const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://mac-consultores-site-clean.vercel.app';
   const url = `${BASE_URL}/${locale}/services/legal-intelligence/flash-alerts`;
   const esUrl = `${BASE_URL}/es/services/legal-intelligence/flash-alerts`;
   const enUrl = `${BASE_URL}/en/services/legal-intelligence/flash-alerts`;
@@ -68,7 +68,6 @@ export default async function FlashAlertsPage({ params }: Props) {
   const dict = await getDictionary(locale);
   const data = dict?.legal_intelligence?.flash_alerts;
 
-  const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://mac-consultores-site-clean.vercel.app';
   const redirectUrl = `${BASE_URL}/${locale}/services/legal-intelligence/flash-alerts?sent=success#contacto`;
 
   const breadcrumbHome = dict?.nav?.inicio || (isEs ? 'Inicio' : 'Home');

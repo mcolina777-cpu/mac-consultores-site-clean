@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getRoute } from '@/lib/routes';
 import { getDictionary } from '@/i18n/getDictionary';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -21,9 +22,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Asesoría local en asuntos corporativos, regulatorios, documentales y procesales para empresas extranjeras con intereses en Venezuela.'
     : 'Local legal advice on corporate, regulatory, documentary, and procedural matters for foreign companies with interests in Venezuela.');
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/services/empresas-extranjeras`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/services/empresas-extranjeras`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/services/empresas-extranjeras`;
+  const url = `${BASE_URL}/${locale}/services/empresas-extranjeras`;
+  const esUrl = `${BASE_URL}/es/services/empresas-extranjeras`;
+  const enUrl = `${BASE_URL}/en/services/empresas-extranjeras`;
 
   return {
     title,

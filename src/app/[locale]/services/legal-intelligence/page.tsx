@@ -4,6 +4,7 @@ import { getRoute } from '@/lib/routes';
 import { getDictionary } from '@/i18n/getDictionary';
 import B2BContactBox from '@/components/B2BContactBox';
 import PreliminaryAssessmentModal from '@/components/PreliminaryAssessmentModal';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -23,7 +24,6 @@ export async function generateMetadata({ params }: Props) {
     ? 'Monitoreo jurídico a medida, análisis regulatorio y orientación preventiva para organizaciones con actividades, operaciones e intereses en Venezuela.'
     : 'Tailored legal monitoring, regulatory analysis and preventive guidance for organizations with activities, operations, and interests in Venezuela.');
 
-  const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://mac-consultores-site-clean.vercel.app';
   const url = `${BASE_URL}/${locale}/services/legal-intelligence`;
   const esUrl = `${BASE_URL}/es/services/legal-intelligence`;
   const enUrl = `${BASE_URL}/en/services/legal-intelligence`;
@@ -69,7 +69,6 @@ export default async function LegalIntelligencePage({ params }: Props) {
   const dict = await getDictionary(locale);
   const data = dict?.legal_intelligence;
 
-  const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://mac-consultores-site-clean.vercel.app';
   const redirectUrl = `${BASE_URL}/${locale}/services/legal-intelligence?sent=success#contacto`;
 
   const breadcrumbHome = dict?.nav?.inicio || (isEs ? 'Inicio' : 'Home');

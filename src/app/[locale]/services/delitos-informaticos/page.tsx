@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -15,9 +16,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ? 'Asesoría jurídica en incidentes tecnológicos, fraude electrónico, evidencia digital y análisis de riesgos legales en Venezuela.'
     : 'Legal advice on technological incidents, electronic fraud, digital evidence, and legal-risk analysis in Venezuela.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/services/delitos-informaticos`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/delitos-informaticos';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/delitos-informaticos';
+  const url = `${BASE_URL}/${locale}/services/delitos-informaticos`;
+  const esUrl = `${BASE_URL}/es/services/delitos-informaticos`;
+  const enUrl = `${BASE_URL}/en/services/delitos-informaticos`;
 
   return {
     title,

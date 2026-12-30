@@ -1,6 +1,7 @@
 import React from 'react';
 import { getDictionary } from '@/i18n/getDictionary';
 import ServiceT02View from '@/components/internacional/ServiceT02View';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -17,10 +18,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     : 'Legal research, preparation of legal opinions, and development of prevention and response strategies for companies and governing bodies.');
 
   const canonical = isEs
-    ? 'https://mac-consultores-site-clean.vercel.app/es/services/consular/contratos-internacionales'
-    : 'https://mac-consultores-site-clean.vercel.app/en/services/consular/international-contracts';
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/consular/contratos-internacionales';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/consular/international-contracts';
+    ? `${BASE_URL}/es/services/consular/contratos-internacionales`
+    : `${BASE_URL}/en/services/consular/international-contracts`;
+  const esUrl = `${BASE_URL}/es/services/consular/contratos-internacionales`;
+  const enUrl = `${BASE_URL}/en/services/consular/international-contracts`;
 
   return {
     title,

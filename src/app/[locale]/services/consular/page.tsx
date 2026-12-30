@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -17,9 +18,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ? 'Derecho penal corporativo, defensa penal y tutela constitucional para empresas, instituciones y personas situadas fuera de Venezuela.'
     : 'Corporate criminal law, criminal defense, and constitutional protection for companies, institutions, and individuals located outside Venezuela.');
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/services/consular`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/consular';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/consular';
+  const url = `${BASE_URL}/${locale}/services/consular`;
+  const esUrl = `${BASE_URL}/es/services/consular`;
+  const enUrl = `${BASE_URL}/en/services/consular`;
 
   return {
     title,

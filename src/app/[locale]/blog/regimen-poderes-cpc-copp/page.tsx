@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -18,9 +19,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Representación judicial, alcance del mandato y facultades aplicables en los procesos civil y penal.'
     : 'Legal representation, scope of authority, and applicable powers in civil and criminal proceedings.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/blog/regimen-poderes-cpc-copp`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/blog/regimen-poderes-cpc-copp`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/blog/regimen-poderes-cpc-copp`;
+  const url = `${BASE_URL}/${locale}/blog/regimen-poderes-cpc-copp`;
+  const esUrl = `${BASE_URL}/es/blog/regimen-poderes-cpc-copp`;
+  const enUrl = `${BASE_URL}/en/blog/regimen-poderes-cpc-copp`;
 
   return {
     title,

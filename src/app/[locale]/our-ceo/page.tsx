@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -11,9 +12,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const data = dict?.ceo;
   const title = data?.meta_title;
   const description = data?.meta_description;
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/our-ceo`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/our-ceo`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/our-ceo`;
+  const url = `${BASE_URL}/${locale}/our-ceo`;
+  const esUrl = `${BASE_URL}/es/our-ceo`;
+  const enUrl = `${BASE_URL}/en/our-ceo`;
 
   return {
     title,

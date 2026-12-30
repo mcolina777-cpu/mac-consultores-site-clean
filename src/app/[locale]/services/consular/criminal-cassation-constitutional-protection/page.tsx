@@ -1,6 +1,7 @@
 import React from 'react';
 import { getDictionary } from '@/i18n/getDictionary';
 import ServiceT04View from '@/components/internacional/ServiceT04View';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -17,10 +18,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     : 'Legal research and argumentation for criminal cassation, constitutional protection writs, and habeas data in Venezuela.');
 
   const canonical = isEs
-    ? 'https://mac-consultores-site-clean.vercel.app/es/services/consular/casacion-tutela-constitucional'
-    : 'https://mac-consultores-site-clean.vercel.app/en/services/consular/criminal-cassation-constitutional-protection';
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/consular/casacion-tutela-constitucional';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/consular/criminal-cassation-constitutional-protection';
+    ? `${BASE_URL}/es/services/consular/casacion-tutela-constitucional`
+    : `${BASE_URL}/en/services/consular/criminal-cassation-constitutional-protection`;
+  const esUrl = `${BASE_URL}/es/services/consular/casacion-tutela-constitucional`;
+  const enUrl = `${BASE_URL}/en/services/consular/criminal-cassation-constitutional-protection`;
 
   return {
     title,

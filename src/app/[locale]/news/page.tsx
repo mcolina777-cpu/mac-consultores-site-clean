@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>
@@ -16,9 +17,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Manténgase informado con los últimos boletines legales, sentencias destacadas del TSJ, reformas penales y opiniones expertas de nuestra firma.' 
     : 'Stay informed with the latest legal bulletins, landmark TSJ rulings, criminal reforms, and expert opinions from our firm.');
   
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/news`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/news`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/news`;
+  const url = `${BASE_URL}/${locale}/news`;
+  const esUrl = `${BASE_URL}/es/news`;
+  const enUrl = `${BASE_URL}/en/news`;
 
   return {
     title,

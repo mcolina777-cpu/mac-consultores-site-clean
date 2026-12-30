@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
 import ContactFormSelectors from './ContactFormSelectors';
+import { BASE_URL } from '@/lib/site';
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const dict = await getDictionary(locale);
@@ -13,9 +14,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ? 'Contáctenos para una consulta profesional de alta complejidad.' 
     : 'Contact us for a highly complex professional consultation.');
   
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/contact`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/contact`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/contact`;
+  const url = `${BASE_URL}/${locale}/contact`;
+  const esUrl = `${BASE_URL}/es/contact`;
+  const enUrl = `${BASE_URL}/en/contact`;
   
   return {
     title,
@@ -252,7 +253,7 @@ export default async function Contacto({ params, searchParams }: ContactoProps) 
                   <input
                     type="hidden"
                     name="_next"
-                    value={`https://mac-consultores-site-clean.vercel.app/${locale}/contact?sent=success`}
+                    value={`${BASE_URL}/${locale}/contact?sent=success`}
                   />
                   <input type="hidden" name="_captcha" value="false" />
                   <input

@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -20,10 +21,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       // Durante la etapa de desarrollo, los canonicals utilizan
       // el dominio de Vercel. El dominio permanente se configurará
       // únicamente al finalizar y publicar el website.
-      canonical: `https://mac-consultores-site-clean.vercel.app/${locale}/about/transparencia-buena-fe`,
+      canonical: `${BASE_URL}/${locale}/about/transparencia-buena-fe`,
       languages: {
-        es: `https://mac-consultores-site-clean.vercel.app/es/about/transparencia-buena-fe`,
-        en: `https://mac-consultores-site-clean.vercel.app/en/about/transparencia-buena-fe`,
+        es: `${BASE_URL}/es/about/transparencia-buena-fe`,
+        en: `${BASE_URL}/en/about/transparencia-buena-fe`,
       },
     },
     twitter: {

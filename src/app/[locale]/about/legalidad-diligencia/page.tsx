@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -20,10 +21,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       // Durante la etapa de desarrollo, los canonicals utilizan
       // el dominio de Vercel. El dominio permanente se configurará
       // únicamente al finalizar y publicar el website.
-      canonical: `https://mac-consultores-site-clean.vercel.app/${locale}/about/legalidad-diligencia`,
+      canonical: `${BASE_URL}/${locale}/about/legalidad-diligencia`,
       languages: {
-        es: `https://mac-consultores-site-clean.vercel.app/es/about/legalidad-diligencia`,
-        en: `https://mac-consultores-site-clean.vercel.app/en/about/legalidad-diligencia`,
+        es: `${BASE_URL}/es/about/legalidad-diligencia`,
+        en: `${BASE_URL}/en/about/legalidad-diligencia`,
       },
     },
     twitter: {

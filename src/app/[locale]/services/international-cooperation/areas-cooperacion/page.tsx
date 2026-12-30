@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -13,9 +14,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ? 'Capacidad jurídica local para asuntos y operaciones con conexión con Venezuela.'
     : 'Local legal capacity for matters and transactions connected with Venezuela.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/services/international-cooperation/areas-cooperacion`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/international-cooperation/areas-cooperacion';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/international-cooperation/areas-cooperacion';
+  const url = `${BASE_URL}/${locale}/services/international-cooperation/areas-cooperacion`;
+  const esUrl = `${BASE_URL}/es/services/international-cooperation/areas-cooperacion`;
+  const enUrl = `${BASE_URL}/en/services/international-cooperation/areas-cooperacion`;
 
   return {
     title,

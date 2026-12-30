@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -15,9 +16,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ? 'Evaluación de riesgos jurídicos, compliance, gobernanza corporativa y revisión contractual para empresas y directivos en Venezuela.'
     : 'Legal-risk assessment, compliance, corporate governance, and contract review for companies and executives in Venezuela.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/services/consultoria-preventiva`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/consultoria-preventiva';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/consultoria-preventiva';
+  const url = `${BASE_URL}/${locale}/services/consultoria-preventiva`;
+  const esUrl = `${BASE_URL}/es/services/consultoria-preventiva`;
+  const enUrl = `${BASE_URL}/en/services/consultoria-preventiva`;
 
   return {
     title,

@@ -1,6 +1,7 @@
 import React from 'react';
 import { getDictionary } from '@/i18n/getDictionary';
 import ServiceT01View from '@/components/internacional/ServiceT01View';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -17,10 +18,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     : 'Legal strategy, research, and procedural advocacy in Venezuela for corporations, executives, and individuals located abroad.');
 
   const canonical = isEs
-    ? 'https://mac-consultores-site-clean.vercel.app/es/services/consular/representacion-judicial'
-    : 'https://mac-consultores-site-clean.vercel.app/en/services/consular/judicial-representation';
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/consular/representacion-judicial';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/consular/judicial-representation';
+    ? `${BASE_URL}/es/services/consular/representacion-judicial`
+    : `${BASE_URL}/en/services/consular/judicial-representation`;
+  const esUrl = `${BASE_URL}/es/services/consular/representacion-judicial`;
+  const enUrl = `${BASE_URL}/en/services/consular/judicial-representation`;
 
   return {
     title,

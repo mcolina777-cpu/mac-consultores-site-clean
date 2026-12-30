@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -20,10 +21,10 @@ export async function generateMetadata({ params }: Props) {
     : 'Advice and representation in matters involving constitutional rights, procedural safeguards, and available legal remedies in Venezuela.';
 
   const url = isEs
-    ? 'https://mac-consultores-site-clean.vercel.app/es/services/constitucional'
-    : 'https://mac-consultores-site-clean.vercel.app/en/services/constitutional';
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/constitucional';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/constitutional';
+    ? `${BASE_URL}/es/services/constitucional`
+    : `${BASE_URL}/en/services/constitutional`;
+  const esUrl = `${BASE_URL}/es/services/constitucional`;
+  const enUrl = `${BASE_URL}/en/services/constitutional`;
 
   return {
     title,

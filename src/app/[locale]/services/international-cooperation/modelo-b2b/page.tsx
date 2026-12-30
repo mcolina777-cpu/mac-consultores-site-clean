@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -13,9 +14,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ? 'Cooperación profesional basada en confianza, delimitación y no interferencia.'
     : 'Professional cooperation founded on trust, clear scope definition, and non-interference.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/services/international-cooperation/modelo-b2b`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/international-cooperation/modelo-b2b';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/international-cooperation/modelo-b2b';
+  const url = `${BASE_URL}/${locale}/services/international-cooperation/modelo-b2b`;
+  const esUrl = `${BASE_URL}/es/services/international-cooperation/modelo-b2b`;
+  const enUrl = `${BASE_URL}/en/services/international-cooperation/modelo-b2b`;
 
   return {
     title,

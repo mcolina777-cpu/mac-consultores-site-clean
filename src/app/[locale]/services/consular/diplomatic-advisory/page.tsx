@@ -19,9 +19,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ? 'Asesoramiento institucional a embajadas y consulados en Venezuela. Dictámenes de derecho venezolano y asistencia jurídica penal y constitucional.'
     : 'Institutional legal advice for embassies and consulates in Venezuela. Venezuelan law opinions and criminal and constitutional legal support.');
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/services/consular/diplomatic-advisory`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/consular/diplomatic-advisory';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/consular/diplomatic-advisory';
+  const url = `${BASE_URL}/${locale}/services/consular/diplomatic-advisory`;
+  const esUrl = `${BASE_URL}/es/services/consular/diplomatic-advisory`;
+  const enUrl = `${BASE_URL}/en/services/consular/diplomatic-advisory`;
 
   return {
     title,

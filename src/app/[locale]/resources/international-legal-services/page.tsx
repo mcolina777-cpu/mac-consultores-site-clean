@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -19,9 +20,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Elementos jurídicos esenciales para estructurar la contratación de servicios legales internacionales y la cooperación profesional en asuntos con conexión en Venezuela.'
     : 'Essential legal elements for structuring international legal services engagements and professional cooperation in matters connected to Venezuela.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/resources/international-legal-services`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/resources/international-legal-services';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/resources/international-legal-services';
+  const url = `${BASE_URL}/${locale}/resources/international-legal-services`;
+  const esUrl = `${BASE_URL}/es/resources/international-legal-services`;
+  const enUrl = `${BASE_URL}/en/resources/international-legal-services`;
 
   return {
     title,

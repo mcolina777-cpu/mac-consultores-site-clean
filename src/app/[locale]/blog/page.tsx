@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -16,9 +17,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Firma jurídica boutique en Caracas especializada en derecho penal, constitucional y asesoría internacional de alta complejidad.' 
     : 'Boutique law firm in Caracas specializing in highly complex criminal law, constitutional law, and international consulting.');
   
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/blog`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/blog`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/blog`;
+  const url = `${BASE_URL}/${locale}/blog`;
+  const esUrl = `${BASE_URL}/es/blog`;
+  const enUrl = `${BASE_URL}/en/blog`;
 
   return {
     title,

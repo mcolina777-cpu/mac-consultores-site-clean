@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -18,9 +19,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Riesgos penales en la actividad empresarial, responsabilidad individual de directivos y compliance penal para la prevención y respuesta ante contingencias.'
     : 'Criminal-law risks in business operations, individual executive responsibility, and criminal compliance for prevention and response to potential issues.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/blog/criminalidad-economica`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/blog/criminalidad-economica`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/blog/criminalidad-economica`;
+  const url = `${BASE_URL}/${locale}/blog/criminalidad-economica`;
+  const esUrl = `${BASE_URL}/es/blog/criminalidad-economica`;
+  const enUrl = `${BASE_URL}/en/blog/criminalidad-economica`;
 
   return {
     title,

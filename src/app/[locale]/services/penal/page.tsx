@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -19,9 +20,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Asesoría y defensa en investigaciones, procedimientos y litigios penales para personas, directivos y empresas en Venezuela.'
     : 'Advice and defense in criminal investigations, proceedings, and litigation for individuals, executives, and companies in Venezuela.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/services/penal`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/penal';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/penal';
+  const url = `${BASE_URL}/${locale}/services/penal`;
+  const esUrl = `${BASE_URL}/es/services/penal`;
+  const enUrl = `${BASE_URL}/en/services/penal`;
 
   return {
     title,

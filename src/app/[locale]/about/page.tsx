@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -10,9 +11,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const data = dict?.quienes_somos;
   const title = data?.meta_title;
   const description = data?.meta_description;
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/about`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/about`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/about`;
+  const url = `${BASE_URL}/${locale}/about`;
+  const esUrl = `${BASE_URL}/es/about`;
+  const enUrl = `${BASE_URL}/en/about`;
 
   return {
     title,

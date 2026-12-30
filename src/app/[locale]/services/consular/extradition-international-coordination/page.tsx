@@ -1,6 +1,7 @@
 import React from 'react';
 import { getDictionary } from '@/i18n/getDictionary';
 import ServiceT05View from '@/components/internacional/ServiceT05View';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -17,10 +18,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     : 'Specialized counsel, statutory research, and legal drafting in extradition proceedings connected to the Venezuelan legal system.');
 
   const canonical = isEs
-    ? 'https://mac-consultores-site-clean.vercel.app/es/services/consular/extradicion-coordinacion-internacional'
-    : 'https://mac-consultores-site-clean.vercel.app/en/services/consular/extradition-international-coordination';
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/consular/extradicion-coordinacion-internacional';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/consular/extradition-international-coordination';
+    ? `${BASE_URL}/es/services/consular/extradicion-coordinacion-internacional`
+    : `${BASE_URL}/en/services/consular/extradition-international-coordination`;
+  const esUrl = `${BASE_URL}/es/services/consular/extradicion-coordinacion-internacional`;
+  const enUrl = `${BASE_URL}/en/services/consular/extradition-international-coordination`;
 
   return {
     title,

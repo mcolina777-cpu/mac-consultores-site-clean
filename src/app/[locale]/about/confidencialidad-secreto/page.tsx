@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -20,10 +21,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       // Durante la etapa de desarrollo, los canonicals utilizan
       // el dominio de Vercel. El dominio permanente se configurará
       // únicamente al finalizar y publicar el website.
-      canonical: `https://mac-consultores-site-clean.vercel.app/${locale}/about/confidencialidad-secreto`,
+      canonical: `${BASE_URL}/${locale}/about/confidencialidad-secreto`,
       languages: {
-        es: `https://mac-consultores-site-clean.vercel.app/es/about/confidencialidad-secreto`,
-        en: `https://mac-consultores-site-clean.vercel.app/en/about/confidencialidad-secreto`,
+        es: `${BASE_URL}/es/about/confidencialidad-secreto`,
+        en: `${BASE_URL}/en/about/confidencialidad-secreto`,
       },
     },
     twitter: {

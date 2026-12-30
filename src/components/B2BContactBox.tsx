@@ -1,4 +1,5 @@
 import React from 'react';
+import { BASE_URL } from '@/lib/site';
 
 interface ContactBoxData {
   tag: string;
@@ -39,7 +40,7 @@ interface B2BContactBoxProps {
 export default function B2BContactBox({ data, locale, redirectUrl, id, messagingNotice }: B2BContactBoxProps) {
   if (!data) return null;
 
-  const defaultRedirectUrl = `https://mac-consultores-site-clean.vercel.app/${locale}/services/international-cooperation?sent=success#alianzas-contacto`;
+  const defaultRedirectUrl = `${BASE_URL}/${locale}/services/international-cooperation?sent=success#alianzas-contacto`;
 
   return (
     <section id={id || "alianzas-contacto"} className="b2b-contact-box">

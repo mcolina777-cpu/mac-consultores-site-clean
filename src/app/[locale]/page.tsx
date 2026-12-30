@@ -6,6 +6,7 @@ import Hero from '@/components/Hero';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -28,9 +29,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const description =
     dict?.home?.meta_description || (isEs ? fallbackDescEs : fallbackDescEn);
 
-  const BASE_URL =
-    process.env.NEXT_PUBLIC_BASE_URL ||
-    'https://mac-consultores-site-clean.vercel.app';
 
   return {
     metadataBase: new URL(BASE_URL),

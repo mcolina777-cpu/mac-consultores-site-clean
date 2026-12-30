@@ -1,6 +1,7 @@
 import React from 'react';
 import { getDictionary } from '@/i18n/getDictionary';
 import ServiceT03View from '@/components/internacional/ServiceT03View';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -17,10 +18,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     : 'Statutory and case-law research for institutional decision-making, procedural strategies, and international legal coordination.');
 
   const canonical = isEs
-    ? 'https://mac-consultores-site-clean.vercel.app/es/services/consular/opiniones-juridicas'
-    : 'https://mac-consultores-site-clean.vercel.app/en/services/consular/legal-opinions';
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/consular/opiniones-juridicas';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/consular/legal-opinions';
+    ? `${BASE_URL}/es/services/consular/opiniones-juridicas`
+    : `${BASE_URL}/en/services/consular/legal-opinions`;
+  const esUrl = `${BASE_URL}/es/services/consular/opiniones-juridicas`;
+  const enUrl = `${BASE_URL}/en/services/consular/legal-opinions`;
 
   return {
     title,

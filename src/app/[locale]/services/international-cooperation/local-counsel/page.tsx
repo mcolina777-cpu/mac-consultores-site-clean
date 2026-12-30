@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from "@/i18n/getDictionary";
 import { getRoute } from "@/lib/routes";
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -13,9 +14,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ? 'Un punto de apoyo jurídico dentro de Venezuela para firmas y corporaciones internacionales.'
     : 'On-the-ground Venezuelan legal support for international law firms and corporate legal departments.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/services/international-cooperation/local-counsel`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/international-cooperation/local-counsel';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/international-cooperation/local-counsel';
+  const url = `${BASE_URL}/${locale}/services/international-cooperation/local-counsel`;
+  const esUrl = `${BASE_URL}/es/services/international-cooperation/local-counsel`;
+  const enUrl = `${BASE_URL}/en/services/international-cooperation/local-counsel`;
 
   return {
     title,

@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -12,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const description = isEs
     ? 'Condiciones de funcionamiento, admisión, evaluación y alcance del Programa Pro Bono de Mac Consultores Jurídicos & Asociados.'
     : 'Operating conditions, admission, evaluation, and scope of the Pro Bono Program at Mac Consultores Jurídicos & Asociados.';
-  const canonical = `https://mac-consultores-site-clean.vercel.app/${locale}/probono-penal/reglamento`;
+  const canonical = `${BASE_URL}/${locale}/probono-penal/reglamento`;
 
   return {
     title,
@@ -20,8 +21,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     alternates: {
       canonical,
       languages: {
-        es: 'https://mac-consultores-site-clean.vercel.app/es/probono-penal/reglamento',
-        en: 'https://mac-consultores-site-clean.vercel.app/en/probono-penal/reglamento',
+        es: `${BASE_URL}/es/probono-penal/reglamento`,
+        en: `${BASE_URL}/en/probono-penal/reglamento`,
       },
     },
     openGraph: {

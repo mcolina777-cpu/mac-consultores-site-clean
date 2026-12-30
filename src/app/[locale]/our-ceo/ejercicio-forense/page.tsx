@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -11,9 +12,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const description = isEs
     ? 'Más de dos décadas de práctica forense ininterrumpida en litigios penales y constitucionales complejos en Venezuela.'
     : 'Over two decades of uninterrupted forensic practice in complex criminal and constitutional litigation in Venezuela.';
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/our-ceo/ejercicio-forense`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/our-ceo/ejercicio-forense`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/our-ceo/ejercicio-forense`;
+  const url = `${BASE_URL}/${locale}/our-ceo/ejercicio-forense`;
+  const esUrl = `${BASE_URL}/es/our-ceo/ejercicio-forense`;
+  const enUrl = `${BASE_URL}/en/our-ceo/ejercicio-forense`;
 
   return {
     title,

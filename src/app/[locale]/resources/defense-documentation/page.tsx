@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -19,9 +20,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Guía para recopilar, preservar y organizar evidencia corporativa, comercial, financiera y digital relevante para la defensa penal de empresas en Venezuela.'
     : 'A guide to collecting, preserving, and organizing corporate, commercial, financial, and digital evidence relevant to corporate criminal defense in Venezuela.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/resources/defense-documentation`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/resources/defense-documentation';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/resources/defense-documentation';
+  const url = `${BASE_URL}/${locale}/resources/defense-documentation`;
+  const esUrl = `${BASE_URL}/es/resources/defense-documentation`;
+  const enUrl = `${BASE_URL}/en/resources/defense-documentation`;
 
   return {
     title,

@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -19,9 +20,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Análisis estratégico de escenarios corporativos, penales y constitucionales complejos, con enfoque en anticipación de riesgos y litigación técnica en Venezuela.'
     : 'Strategic analysis of complex corporate, criminal, and constitutional scenarios, focused on risk anticipation and technical litigation in Venezuela.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/estrategia-escenarios-representativos`;
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/estrategia-escenarios-representativos';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/estrategia-escenarios-representativos';
+  const url = `${BASE_URL}/${locale}/estrategia-escenarios-representativos`;
+  const esUrl = `${BASE_URL}/es/estrategia-escenarios-representativos`;
+  const enUrl = `${BASE_URL}/en/estrategia-escenarios-representativos`;
 
   return {
     title,

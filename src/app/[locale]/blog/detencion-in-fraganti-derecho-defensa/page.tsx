@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -18,9 +19,9 @@ export async function generateMetadata({ params }: Props) {
     ? 'Garantías aplicables, control judicial y defensa desde las primeras actuaciones en casos de detención en flagrancia.'
     : 'Applicable safeguards, judicial review, and defense from the earliest stages in arrest-in-flagrante-delicto matters.';
 
-  const url = `https://mac-consultores-site-clean.vercel.app/${locale}/blog/detencion-in-fraganti-derecho-defensa`;
-  const esUrl = `https://mac-consultores-site-clean.vercel.app/es/blog/detencion-in-fraganti-derecho-defensa`;
-  const enUrl = `https://mac-consultores-site-clean.vercel.app/en/blog/detencion-in-fraganti-derecho-defensa`;
+  const url = `${BASE_URL}/${locale}/blog/detencion-in-fraganti-derecho-defensa`;
+  const esUrl = `${BASE_URL}/es/blog/detencion-in-fraganti-derecho-defensa`;
+  const enUrl = `${BASE_URL}/en/blog/detencion-in-fraganti-derecho-defensa`;
 
   return {
     title,

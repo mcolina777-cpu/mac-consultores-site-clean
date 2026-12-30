@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
+import { BASE_URL } from '@/lib/site';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -41,8 +42,8 @@ export async function generateMetadata({ params }: Props) {
     ? 'Análisis preventivo de contingencias y defensa penal corporativa vinculados con las operaciones petroleras en Venezuela.'
     : 'Preventive assessment of legal contingencies and corporate criminal defense relating to oil operations in Venezuela.';
 
-  const esUrl = 'https://mac-consultores-site-clean.vercel.app/es/services/sector-petrolero';
-  const enUrl = 'https://mac-consultores-site-clean.vercel.app/en/services/oil-sector';
+  const esUrl = `${BASE_URL}/es/services/sector-petrolero`;
+  const enUrl = `${BASE_URL}/en/services/oil-sector`;
   const canonical = isEs ? esUrl : enUrl;
 
   return {
