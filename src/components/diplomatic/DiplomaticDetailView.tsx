@@ -1,9 +1,8 @@
 import React from 'react';
 import Link from 'next/link';
-import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
 import { BASE_URL } from '@/lib/site';
-import DiplomaticContactBox from './DiplomaticContactBox';
+import DiplomaticContactBox, { DiplomaticContactBoxData } from './DiplomaticContactBox';
 
 export interface DiplomaticDetailData {
   tag: string;
@@ -72,21 +71,20 @@ export interface DiplomaticDetailViewProps {
   locale: string;
   data: DiplomaticDetailData;
   disclaimer?: { title: string; text: string };
-  contactUrl: string;
+  contactBox: DiplomaticContactBoxData;
   back: {
     url: string;
     label: string;
   };
 }
 
-export default async function DiplomaticDetailView({
+export default function DiplomaticDetailView({
   locale,
   data,
   disclaimer,
+  contactBox,
   back,
 }: DiplomaticDetailViewProps) {
-  const dict = await getDictionary(locale);
-  const contactBoxData = dict?.consular_diplomatic?.contact_box;
   const pageOrigin = locale === 'en' ? 'consular-protection-support' : 'proteccion-consular';
   const redirectUrl = `${BASE_URL}${getRoute(locale, 'services.consular_diplomatic.proteccion_consular')}?sent=success#solicitud-institucional`;
 
@@ -280,7 +278,7 @@ export default async function DiplomaticDetailView({
                 {data?.solicitud?.p1}
               </p>
               <DiplomaticContactBox
-                data={contactBoxData}
+                data={contactBox}
                 locale={locale}
                 id="solicitud-institucional"
                 origin={pageOrigin}

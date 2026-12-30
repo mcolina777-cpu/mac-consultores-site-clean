@@ -44,7 +44,6 @@ export default async function ConsularProtectionSupportPage({ params }: { params
     ...pageData,
   };
 
-  const contactUrl = `${getRoute(locale, 'contact')}?materia=internacional#formulario-contacto`;
   const back = {
     url: getRoute(locale, 'services.consular_diplomatic'),
     label: diplomatic?.back_to_diplomatic,
@@ -55,7 +54,7 @@ export default async function ConsularProtectionSupportPage({ params }: { params
       locale={locale}
       data={data}
       disclaimer={dict?.scope_disclaimers?.consular}
-      contactUrl={contactUrl}
+      contactBox={diplomatic?.contact_box}
       back={back}
     />
   );
