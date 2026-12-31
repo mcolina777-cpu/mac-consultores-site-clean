@@ -317,8 +317,8 @@ nav .nav-links a[aria-current="page"] {
 
   nav .nav-links a,
   .lang-btn {
-    font-size: 0.8rem;
-    letter-spacing: 1.1px;
+    font-size: 0.9375rem;
+    letter-spacing: 0.8px;
     white-space: nowrap;
   }
 
@@ -345,8 +345,8 @@ nav .nav-links a[aria-current="page"] {
 
   nav .nav-links a,
   .lang-btn {
-    font-size: 0.72rem;
-    letter-spacing: 0.6px;
+    font-size: 0.875rem;
+    letter-spacing: 0.7px;
   }
 
   .lang-selector {
