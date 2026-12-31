@@ -122,12 +122,12 @@ a {
 
 /* Header */
 nav {
-    background: rgba(255, 255, 255, 0.95);
+    background: #FFFFFF;
     position: sticky;
     top: 0;
     z-index: 1000;
-    -webkit-backdrop-filter: blur(10px);
-    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
     border-bottom: 1px solid rgba(0, 56, 101, 0.08);
 }
 
@@ -5159,7 +5159,7 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   nav {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
-    background: rgba(255, 255, 255, 0.98);
+    background: #FFFFFF;
   }
 
   .img-reveal {
