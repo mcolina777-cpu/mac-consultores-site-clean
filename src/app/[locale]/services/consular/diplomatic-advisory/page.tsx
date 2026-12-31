@@ -61,6 +61,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function DiplomaticAdvisoryPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
+  const isEs = locale === 'es';
   const dict = await getDictionary(locale);
   const data = dict?.consular_diplomatic;
   const sec = data?.sections;
@@ -100,7 +101,7 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
             <div className="img-reveal diplomatic-media-figure">
               <Image
                 src="/assets/img-webp/embajadas-consulados.webp"
-                alt="Embajadas y consulados en Venezuela: asesoría jurídica institucional"
+                alt={isEs ? 'Embajadas y consulados en Venezuela: asesoría jurídica institucional' : 'Embassies and consulates in Venezuela: institutional legal advisory'}
                 width={1728}
                 height={2304}
                 sizes="(max-width: 768px) 92vw, 45vw"
