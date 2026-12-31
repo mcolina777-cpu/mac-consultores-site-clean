@@ -103,7 +103,7 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
                 alt="Embajadas y consulados en Venezuela: asesoría jurídica institucional"
                 width={1728}
                 height={2304}
-                sizes="(max-width: 768px) 92vw, 40vw"
+                sizes="(max-width: 768px) 92vw, 45vw"
                 loading="lazy"
               />
             </div>

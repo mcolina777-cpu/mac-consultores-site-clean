@@ -5175,8 +5175,8 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
 
 .page-consular-detail .diplomatic-media-figure {
   width: 100%;
-  max-width: 440px;
-  justify-self: end;
+  max-width: none;
+  justify-self: stretch;
 }
 
 .page-consular-detail .diplomatic-media-figure img {
