@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { getDictionary } from '@/i18n/getDictionary';
 import { getRoute } from '@/lib/routes';
 import { BASE_URL } from '@/lib/site';
@@ -82,17 +83,29 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
       {/* Encabezado principal */}
       <header className="page-header header-soft-bg">
         <div className="container">
-          <div className="layout-reading">
-            <span className="section-tag">{data?.tag}</span>
-            <h1 className="mb-1-5rem serif">{data?.h1}</h1>
-            <p className="hero-subtitle mb-1-5rem">{data?.lead}</p>
-            <p className="text-left mb-2rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>
-              {data?.introduction}
-            </p>
-            <div className="btn-group" style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginTop: '1.5rem' }}>
-              <a href="#solicitud-institucional" className="btn btn-primary">
-                {data?.cta}
-              </a>
+          <div className="grid-split diplomatic-media-split">
+            <div className="diplomatic-media-text">
+              <span className="section-tag">{data?.tag}</span>
+              <h1 className="mb-1-5rem serif">{data?.h1}</h1>
+              <p className="hero-subtitle mb-1-5rem">{data?.lead}</p>
+              <p className="text-left mb-2rem" style={{ lineHeight: 1.75, fontSize: '1.05rem', color: 'var(--text-main, #1f2937)' }}>
+                {data?.introduction}
+              </p>
+              <div className="btn-group" style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+                <a href="#solicitud-institucional" className="btn btn-primary">
+                  {data?.cta}
+                </a>
+              </div>
+            </div>
+            <div className="img-reveal diplomatic-media-figure">
+              <Image
+                src="/assets/img-webp/embajadas-consulados.webp"
+                alt="Embajadas y consulados en Venezuela: asesoría jurídica institucional"
+                width={1728}
+                height={2304}
+                sizes="(max-width: 768px) 92vw, 40vw"
+                loading="lazy"
+              />
             </div>
           </div>
         </div>

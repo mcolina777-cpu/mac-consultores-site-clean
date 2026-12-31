@@ -5156,3 +5156,45 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
     -webkit-mask-image: none;
   }
 }
+
+/* Embajadas y Consulados: imagen 3:4 a la derecha del encabezado */
+.page-consular-detail .diplomatic-media-split {
+  align-items: center;
+}
+
+.page-consular-detail .diplomatic-media-text {
+  text-align: left;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  color: var(--text-muted);
+}
+
+.page-consular-detail .diplomatic-media-text .btn-group {
+  justify-content: flex-start !important;
+}
+
+.page-consular-detail .diplomatic-media-figure {
+  width: 100%;
+  max-width: 440px;
+  justify-self: end;
+}
+
+.page-consular-detail .diplomatic-media-figure img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .page-consular-detail .diplomatic-media-figure {
+    max-width: 100%;
+    justify-self: center;
+  }
+
+  .page-consular-detail .diplomatic-media-figure img {
+    max-height: none;
+  }
+}
