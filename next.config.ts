@@ -179,6 +179,47 @@ const nextConfig: NextConfig = {
         destination: '/en/services/consular/extradition-international-coordination',
         permanent: true,
       },
+      // 3. Cruces de slugs ES/EN en subpáginas de diplomatic-advisory
+      {
+        source: '/es/services/consular/diplomatic-advisory/consular-protection-support',
+        destination: '/es/services/consular/diplomatic-advisory/proteccion-consular',
+        permanent: true,
+      },
+      {
+        source: '/es/services/consular/diplomatic-advisory/legal-issues-courses-of-action',
+        destination: '/es/services/consular/diplomatic-advisory/incidencias-y-vias-de-actuacion',
+        permanent: true,
+      },
+      {
+        source: '/es/services/consular/diplomatic-advisory/legal-opinions-reports',
+        destination: '/es/services/consular/diplomatic-advisory/dictamenes-e-informes',
+        permanent: true,
+      },
+      {
+        source: '/es/services/consular/diplomatic-advisory/document-drafting-review',
+        destination: '/es/services/consular/diplomatic-advisory/redaccion-de-documentos',
+        permanent: true,
+      },
+      {
+        source: '/en/services/consular/diplomatic-advisory/proteccion-consular',
+        destination: '/en/services/consular/diplomatic-advisory/consular-protection-support',
+        permanent: true,
+      },
+      {
+        source: '/en/services/consular/diplomatic-advisory/incidencias-y-vias-de-actuacion',
+        destination: '/en/services/consular/diplomatic-advisory/legal-issues-courses-of-action',
+        permanent: true,
+      },
+      {
+        source: '/en/services/consular/diplomatic-advisory/dictamenes-e-informes',
+        destination: '/en/services/consular/diplomatic-advisory/legal-opinions-reports',
+        permanent: true,
+      },
+      {
+        source: '/en/services/consular/diplomatic-advisory/redaccion-de-documentos',
+        destination: '/en/services/consular/diplomatic-advisory/document-drafting-review',
+        permanent: true,
+      },
     ];
   },
   async rewrites() {

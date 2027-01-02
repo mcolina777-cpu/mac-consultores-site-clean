@@ -42,6 +42,10 @@ export function resolveLocalizedUrl(targetLocale: string, currentPath: string): 
     ['/es/services/consular/opiniones-juridicas', '/en/services/consular/legal-opinions'],
     ['/es/services/consular/casacion-tutela-constitucional', '/en/services/consular/criminal-cassation-constitutional-protection'],
     ['/es/services/consular/extradicion-coordinacion-internacional', '/en/services/consular/extradition-international-coordination'],
+    ['/es/services/consular/diplomatic-advisory/proteccion-consular', '/en/services/consular/diplomatic-advisory/consular-protection-support'],
+    ['/es/services/consular/diplomatic-advisory/incidencias-y-vias-de-actuacion', '/en/services/consular/diplomatic-advisory/legal-issues-courses-of-action'],
+    ['/es/services/consular/diplomatic-advisory/dictamenes-e-informes', '/en/services/consular/diplomatic-advisory/legal-opinions-reports'],
+    ['/es/services/consular/diplomatic-advisory/redaccion-de-documentos', '/en/services/consular/diplomatic-advisory/document-drafting-review'],
   ];
 
   if (targetLocale === 'en') {
