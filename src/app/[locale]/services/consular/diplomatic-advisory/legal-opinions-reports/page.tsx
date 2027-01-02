@@ -47,6 +47,7 @@ export default async function LegalOpinionsReportsPage({ params }: { params: Pro
       cta={data?.cta}
       backLabel={data?.back_to_diplomatic}
       disclaimer={dict?.scope_disclaimers?.consular}
+      closing={data?.closing}
     />
   );
 }

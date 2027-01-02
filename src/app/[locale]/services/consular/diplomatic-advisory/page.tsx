@@ -294,7 +294,7 @@ export default async function DiplomaticAdvisoryPage({ params }: { params: Promi
               {closing?.tag}
             </span>
 
-            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
               {closing?.title}
             </h2>
 

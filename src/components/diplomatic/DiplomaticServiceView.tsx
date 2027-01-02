@@ -19,6 +19,7 @@ export interface DiplomaticServiceViewProps {
   cta: string;
   backLabel: string;
   disclaimer?: { title: string; text: string };
+  closing?: { tag?: string; title?: string; p1?: string };
 }
 
 export default function DiplomaticServiceView({
@@ -30,6 +31,7 @@ export default function DiplomaticServiceView({
   cta,
   backLabel,
   disclaimer,
+  closing,
 }: DiplomaticServiceViewProps) {
   const contactUrl = `${getRoute(locale, 'contact')}?materia=internacional#formulario-contacto`;
   const returnUrl = getRoute(locale, 'services.consular_diplomatic');
@@ -115,15 +117,31 @@ export default function DiplomaticServiceView({
         <div className="container" style={{ maxWidth: '840px', margin: '0 auto' }}>
           <div className="card card-closing">
             <span className="section-tag">
-              MAC CONSULTORES JURÍDICOS &amp; ASOCIADOS
+              {closing?.tag || 'MAC CONSULTORES JURÍDICOS & ASOCIADOS'}
             </span>
+
+            {closing?.title && (
+              <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
+                {closing.title}
+              </h2>
+            )}
+
+            {closing?.p1 && (
+              <p
+                className="max-w-800 mx-auto mb-2rem text-muted"
+                style={{ lineHeight: 1.6, fontSize: '0.95rem' }}
+              >
+                {closing.p1}
+              </p>
+            )}
+
             <div
               className="btn-group"
               style={{
                 display: 'flex',
-                gap: '1rem',
-                justifyContent: 'center',
-                flexWrap: 'wrap',
+                flexDirection: 'column',
+                alignItems: 'center',
+                gap: '12px',
               }}
             >
               <Link href={contactUrl} className="btn btn-primary">

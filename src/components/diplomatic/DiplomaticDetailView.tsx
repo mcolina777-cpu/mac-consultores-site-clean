@@ -320,7 +320,7 @@ export default function DiplomaticDetailView({
               {data?.closing?.tag}
             </span>
 
-            <h2 className="serif mb-1rem" style={{ fontSize: '1.4rem', marginTop: 0 }}>
+            <h2 className="serif mt-1rem mb-1rem" style={{ fontSize: '1.4rem' }}>
               {data?.closing?.title}
             </h2>
 

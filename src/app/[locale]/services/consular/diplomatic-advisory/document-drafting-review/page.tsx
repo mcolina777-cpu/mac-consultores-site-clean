@@ -47,6 +47,7 @@ export default async function DocumentDraftingReviewPage({ params }: { params: P
       cta={data?.cta}
       backLabel={data?.back_to_diplomatic}
       disclaimer={dict?.scope_disclaimers?.consular}
+      closing={data?.closing}
     />
   );
 }
