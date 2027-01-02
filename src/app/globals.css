@@ -920,7 +920,7 @@ a.card:hover::before,
 .btn-primary:hover,
 .btn-primary:active,
 .btn-primary:focus {
-  background-color: var(--primary-dark);
+  background-color: var(--primary);
   border-color: var(--accent-light);
   color: var(--text-white);
   box-shadow: 0 10px 26px rgba(0, 31, 56, 0.50);
@@ -968,9 +968,9 @@ a.card:hover::before,
 
 .btn-outline:active,
 .btn-secondary:active {
-  background-color: var(--primary-dark);
+  background-color: rgba(0, 56, 101, 0.28);
   border-color: var(--primary-dark);
-  color: var(--text-white);
+  color: var(--primary-dark);
   box-shadow: 0 2px 6px rgba(0, 31, 56, 0.20);
   transform: translateY(0);
 }
@@ -2236,7 +2236,7 @@ footer > .container,
 .page-servicios .bg-soft .btn-primary:hover,
 .page-servicios .bg-soft .btn-primary:active,
 .page-servicios .bg-soft .btn-primary:focus {
-    background-color: var(--primary-dark);
+    background-color: var(--primary);
     border-color: var(--accent-light);
     color: var(--text-white);
 }
@@ -2309,7 +2309,7 @@ footer > .container,
 }
 
 .form-card .btn:hover {
-    background-color: var(--primary-dark);
+    background-color: var(--primary);
     border-color: var(--accent-light);
     color: var(--text-white);
     box-shadow: 0 10px 26px rgba(0, 31, 56, 0.50);
@@ -4982,12 +4982,12 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   .page-servicios .bg-soft .btn-primary.is-touch-active,
   .form-card .btn:active,
   .form-card .btn.is-touch-active {
-    background-color: #001224;
-    border-color: #F5D76E;
+    background-color: var(--primary);
+    border-color: var(--accent-light);
     color: var(--text-white);
     box-shadow: 0 10px 26px rgba(0, 31, 56, 0.50);
     transform: scale(0.98);
-    filter: none;
+    filter: brightness(1.05);
     transition-duration: 0s;
   }
 
@@ -4997,12 +4997,18 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   .hero .btn-outline.is-touch-active,
   .page-servicios .bg-soft .btn-outline:active,
   .page-servicios .bg-soft .btn-outline.is-touch-active {
-    background-color: var(--primary-dark);
+    background-color: rgba(0, 56, 101, 0.28);
     border-color: var(--primary-dark);
-    color: var(--text-white);
+    color: var(--primary-dark);
     box-shadow: 0 2px 6px rgba(0, 31, 56, 0.20);
     transform: scale(0.98);
     transition-duration: 0s;
+  }
+
+  .hero .btn-outline:active,
+  .hero .btn-outline.is-touch-active {
+    color: var(--text-white);
+    border-color: var(--accent-light);
   }
 
   .btn-secondary:active,
@@ -5013,30 +5019,27 @@ section.editorial-spacing.editorial-spacing .layout-reading > p:last-child {
   .card.bg-soft.text-center .btn-secondary.is-touch-active,
   .card.card-closing .btn-secondary:active,
   .card.card-closing .btn-secondary.is-touch-active {
-    background-color: var(--primary-dark);
+    background-color: rgba(0, 56, 101, 0.28);
     border-color: var(--primary-dark);
-    color: var(--text-white);
-    box-shadow: 0 2px 6px rgba(0, 31, 56, 0.20);
+    color: var(--primary-dark);
     transform: scale(0.98);
     transition-duration: 0s;
   }
 
   .footer-cta-btn:active,
   .footer-cta-btn.is-touch-active {
-    background: #001224;
-    border-color: #F5D76E;
-    color: var(--text-white);
-    box-shadow: 0 10px 26px rgba(0, 31, 56, 0.50);
+    background: rgba(255, 255, 255, 0.22);
+    border-color: var(--accent-light);
+    color: #ffffff;
     transform: scale(0.98);
     transition-duration: 0s;
   }
 
   .hero-audio-btn:active,
   .hero-audio-btn.is-touch-active {
-    background-color: #001224;
+    background-color: rgba(0, 20, 36, 0.88);
     border-color: #F5D76E;
-    color: var(--text-white);
-    box-shadow: 0 10px 26px rgba(0, 31, 56, 0.50);
+    color: #ffffff;
     transform: scale(0.98);
     transition-duration: 0s;
   }

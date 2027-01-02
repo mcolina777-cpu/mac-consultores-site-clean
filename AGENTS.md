@@ -15,3 +15,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Protección del sistema visual de botones
+
+Antes de tocar estilos, tokens, pseudoestados (`:hover`, `:active`, `:focus`, `:focus-visible`), `.is-touch-active` o `src/components/TouchActiveEnabler.tsx`, lee y aplica estrictamente [docs/button-system-protection.md](docs/button-system-protection.md). Las tareas ajenas al sistema de botones no autorizan cambios en sus reglas compartidas.
